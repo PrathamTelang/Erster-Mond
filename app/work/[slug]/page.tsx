@@ -156,7 +156,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
 
         <section
           aria-labelledby="artifact-title"
-          className="border-y border-rule bg-paper-deep py-[clamp(3.5rem,7vw,6rem)]"
+          className="border-y border-rule bg-paper-deep/70 py-[clamp(3.5rem,7vw,6rem)]"
         >
           <div className="wrap">
             <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">

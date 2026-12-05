@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export function ContactCta() {
   return (
-    <section className="relative overflow-hidden border-t border-rule bg-paper text-ink">
+    <section className="relative overflow-hidden border-t border-rule text-ink">
       <div className="wrap py-[clamp(5rem,11vw,10rem)]">
         <p className="meta border-t border-rule pt-3.5 text-graphite">
           Contact

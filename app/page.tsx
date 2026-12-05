@@ -17,46 +17,47 @@ export default function HomePage() {
 
   return (
     <>
-      <section aria-labelledby="hero-title" className="border-b border-rule">
-        <div className="wrap flex flex-col pb-6 pt-[clamp(1.5rem,3.2vw,2.75rem)] lg:min-h-[calc(100svh-var(--header-h))] lg:pb-6">
-          <div className="flex flex-1 flex-col">
-            <div className="hero-copy flex flex-1 flex-col">
-              <p className="meta text-graphite">
-                Independent creative technology company
+      <section
+        aria-labelledby="hero-title"
+        className="hero relative isolate overflow-hidden border-b border-rule"
+      >
+        <div className="hero-shell wrap relative z-10 flex min-h-[calc(100svh-var(--header-h))] flex-col items-center pb-6 pt-[clamp(1.25rem,3vw,2.5rem)] text-center">
+          <p className="meta text-graphite">
+            Independent creative technology company
+          </p>
+
+          <div className="hero-copy mt-auto flex w-full flex-col items-center pt-[clamp(2.5rem,7vh,5rem)]">
+            <h1
+              id="hero-title"
+              aria-label="We make digital matter."
+              className="display-hero"
+            >
+              <MaskLines
+                className="flex flex-col items-center"
+                onLoad
+                delay={0.1}
+                lines={[
+                  "We make",
+                  "digital",
+                  <span key="matter" className="serif-italic font-normal">
+                    matter.
+                  </span>,
+                ]}
+              />
+            </h1>
+
+            <div className="mt-[clamp(2rem,4vw,3rem)] w-full max-w-[46rem] border-t border-rule pt-6">
+              <p className="mx-auto max-w-[36ch] text-[15px] leading-[1.6] text-graphite">
+                We build digital experiences and systems that move businesses
+                forward.
               </p>
-
-              <h1
-                id="hero-title"
-                aria-label="Websites. Software. Systems."
-                className="display-hero mt-[clamp(1.5rem,2.5vw,2.5rem)] lg:pb-[0.3em]"
-              >
-                <MaskLines
-                  className="flex flex-col"
-                  onLoad
-                  delay={0.1}
-                  lines={[
-                    "Websites.",
-                    "Software.",
-                    <span key="systems" className="serif-italic font-normal">
-                      Systems.
-                    </span>,
-                  ]}
-                />
-              </h1>
-
-              <div className="mt-10 flex flex-col gap-7 border-t border-rule pt-5 lg:mt-auto lg:grid lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:gap-10 lg:pt-6">
-                <p className="max-w-[34ch] text-[15px] leading-[1.6] text-graphite">
-                  We build digital experiences and systems that move businesses
-                  forward.
-                </p>
-                <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
-                  <ActionLink href="/work">Selected work</ActionLink>
-                </div>
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
+                <ActionLink href="/work">Selected work</ActionLink>
               </div>
             </div>
           </div>
 
-          <div className="mt-10 flex items-center border-t border-rule pt-4 lg:mt-8">
+          <div className="mt-[clamp(1.5rem,4vh,2.5rem)] flex w-full max-w-[46rem] items-center justify-center border-t border-rule pt-4">
             <a
               href="#work"
               className="meta inline-flex min-h-11 items-center gap-3 text-graphite transition-colors hover:text-ink"

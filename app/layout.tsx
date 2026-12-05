@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Archivo, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { MoonBackdrop } from "@/components/visuals/moon-backdrop";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -78,12 +79,15 @@ export default function RootLayout({
       className={`${archivo.variable} ${jetbrains.variable} ${instrument.variable}`}
     >
       <body>
+        <MoonBackdrop />
         <a className="skip-link meta" href="#main">
           Skip to content
         </a>
         <SiteHeader />
         <div aria-hidden="true" className="h-[var(--header-h)]" />
-        <main id="main">{children}</main>
+        <main id="main" className="site-main">
+          {children}
+        </main>
         <SiteFooter />
       </body>
     </html>

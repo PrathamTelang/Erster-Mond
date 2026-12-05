@@ -5,7 +5,7 @@ export function SystemsSection() {
   return (
     <section
       aria-labelledby="systems-title"
-      className="relative overflow-hidden border-t border-rule bg-paper text-ink"
+      className="relative overflow-hidden border-t border-rule text-ink"
     >
       <div className="wrap py-[clamp(5rem,10vw,9rem)]">
         <div className="hairline flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 pt-3.5 text-graphite">
