@@ -67,8 +67,8 @@ export function SiteHeader() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 border-b border-rule bg-paper transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-          hidden ? "-translate-y-full" : "translate-y-0"
+        className={`fixed inset-x-0 top-3 z-50 mx-auto w-[calc(100%_-_1.25rem)] max-w-[var(--max)] rounded-[1.75rem] border border-rule bg-transparent backdrop-blur-xl transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] sm:top-4 sm:w-[calc(100%_-_2rem)] ${
+          hidden ? "-translate-y-[200%]" : "translate-y-0"
         }`}
       >
         <div className="wrap flex h-[var(--header-h)] items-center justify-between gap-8">
