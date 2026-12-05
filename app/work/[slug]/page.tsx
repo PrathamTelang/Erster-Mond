@@ -11,7 +11,6 @@ import {
   getNextProject,
   getProject,
   projects,
-  type Project,
 } from "@/lib/projects";
 
 type CaseStudyProps = {
@@ -40,19 +39,6 @@ export async function generateMetadata({
       url: `/work/${project.slug}`,
     },
   };
-}
-
-function FactList({ project }: { project: Project }) {
-  return (
-    <dl className="grid grid-cols-3 gap-x-8 gap-y-5 lg:grid-cols-1">
-      {project.build.facts.map((fact) => (
-        <div key={fact.label} className="border-t border-rule pt-3">
-          <dt className="meta text-graphite">{fact.label}</dt>
-          <dd className="mt-2 text-[14px] leading-snug">{fact.value}</dd>
-        </div>
-      ))}
-    </dl>
-  );
 }
 
 export default async function CaseStudyPage({ params }: CaseStudyProps) {
@@ -84,19 +70,11 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
 
           <div className="mt-[clamp(2.5rem,6vw,5rem)] grid grid-cols-4 gap-y-10 md:grid-cols-12 md:gap-x-6">
             <div className="col-span-4 md:col-span-8">
-              <p className="meta mb-4 text-graphite">
-                {project.kind} — self-initiated
-              </p>
               <h1 className="display-xl">
                 <MaskLines onLoad lines={[project.title]} delay={0.1} />
               </h1>
               <p className="body-lg mt-7 max-w-[40ch]">{project.premise}</p>
             </div>
-
-            <p className="meta col-span-4 max-w-[30ch] self-end leading-[1.9] text-graphite md:col-span-3 md:col-start-10">
-              {project.kind} project. No client brief, no commercial
-              relationship. Realised as an internal study.
-            </p>
           </div>
 
           <Reveal className="mt-[clamp(2.5rem,5vw,4.5rem)]">
@@ -105,10 +83,6 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
                 variant={project.cover.variant}
                 alt={project.cover.alt}
               />
-            </div>
-            <div className="meta mt-3 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">
-              <span>{project.cover.alt}</span>
-              <span>Fig. 01</span>
             </div>
           </Reveal>
         </header>
@@ -120,8 +94,6 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
           <div className="grid grid-cols-4 gap-y-10 border-t border-rule pt-4 md:grid-cols-12 md:gap-x-6">
             <div className="col-span-4 md:col-span-3">
               <h2 id="context-title" className="meta text-graphite">
-                <span className="text-ink">01</span>
-                <span className="mx-2">—</span>
                 Context
               </h2>
             </div>
@@ -132,9 +104,6 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
                 ))}
               </div>
             </div>
-            <div className="col-span-4 md:col-span-7 md:col-start-5 lg:col-span-2 lg:col-start-11">
-              <FactList project={project} />
-            </div>
           </div>
         </section>
 
@@ -144,12 +113,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
         >
           <div className="border-t border-rule pt-4">
             <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">
-              <h2 id="approach-title">
-                <span className="text-ink">02</span>
-                <span className="mx-2">—</span>
-                Approach
-              </h2>
-              <span>Three decisions</span>
+              <h2 id="approach-title">Approach</h2>
             </div>
           </div>
 
@@ -176,9 +140,6 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
                           : "md:col-start-9"
                       }`}
                     >
-                      <p className="meta text-graphite">
-                        {String(index + 1).padStart(2, "0")} / 03
-                      </p>
                       <h3 className="display-m mt-4 max-w-[16ch]">
                         {item.title}
                       </h3>
@@ -199,12 +160,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
         >
           <div className="wrap">
             <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">
-              <h2 id="artifact-title">
-                <span className="text-ink">03</span>
-                <span className="mx-2">—</span>
-                Artifact
-              </h2>
-              <span>Concept interface, not a live site</span>
+              <h2 id="artifact-title">Artifact</h2>
             </div>
 
             <Reveal className="mx-auto mt-10 max-w-[1020px]">
@@ -213,98 +169,10 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
           </div>
         </section>
 
-        <section
-          aria-labelledby="build-title"
-          className="wrap py-[clamp(4rem,8vw,7rem)]"
-        >
-          <div className="border-t border-rule pt-4">
-            <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">
-              <h2 id="build-title">
-                <span className="text-ink">04</span>
-                <span className="mx-2">—</span>
-                Build
-              </h2>
-              <span>{project.role}</span>
-            </div>
-          </div>
-
-          <div className="mt-[clamp(2rem,4vw,3.5rem)] grid grid-cols-4 gap-y-10 md:grid-cols-12 md:gap-x-6">
-            <div className="col-span-4 md:col-span-5">
-              <Reveal>
-                <p className="display-m max-w-[18ch]">{project.build.intro}</p>
-              </Reveal>
-            </div>
-
-            <div className="col-span-4 md:col-span-5 md:col-start-8">
-              <ul>
-                {project.build.notes.map((note, index) => (
-                  <li
-                    key={note.slice(0, 24)}
-                    className="flex gap-4 border-t border-rule py-4 first:border-t-0 first:pt-0"
-                  >
-                    <span className="meta shrink-0 text-graphite">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <span className="text-[14.5px] leading-relaxed text-graphite">
-                      {note}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          <div className="mt-[clamp(3rem,6vw,5rem)] grid grid-cols-4 gap-y-8 border-t border-rule pt-5 md:grid-cols-12 md:gap-x-6">
-            <div className="col-span-4 md:col-span-3">
-              <p className="meta text-graphite">Credits</p>
-            </div>
-            <dl className="col-span-4 grid gap-x-8 gap-y-3 sm:grid-cols-3 md:col-span-8 md:col-start-5">
-              {project.credits.map((credit) => (
-                <div key={credit.label}>
-                  <dt className="meta text-graphite">{credit.label}</dt>
-                  <dd className="mt-1.5 text-[14px]">{credit.value}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </section>
-
-        <section
-          aria-labelledby="gallery-title"
-          className="wrap pb-[clamp(4rem,8vw,7rem)]"
-        >
-          <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 border-t border-rule pt-4 text-graphite">
-            <h2 id="gallery-title">
-              <span className="text-ink">05</span>
-              <span className="mx-2">—</span>
-              Plates
-            </h2>
-            <span>Two studies</span>
-          </div>
-
-          <div className="mt-[clamp(2rem,4vw,3rem)] grid grid-cols-1 gap-6 sm:grid-cols-2">
-            {project.gallery.map((plate) => (
-              <Reveal key={plate.index}>
-                <figure>
-                  <div className="aspect-[4/3] overflow-hidden bg-paper-deep">
-                    <ProjectVisual variant={plate.variant} alt={plate.alt} />
-                  </div>
-                  <figcaption className="meta mt-3 flex items-baseline justify-between gap-4 text-graphite">
-                    <span>
-                      {plate.index} / {plate.label}
-                    </span>
-                    <span>Erster Mond</span>
-                  </figcaption>
-                </figure>
-              </Reveal>
-            ))}
-          </div>
-        </section>
-
         <section className="wrap pb-[clamp(4rem,8vw,7rem)]">
           <Link
             href={`/work/${next.slug}`}
-            className="group block border-t border-rule pt-5"
+            className="group block pt-5"
           >
             <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">
               <span>Next project</span>

@@ -1018,10 +1018,6 @@ export function ProjectVisual({
       } ${className}`}
     >
       <Art />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-[2] opacity-[0.16] [background-image:radial-gradient(rgba(255,255,255,0.9)_0.5px,transparent_0.6px)] [background-size:7px_7px] mix-blend-overlay"
-      />
     </div>
   );
 }

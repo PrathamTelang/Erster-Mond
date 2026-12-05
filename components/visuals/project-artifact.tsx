@@ -26,17 +26,7 @@ function BrowserFrame({
             : "border-ink/10 bg-paper-mid text-ink/45"
         }`}
       >
-        <span className="flex gap-1.5" aria-hidden="true">
-          <span
-            className={`h-1.5 w-1.5 rounded-full ${dark ? "bg-ink/20" : "bg-ink/15"}`}
-          />
-          <span
-            className={`h-1.5 w-1.5 rounded-full ${dark ? "bg-ink/20" : "bg-ink/15"}`}
-          />
-          <span
-            className={`h-1.5 w-1.5 rounded-full ${dark ? "bg-ink/20" : "bg-ink/15"}`}
-          />
-        </span>
+        <span className="w-6" aria-hidden="true" />
         <span className="meta mx-auto text-[9px] tracking-[0.08em]">
           {url}
         </span>
@@ -49,10 +39,10 @@ function BrowserFrame({
 
 function RelayArtifact() {
   const orders = [
-    ["1042", "Kiln & Co.", "Paid", "â‚¬ 1,240"],
-    ["1043", "Atelier North", "Paid", "â‚¬ 860"],
-    ["1044", "Field Notes", "Review", "â‚¬ 2,100"],
-    ["1045", "Meridian", "Paid", "â‚¬ 3,480"],
+    ["1042", "Kiln & Co.", "Paid", "€ 1,240"],
+    ["1043", "Atelier North", "Paid", "€ 860"],
+    ["1044", "Field Notes", "Review", "€ 2,100"],
+    ["1045", "Meridian", "Paid", "€ 3,480"],
   ];
 
   return (
@@ -188,7 +178,7 @@ function KilnArtifact() {
               Thrown by hand in small batches. Glaze and weight vary slightly
               from piece to piece.
             </p>
-            <p className="mt-3 text-[10px] sm:text-[11px]">â‚¬ 84</p>
+            <p className="mt-3 text-[10px] sm:text-[11px]">€ 84</p>
             <span className="mt-3 inline-block w-fit bg-ink px-3 py-1.5 text-[8px] uppercase tracking-[0.12em] text-paper">
               Add to cart
             </span>
@@ -241,7 +231,7 @@ function MeridianArtifact() {
                 A practice for buildings and the rooms between them.
               </p>
               <span className="meta whitespace-nowrap border-b border-ink/25 pb-1 text-[8px] text-ink/75">
-                View work â†’
+                View work →
               </span>
             </div>
           </div>
@@ -256,7 +246,7 @@ function MeridianArtifact() {
 
         <div className="flex items-center justify-between border-t border-rule px-4 py-3 sm:px-5">
           <span className="meta text-[7px] text-ink/40">
-            Index of rooms / 01â€”06
+            Index of rooms / 01—06
           </span>
           <span className="meta text-[7px] text-ink/40">
             Selected work

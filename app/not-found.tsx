@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { PhaseMark } from "@/components/ui/phase-mark";
 
 export const metadata: Metadata = {
   title: "Page not found",
@@ -17,7 +16,6 @@ export default function NotFound() {
           <span className="mx-2">—</span>
           Page not found
         </span>
-        <PhaseMark id="not-found" className="h-3.5 w-3.5 text-graphite" />
       </div>
 
       <h1 className="display-xl mt-[clamp(2.5rem,7vw,5.5rem)] max-w-[12ch]">

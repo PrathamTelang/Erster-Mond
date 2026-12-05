@@ -5,22 +5,16 @@ import { motion, useReducedMotion, useScroll, useSpring } from "motion/react";
 
 const steps = [
   {
-    index: "01",
     title: "Read",
-    body: "We learn the business, the audience, and the real constraint. The useful questions come before the first visual decision.",
-    deliverables: ["Context", "Direction", "Priorities"],
+    body: "We learn the business, the audience and the real constraint.",
   },
   {
-    index: "02",
     title: "Frame",
-    body: "We define the structure, the experience, and the technical approach. Strategy and art direction take shape together.",
-    deliverables: ["Structure", "Prototype", "System"],
+    body: "We define the structure, the experience and the technical approach.",
   },
   {
-    index: "03",
     title: "Make",
-    body: "We design, build, and connect the parts into one working whole. The result is tested in the browser, then launched with care.",
-    deliverables: ["Design", "Build", "Launch"],
+    body: "We design, build and connect the parts, then test and launch.",
   },
 ];
 
@@ -42,12 +36,7 @@ export function ProcessSection() {
   return (
     <section className="wrap py-[clamp(5rem,10vw,9rem)]">
       <div className="hairline flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 pt-3.5">
-        <p className="meta text-graphite">
-          <span className="text-ink">06</span>
-          <span className="mx-2">/</span>
-          Process
-        </p>
-        <p className="meta text-graphite">Three phases, one team</p>
+        <p className="meta text-graphite">Process</p>
       </div>
 
       <div
@@ -58,7 +47,7 @@ export function ProcessSection() {
           <div className="sticky top-[calc(var(--header-h)+3rem)]">
             <h2 className="display-l max-w-[8ch]">How we work</h2>
 
-            <div className="relative mt-12 w-[210px]">
+            <div className="mt-12 w-[210px]">
               <svg viewBox="0 0 200 108" aria-hidden="true" className="w-full">
                 <path
                   d="M12 100a88 88 0 0 1 176 0"
@@ -85,29 +74,9 @@ export function ProcessSection() {
                     style={{ pathLength: progress }}
                   />
                 )}
-                <line
-                  x1="12"
-                  y1="100"
-                  x2="188"
-                  y2="100"
-                  stroke="currentColor"
-                  strokeWidth="1"
-                  className="text-ink/20"
-                />
               </svg>
-              <div className="absolute inset-x-0 bottom-0 flex items-end justify-center">
-                <span className="display-l tabular-nums leading-none">
-                  {steps[active].index}
-                </span>
-              </div>
-              <span className="meta absolute -bottom-6 left-0 text-graphite">
-                01 / 03
-              </span>
+              <p className="display-m mt-8">{steps[active].title}</p>
             </div>
-
-            <p className="meta mt-10 text-graphite">
-              {steps[active].title} / {steps[active].index}
-            </p>
           </div>
         </div>
 
@@ -118,25 +87,15 @@ export function ProcessSection() {
 
           {steps.map((step, index) => (
             <motion.div
-              key={step.index}
+              key={step.title}
               onViewportEnter={() => setActive(index)}
               viewport={{ margin: "-45% 0px -45% 0px" }}
               className="border-t border-rule py-8 lg:min-h-[46vh] lg:py-10"
             >
-              <div className="flex items-baseline gap-4">
-                <span className="meta text-graphite">{step.index}</span>
-                <h3 className="display-m">{step.title}</h3>
-              </div>
+              <h3 className="display-m">{step.title}</h3>
               <p className="mt-5 max-w-[42ch] text-[clamp(1.05rem,1.3vw,1.3rem)] leading-relaxed">
                 {step.body}
               </p>
-              <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
-                {step.deliverables.map((item) => (
-                  <li key={item} className="meta text-graphite">
-                    {item}
-                  </li>
-                ))}
-              </ul>
             </motion.div>
           ))}
         </div>

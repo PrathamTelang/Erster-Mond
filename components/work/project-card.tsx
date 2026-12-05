@@ -17,14 +17,12 @@ const aspectClass: Record<Aspect, string> = {
 
 type ProjectCardProps = {
   project: Project;
-  index: number;
   aspect?: Aspect;
   className?: string;
 };
 
 export function ProjectCard({
   project,
-  index,
   aspect = "wide",
   className = "",
 }: ProjectCardProps) {
@@ -46,16 +44,10 @@ export function ProjectCard({
       <Link
         href={`/work/${project.slug}`}
         className="group block"
-        aria-label={`${project.title} â€” ${project.kind.toLowerCase()} project`}
+        aria-label={`${project.title} — ${project.kind.toLowerCase()} project`}
       >
         <div className="meta flex items-baseline justify-between gap-4 border-t border-rule pt-3 text-graphite">
-          <span>
-            <span className="text-ink">
-              {String(index + 1).padStart(2, "0")}
-            </span>
-            <span className="mx-2">/</span>
-            {project.kind}
-          </span>
+          <span>{project.kind}</span>
           <span>{project.year}</span>
         </div>
 
@@ -74,7 +66,7 @@ export function ProjectCard({
           <motion.span
             aria-hidden="true"
             style={{ x: springX, y: springY }}
-            className="cursor-label pointer-events-none absolute left-0 top-0 z-10 hidden h-16 w-16 items-center justify-center rounded-full border border-ink/10 bg-paper text-ink"
+            className="cursor-label pointer-events-none absolute left-0 top-0 z-10 hidden items-center justify-center border border-ink/10 bg-paper px-3 py-2 text-ink"
           >
             <span className="meta">View</span>
           </motion.span>

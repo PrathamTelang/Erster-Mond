@@ -13,7 +13,7 @@
     y: 134,
     label: "Records",
     title: "Business data",
-    detail: "CRM Â· ERP Â· ledgers",
+    detail: "CRM · ERP · ledgers",
   },
   {
     key: "platform",
@@ -21,7 +21,7 @@
     y: 442,
     label: "Platform",
     title: "Infrastructure",
-    detail: "Hosting Â· performance",
+    detail: "Hosting · performance",
   },
   {
     key: "people",
@@ -29,7 +29,7 @@
     y: 426,
     label: "People",
     title: "Team",
-    detail: "Handover Â· docs",
+    detail: "Handover · docs",
   },
 ] as const;
 
@@ -83,49 +83,67 @@ export function SystemMap() {
           ))}
         </g>
 
-        <g fill="currentColor">
+        <g stroke="currentColor" strokeWidth="1.6" opacity="0.7">
           {paths.map((path) => (
-            <g key={`${path.d}-markers`}>
-              <circle cx={path.lx} cy={path.ly} r="3" opacity="0.8" />
-              <circle
-                cx={path.lx}
-                cy={path.ly}
-                r="10"
-                fill="none"
-                opacity="0.3"
-              />
-            </g>
+            <line
+              key={`${path.d}-marker`}
+              x1={path.lx - 7}
+              y1={path.ly}
+              x2={path.lx + 7}
+              y2={path.ly}
+            />
           ))}
         </g>
 
-        <circle
-          cx="600"
-          cy="280"
-          r="92"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1"
-          opacity="0.4"
-        />
-        <circle
-          cx="600"
-          cy="280"
-          r="72"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1"
-          opacity="0.22"
-        />
-        <circle cx="600" cy="280" r="34" fill="currentColor" />
-        <circle cx="612" cy="280" r="25" fill="var(--ink)" />
+        <text
+          x="600"
+          y="268"
+          fill="currentColor"
+          fontFamily="var(--font-jetbrains), monospace"
+          letterSpacing="2.4"
+          fontSize="12"
+          textAnchor="middle"
+          opacity="0.5"
+        >
+          ONE
+        </text>
+        <text
+          x="600"
+          y="302"
+          fill="currentColor"
+          fontFamily="var(--font-sans), sans-serif"
+          letterSpacing="-0.5"
+          fontSize="30"
+          textAnchor="middle"
+        >
+          System
+        </text>
+        <text
+          x="600"
+          y="356"
+          fill="currentColor"
+          fontFamily="var(--font-jetbrains), monospace"
+          letterSpacing="2.4"
+          fontSize="11"
+          textAnchor="middle"
+          opacity="0.45"
+        >
+          MANY SEAMS
+        </text>
 
         {nodes.map((node) => (
           <g key={node.key} stroke="currentColor" fill="none">
-            <circle cx={node.x} cy={node.y} r="9" strokeWidth="1.3" />
-            <circle cx={node.x} cy={node.y} r="3" fill="currentColor" />
+            <line
+              x1={node.x - 8}
+              y1={node.y}
+              x2={node.x + 8}
+              y2={node.y}
+              strokeWidth="1.6"
+              opacity="0.8"
+            />
             <line
               x1={node.x}
-              y1={node.y - 9}
+              y1={node.y - 8}
               x2={node.x}
               y2={node.y - 34}
               strokeWidth="1"
@@ -136,7 +154,6 @@ export function SystemMap() {
 
         {nodes.map((node) => {
           const align = node.x < 600 ? "start" : "end";
-          const dx = node.x < 600 ? 0 : 0;
           return (
             <g
               key={`${node.key}-text`}
@@ -145,7 +162,7 @@ export function SystemMap() {
               letterSpacing="2"
             >
               <text
-                x={node.x + dx}
+                x={node.x}
                 y={node.y - 48}
                 fontSize="12"
                 opacity="0.5"
@@ -154,7 +171,7 @@ export function SystemMap() {
                 {node.label.toUpperCase()}
               </text>
               <text
-                x={node.x + dx}
+                x={node.x}
                 y={node.y + 48}
                 fontSize="22"
                 fontFamily="var(--font-sans), sans-serif"
@@ -164,7 +181,7 @@ export function SystemMap() {
                 {node.title}
               </text>
               <text
-                x={node.x + dx}
+                x={node.x}
                 y={node.y + 68}
                 fontSize="11"
                 opacity="0.5"
@@ -194,19 +211,6 @@ export function SystemMap() {
             </text>
           ))}
         </g>
-
-        <text
-          x="600"
-          y="384"
-          fill="currentColor"
-          fontFamily="var(--font-jetbrains), monospace"
-          letterSpacing="2.4"
-          fontSize="12"
-          textAnchor="middle"
-          opacity="0.55"
-        >
-          ONE SYSTEM / MANY SEAMS
-        </text>
       </svg>
 
       <div className="grid gap-px border border-rule bg-rule md:hidden">
@@ -214,17 +218,12 @@ export function SystemMap() {
           <p className="meta text-graphite">Centre</p>
           <p className="display-m mt-2">One system</p>
           <p className="meta mt-2 text-graphite">
-            site Â· product Â· records
+            site · product · records
           </p>
         </div>
-        {nodes.map((node, index) => (
+        {nodes.map((node) => (
           <div key={node.key} className="bg-paper-deep p-5">
-            <div className="flex items-baseline justify-between gap-4">
-              <span className="meta text-graphite">
-                {String(index + 1).padStart(2, "0")} / {node.label}
-              </span>
-              <span className="meta text-graphite">â€”</span>
-            </div>
+            <p className="meta text-graphite">{node.label}</p>
             <p className="mt-3 text-[1.25rem] tracking-[-0.02em]">
               {node.title}
             </p>
@@ -235,4 +234,3 @@ export function SystemMap() {
     </div>
   );
 }
-

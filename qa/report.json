@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:11:53.438Z",
+  "generatedAt": "2026-12-05T14:06:57.275Z",
   "base": "http://localhost:3000",
   "results": [
     {
@@ -10,14 +10,14 @@
       "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
       "h1Count": 1,
       "h1": [
-        "Websites, software, and the systems between them."
+        "Websites. Software. Systems."
       ],
       "scrollWidth": 1425,
       "clientWidth": 1440,
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "180px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -26,15 +26,10 @@
         "/studio",
         "/services",
         "/contact",
+        "#work",
         "/work/relay",
         "/work/kiln-and-co",
         "/work/meridian",
-        "/services#website-design",
-        "/services#website-development",
-        "/services#custom-software",
-        "/services#business-automation",
-        "/services#integrations",
-        "/services#digital-products",
         "/imprint",
         "/privacy"
       ],
@@ -61,7 +56,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -100,7 +95,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -136,7 +131,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -172,7 +167,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -208,7 +203,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -244,7 +239,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -269,17 +264,17 @@
       "width": 1440,
       "height": 900,
       "title": "Services — Erster Mond",
-      "description": "Website design and development, custom software, business automation, integrations and digital products. How Erster Mond works, what it delivers and what a project includes.",
+      "description": "Design, engineering and systems. How Erster Mond shapes digital strategy, builds websites and software, and connects the infrastructure behind them.",
       "h1Count": 1,
       "h1": [
-        "Six disciplines, one continuous line."
+        "Design, engineering, systems."
       ],
       "scrollWidth": 1425,
       "clientWidth": 1440,
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -288,12 +283,9 @@
         "/studio",
         "/services",
         "/contact",
-        "#website-design",
-        "#website-development",
-        "#custom-software",
-        "#business-automation",
-        "#integrations",
-        "#digital-products",
+        "#design",
+        "#engineering",
+        "#systems",
         "/imprint",
         "/privacy"
       ],
@@ -320,7 +312,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -355,7 +347,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -390,7 +382,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -425,7 +417,7 @@
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "120.96px",
+      "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -454,14 +446,14 @@
       "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
       "h1Count": 1,
       "h1": [
-        "Websites, software, and the systems between them."
+        "Websites. Software. Systems."
       ],
       "scrollWidth": 1009,
       "clientWidth": 1024,
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "153.6px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -470,15 +462,10 @@
         "/studio",
         "/services",
         "/contact",
+        "#work",
         "/work/relay",
         "/work/kiln-and-co",
         "/work/meridian",
-        "/services#website-design",
-        "/services#website-development",
-        "/services#custom-software",
-        "/services#business-automation",
-        "/services#integrations",
-        "/services#digital-products",
         "/imprint",
         "/privacy"
       ],
@@ -505,7 +492,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -544,7 +531,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -580,7 +567,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -616,7 +603,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -652,7 +639,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -688,7 +675,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -713,17 +700,17 @@
       "width": 1024,
       "height": 768,
       "title": "Services — Erster Mond",
-      "description": "Website design and development, custom software, business automation, integrations and digital products. How Erster Mond works, what it delivers and what a project includes.",
+      "description": "Design, engineering and systems. How Erster Mond shapes digital strategy, builds websites and software, and connects the infrastructure behind them.",
       "h1Count": 1,
       "h1": [
-        "Six disciplines, one continuous line."
+        "Design, engineering, systems."
       ],
       "scrollWidth": 1009,
       "clientWidth": 1024,
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -732,12 +719,9 @@
         "/studio",
         "/services",
         "/contact",
-        "#website-design",
-        "#website-development",
-        "#custom-software",
-        "#business-automation",
-        "#integrations",
-        "#digital-products",
+        "#design",
+        "#engineering",
+        "#systems",
         "/imprint",
         "/privacy"
       ],
@@ -764,7 +748,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -799,7 +783,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -834,7 +818,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -869,7 +853,7 @@
       "bodyScrollWidth": 1009,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "86.016px",
+      "h1Size": "73.728px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -898,14 +882,14 @@
       "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
       "h1Count": 1,
       "h1": [
-        "Websites, software, and the systems between them."
+        "Websites. Software. Systems."
       ],
       "scrollWidth": 753,
       "clientWidth": 768,
       "bodyScrollWidth": 753,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
+      "h1Size": "154.223px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -914,15 +898,10 @@
         "/studio",
         "/services",
         "/contact",
+        "#work",
         "/work/relay",
         "/work/kiln-and-co",
         "/work/meridian",
-        "/services#website-design",
-        "/services#website-development",
-        "/services#custom-software",
-        "/services#business-automation",
-        "/services#integrations",
-        "/services#digital-products",
         "/imprint",
         "/privacy"
       ],
@@ -1157,10 +1136,10 @@
       "width": 768,
       "height": 1024,
       "title": "Services — Erster Mond",
-      "description": "Website design and development, custom software, business automation, integrations and digital products. How Erster Mond works, what it delivers and what a project includes.",
+      "description": "Design, engineering and systems. How Erster Mond shapes digital strategy, builds websites and software, and connects the infrastructure behind them.",
       "h1Count": 1,
       "h1": [
-        "Six disciplines, one continuous line."
+        "Design, engineering, systems."
       ],
       "scrollWidth": 753,
       "clientWidth": 768,
@@ -1176,12 +1155,9 @@
         "/studio",
         "/services",
         "/contact",
-        "#website-design",
-        "#website-development",
-        "#custom-software",
-        "#business-automation",
-        "#integrations",
-        "#digital-products",
+        "#design",
+        "#engineering",
+        "#systems",
         "/imprint",
         "/privacy"
       ],
@@ -1342,14 +1318,14 @@
       "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
       "h1Count": 1,
       "h1": [
-        "Websites, software, and the systems between them."
+        "Websites. Software. Systems."
       ],
       "scrollWidth": 390,
       "clientWidth": 390,
       "bodyScrollWidth": 390,
       "fonts": "loaded",
       "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "41.6px",
+      "h1Size": "79.65px",
       "overflow": [],
       "internalLinks": [
         "#main",
@@ -1358,15 +1334,10 @@
         "/studio",
         "/services",
         "/contact",
+        "#work",
         "/work/relay",
         "/work/kiln-and-co",
         "/work/meridian",
-        "/services#website-design",
-        "/services#website-development",
-        "/services#custom-software",
-        "/services#business-automation",
-        "/services#integrations",
-        "/services#digital-products",
         "/imprint",
         "/privacy"
       ],
@@ -1601,10 +1572,10 @@
       "width": 390,
       "height": 844,
       "title": "Services — Erster Mond",
-      "description": "Website design and development, custom software, business automation, integrations and digital products. How Erster Mond works, what it delivers and what a project includes.",
+      "description": "Design, engineering and systems. How Erster Mond shapes digital strategy, builds websites and software, and connects the infrastructure behind them.",
       "h1Count": 1,
       "h1": [
-        "Six disciplines, one continuous line."
+        "Design, engineering, systems."
       ],
       "scrollWidth": 390,
       "clientWidth": 390,
@@ -1620,12 +1591,9 @@
         "/studio",
         "/services",
         "/contact",
-        "#website-design",
-        "#website-development",
-        "#custom-software",
-        "#business-automation",
-        "#integrations",
-        "#digital-products",
+        "#design",
+        "#engineering",
+        "#systems",
         "/imprint",
         "/privacy"
       ],
@@ -1825,9 +1793,10 @@
         }
       },
       "honeypot": {
-        "status": 200,
+        "status": 429,
         "body": {
-          "ok": true
+          "ok": false,
+          "error": "Too many messages from this connection. Please try again later or email hello@erstermond.studio."
         }
       }
     },

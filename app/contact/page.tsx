@@ -20,17 +20,11 @@ export default function ContactPage() {
   return (
     <>
       <PageHeader
-        index="03"
         eyebrow="Contact"
         aside={site.availability}
         lines={["Tell us what", "you're making."]}
         lede={
-          <p>
-            A short note is enough to start. Tell us what the business does, what
-            is not working, and what a good outcome would look like — a site, a
-            piece of software, a process that needs joining up. If it is useful,
-            include a timeline and a budget range.
-          </p>
+          <p>A short note is enough.</p>
         }
       />
 
@@ -58,11 +52,6 @@ export default function ContactPage() {
             </div>
 
             <div className="mt-10 border-t border-rule pt-4">
-              <p className="meta text-graphite">Availability</p>
-              <p className="mt-3 text-[15px]">{site.availability}</p>
-            </div>
-
-            <div className="mt-10 border-t border-rule pt-4">
               <p className="meta text-graphite">Elsewhere</p>
               <ul className="mt-3 space-y-2 text-[14px]">
                 {site.socials.map((social) => (
@@ -79,21 +68,6 @@ export default function ContactPage() {
                 ))}
               </ul>
             </div>
-
-            <div className="mt-10 border-t border-rule pt-4">
-              <p className="meta text-graphite">What helps</p>
-              <ul className="mt-3 space-y-2 text-[14px] leading-relaxed text-graphite">
-                <li>What the business does, in a sentence.</li>
-                <li>The problem, as you see it.</li>
-                <li>Links to anything current.</li>
-                <li>A rough timeline and budget.</li>
-              </ul>
-            </div>
-
-            <p className="meta mt-10 max-w-[30ch] leading-[1.9] text-graphite">
-              No newsletter, no automated follow-up. Your message goes to the
-              studio and stays there.
-            </p>
           </aside>
         </div>
       </section>

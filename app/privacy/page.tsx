@@ -14,7 +14,6 @@ export default function PrivacyPage() {
   return (
     <>
       <PageHeader
-        index="05"
         eyebrow="Legal"
         aside="Privacy"
         lines={["Privacy."]}

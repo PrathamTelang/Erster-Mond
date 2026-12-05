@@ -7,7 +7,6 @@
  */
 export const site = {
   name: "Erster Mond",
-  tagline: "Creative technology & digital solutions",
   description:
     "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
   // PLACEHOLDER: confirm the production domain.

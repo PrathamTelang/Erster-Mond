@@ -13,7 +13,6 @@ export default function ImprintPage() {
   return (
     <>
       <PageHeader
-        index="04"
         eyebrow="Legal"
         aside="Imprint"
         lines={["Imprint."]}

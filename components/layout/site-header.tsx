@@ -149,16 +149,13 @@ export function SiteHeader() {
             className="wrap flex flex-1 flex-col justify-center py-10"
           >
             <ul className="space-y-1">
-              {site.nav.map((item, index) => (
+              {site.nav.map((item) => (
                 <li key={item.href} className="menu-item overflow-hidden">
                   <Link
                     href={item.href}
                     onClick={() => setOpen(false)}
                     className="group flex items-baseline gap-4 py-2"
                   >
-                    <span className="meta text-graphite">
-                      0{index + 1}
-                    </span>
                     <span className="display-l text-[clamp(2.5rem,9vw,5rem)] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-2">
                       {item.label}
                     </span>
@@ -168,7 +165,7 @@ export function SiteHeader() {
             </ul>
           </nav>
 
-          <div className="wrap grid shrink-0 gap-6 border-t border-rule py-6 text-[13px] sm:grid-cols-3">
+          <div className="wrap flex shrink-0 flex-wrap items-center justify-between gap-6 border-t border-rule py-6 text-[13px]">
             <div>
               <p className="meta mb-2 text-graphite">Enquiries</p>
               <a
@@ -178,26 +175,7 @@ export function SiteHeader() {
                 {site.email}
               </a>
             </div>
-            <div>
-              <p className="meta mb-2 text-graphite">Elsewhere</p>
-              <ul className="flex flex-wrap gap-x-4 gap-y-1">
-                {site.socials.map((social) => (
-                  <li key={social.label}>
-                    <a
-                      href={social.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="link-underline inline-flex min-h-11 items-center text-ink/80 hover:text-ink"
-                    >
-                      {social.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="sm:text-right">
-              <p className="meta text-graphite">{site.availability}</p>
-            </div>
+            <p className="meta text-graphite">{site.availability}</p>
           </div>
         </div>
       </dialog>
