@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <div className="wrap flex min-h-[calc(100svh-var(--header-h))] flex-col justify-center py-[clamp(4rem,10vw,9rem)]">
-      <div className="meta flex items-baseline justify-between gap-4 border-t border-rule pt-3 text-graphite">
+      <div className="meta flex items-baseline justify-between gap-4 pt-3 text-graphite">
         <span>
           <span className="text-ink">404</span>
           <span className="mx-2">—</span>
@@ -28,7 +28,7 @@ export default function NotFound() {
       </p>
 
       <nav aria-label="Helpful links" className="mt-12">
-        <ul className="flex flex-wrap gap-x-8 gap-y-4 border-t border-rule pt-5">
+        <ul className="flex flex-wrap gap-x-8 gap-y-4 pt-5">
           {[
             { href: "/", label: "Home" },
             { href: "/work", label: "Work" },

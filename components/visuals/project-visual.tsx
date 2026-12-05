@@ -188,7 +188,7 @@ function RelayFlow() {
                 y={stage.y + 16}
                 fill={C.graphite}
                 fontSize="15"
-                fontFamily="var(--font-jetbrains), monospace"
+                fontFamily="var(--font-archivo), Arial, sans-serif"
                 letterSpacing="2"
               >
                 {stage.detail.toUpperCase()}
@@ -265,7 +265,7 @@ function RelayLedger() {
                 y={y}
                 fill={C.graphite}
                 fontSize="14"
-                fontFamily="var(--font-jetbrains), monospace"
+                fontFamily="var(--font-archivo), Arial, sans-serif"
                 letterSpacing="1.5"
               >
                 {row[0]}
@@ -286,7 +286,7 @@ function RelayLedger() {
                 y={y}
                 fill={isException ? C.signal : C.graphite}
                 fontSize="13"
-                fontFamily="var(--font-jetbrains), monospace"
+                fontFamily="var(--font-archivo), Arial, sans-serif"
                 letterSpacing="1.5"
               >
                 {row[2].toUpperCase()}
@@ -296,7 +296,7 @@ function RelayLedger() {
                 y={y + 2}
                 fill={C.ink}
                 fontSize="21"
-                fontFamily="var(--font-jetbrains), monospace"
+                fontFamily="var(--font-archivo), Arial, sans-serif"
                 textAnchor="end"
               >
                 {row[3]}
@@ -320,7 +320,7 @@ function RelayLedger() {
           y="1130"
           fill={C.graphite}
           fontSize="14"
-          fontFamily="var(--font-jetbrains), monospace"
+          fontFamily="var(--font-archivo), Arial, sans-serif"
           letterSpacing="2"
         >
           TOTAL / 05 ORDERS
@@ -389,7 +389,7 @@ function RelayMap() {
               y={node.y - 30}
               fill={C.ink}
               fontSize="15"
-              fontFamily="var(--font-jetbrains), monospace"
+              fontFamily="var(--font-archivo), Arial, sans-serif"
               letterSpacing="2"
               textAnchor="middle"
             >
@@ -400,7 +400,7 @@ function RelayMap() {
               y={node.y + 34}
               fill={C.graphite}
               fontSize="12"
-              fontFamily="var(--font-jetbrains), monospace"
+              fontFamily="var(--font-archivo), Arial, sans-serif"
               letterSpacing="1.2"
               textAnchor="middle"
             >

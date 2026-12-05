@@ -1,10 +1,9 @@
 ﻿import Link from "next/link";
-import { ArrowDownRight, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { MaskLines } from "@/components/motion/mask-lines";
 import { Reveal } from "@/components/motion/reveal";
 import { ContactCta } from "@/components/sections/contact-cta";
 import { ProcessSection } from "@/components/sections/process";
-import { SystemsSection } from "@/components/sections/systems";
 import { ActionLink } from "@/components/ui/action-link";
 import { SectionHead } from "@/components/ui/section-head";
 import { ProjectCard } from "@/components/work/project-card";
@@ -19,14 +18,10 @@ export default function HomePage() {
     <>
       <section
         aria-labelledby="hero-title"
-        className="hero relative isolate overflow-hidden border-b border-rule"
+        className="hero relative isolate overflow-hidden"
       >
         <div className="hero-shell wrap relative z-10 flex min-h-[calc(100svh-var(--header-h))] flex-col items-center pb-6 pt-[clamp(1.25rem,3vw,2.5rem)] text-center">
-          <p className="meta text-graphite">
-            Independent creative technology company
-          </p>
-
-          <div className="hero-copy mt-auto flex w-full flex-col items-center pt-[clamp(2.5rem,7vh,5rem)]">
+          <div className="hero-copy my-auto flex w-full flex-col items-center pt-[clamp(2.5rem,7vh,5rem)]">
             <h1
               id="hero-title"
               aria-label="We make digital matter."
@@ -34,20 +29,18 @@ export default function HomePage() {
             >
               <MaskLines
                 className="flex flex-col items-center"
+                lineClassName="whitespace-nowrap"
                 onLoad
                 delay={0.1}
                 lines={[
                   "We make",
-                  "digital",
-                  <span key="matter" className="serif-italic font-normal">
-                    matter.
-                  </span>,
+                  "digital matter.",
                 ]}
               />
             </h1>
 
-            <div className="mt-[clamp(2rem,4vw,3rem)] w-full max-w-[46rem] border-t border-rule pt-6">
-              <p className="mx-auto max-w-[36ch] text-[15px] leading-[1.6] text-graphite">
+            <div className="mt-[clamp(2rem,4vw,3rem)] w-full max-w-[46rem] pt-6">
+              <p className="mx-auto max-w-[36ch] text-[15px] leading-[1.6] text-ink">
                 We build digital experiences and systems that move businesses
                 forward.
               </p>
@@ -55,16 +48,6 @@ export default function HomePage() {
                 <ActionLink href="/work">Selected work</ActionLink>
               </div>
             </div>
-          </div>
-
-          <div className="mt-[clamp(1.5rem,4vh,2.5rem)] flex w-full max-w-[46rem] items-center justify-center border-t border-rule pt-4">
-            <a
-              href="#work"
-              className="meta inline-flex min-h-11 items-center gap-3 text-graphite transition-colors hover:text-ink"
-            >
-              Scroll to work
-              <ArrowDownRight aria-hidden="true" className="h-3.5 w-3.5" />
-            </a>
           </div>
         </div>
       </section>
@@ -137,8 +120,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <SystemsSection />
-
       <section aria-labelledby="services-title" className="wrap py-[clamp(5rem,10vw,9rem)]">
         <SectionHead
           title="Disciplines"
@@ -162,7 +143,7 @@ export default function HomePage() {
 
           <div className="col-span-4 md:col-span-8 lg:col-span-7 lg:col-start-6">
             {services.map((service) => (
-              <article key={service.slug} className="grid gap-4 border-t border-rule py-7 md:grid-cols-12 md:gap-x-6">
+              <article key={service.slug} className="grid gap-4 py-7 md:grid-cols-12 md:gap-x-6">
                 <div className="md:col-span-4">
                   <h3 className="display-m">{service.title}</h3>
                 </div>
@@ -171,7 +152,6 @@ export default function HomePage() {
                 </div>
               </article>
             ))}
-            <div className="border-t border-rule" />
           </div>
         </div>
       </section>

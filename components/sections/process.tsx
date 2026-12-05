@@ -35,7 +35,7 @@ export function ProcessSection() {
 
   return (
     <section className="wrap py-[clamp(5rem,10vw,9rem)]">
-      <div className="hairline flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 pt-3.5">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 pt-3.5">
         <p className="meta text-graphite">Process</p>
       </div>
 
@@ -90,7 +90,7 @@ export function ProcessSection() {
               key={step.title}
               onViewportEnter={() => setActive(index)}
               viewport={{ margin: "-45% 0px -45% 0px" }}
-              className="border-t border-rule py-8 lg:min-h-[46vh] lg:py-10"
+              className="py-8 lg:min-h-[46vh] lg:py-10"
             >
               <h3 className="display-m">{step.title}</h3>
               <p className="mt-5 max-w-[42ch] text-[clamp(1.05rem,1.3vw,1.3rem)] leading-relaxed">

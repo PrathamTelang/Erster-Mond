@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { Magnetic } from "@/components/motion/magnetic";
 import { ActionLink } from "@/components/ui/action-link";
 
 export default function Error({
@@ -16,7 +17,7 @@ export default function Error({
 
   return (
     <div className="wrap flex min-h-[calc(100svh-var(--header-h))] flex-col justify-center py-[clamp(4rem,10vw,9rem)]">
-      <p className="meta border-t border-rule pt-3 text-graphite">
+      <p className="meta pt-3 text-graphite">
         <span className="text-ink">Error</span>
         <span className="mx-2">—</span>
         Something went wrong
@@ -32,13 +33,15 @@ export default function Error({
       </p>
 
       <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
-        <button
-          type="button"
-          onClick={reset}
-          className="inline-flex min-h-11 items-center bg-ink px-6 py-3 text-[13px] font-medium text-paper transition-colors hover:bg-graphite"
-        >
-          Try again
-        </button>
+        <Magnetic>
+          <button
+            type="button"
+            onClick={reset}
+            className="inline-flex min-h-11 items-center rounded-full bg-ink px-6 py-3 text-[14px] font-medium text-paper transition-colors hover:bg-graphite"
+          >
+            Try again
+          </button>
+        </Magnetic>
         <ActionLink href="/contact" variant="text">
           Contact the studio
         </ActionLink>

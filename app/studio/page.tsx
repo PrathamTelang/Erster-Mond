@@ -56,7 +56,7 @@ export default function StudioPage() {
         <div className="mt-[clamp(2rem,4vw,3.5rem)]">
           {principles.map((principle) => (
             <Reveal key={principle.title}>
-              <div className="grid grid-cols-4 gap-y-4 border-t border-rule py-7 md:grid-cols-12 md:gap-x-6">
+              <div className="grid grid-cols-4 gap-y-4 py-7 md:grid-cols-12 md:gap-x-6">
                 <h3 className="display-m col-span-4 max-w-[18ch] md:col-span-4">
                   {principle.title}
                 </h3>
@@ -66,7 +66,6 @@ export default function StudioPage() {
               </div>
             </Reveal>
           ))}
-          <div className="border-t border-rule" />
         </div>
       </section>
 
@@ -74,7 +73,7 @@ export default function StudioPage() {
         aria-labelledby="name-title"
         className="wrap pb-[clamp(4rem,8vw,7rem)]"
       >
-        <div className="grid grid-cols-4 gap-y-10 border-t border-rule pt-4 md:grid-cols-12 md:gap-x-6">
+        <div className="grid grid-cols-4 gap-y-10 pt-4 md:grid-cols-12 md:gap-x-6">
           <Reveal className="col-span-4 md:col-span-5">
             <StudioPlate />
           </Reveal>

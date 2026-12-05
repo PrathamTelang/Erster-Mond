@@ -39,7 +39,7 @@ export default function WorkPage() {
                     className="group block"
                     aria-label={`${project.title} — ${project.kind.toLowerCase()} project`}
                   >
-                    <div className="meta flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-t border-rule pt-3 text-graphite">
+                    <div className="meta flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 pt-3 text-graphite">
                       <span className="flex items-baseline gap-4">
                         <span>{project.kind}</span>
                         <span className="hidden sm:inline">

@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
+import { Magnetic } from "@/components/motion/magnetic";
 import { site } from "@/lib/site";
 
 type Status = "idle" | "submitting" | "sent" | "error" | "unconfigured";
@@ -268,17 +269,19 @@ export function ContactForm({ configured }: { configured: boolean }) {
       </div>
 
       <div className="flex flex-col gap-4 pt-2 sm:flex-row sm:items-center sm:justify-between">
-        <button
-          type="submit"
-          disabled={busy || blocked}
-          className="group inline-flex min-h-12 items-center justify-center gap-2.5 bg-ink px-7 py-3.5 text-[13px] font-medium text-paper transition-colors duration-300 hover:bg-graphite disabled:cursor-not-allowed disabled:border disabled:border-rule disabled:bg-transparent disabled:text-graphite"
-        >
-          {busy ? "Sending…" : "Send enquiry"}
-          <ArrowUpRight
-            aria-hidden="true"
-            className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-          />
-        </button>
+        <Magnetic>
+          <button
+            type="submit"
+            disabled={busy || blocked}
+            className="group inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-ink px-7 py-3.5 text-[14px] font-medium text-paper transition-colors duration-300 hover:bg-graphite disabled:cursor-not-allowed disabled:border disabled:border-rule disabled:bg-transparent disabled:text-graphite"
+          >
+            {busy ? "Sending…" : "Send enquiry"}
+            <ArrowUpRight
+              aria-hidden="true"
+              className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+            />
+          </button>
+        </Magnetic>
         <p className="meta max-w-[30ch] leading-[1.7] text-graphite">
           Name, email and message are required. Nothing else is.
         </p>

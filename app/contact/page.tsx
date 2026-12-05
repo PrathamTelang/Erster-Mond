@@ -32,7 +32,7 @@ export default function ContactPage() {
         aria-labelledby="enquiry-title"
         className="wrap pb-[clamp(5rem,9vw,8rem)]"
       >
-        <div className="grid grid-cols-4 gap-y-12 border-t border-rule pt-5 md:grid-cols-12 md:gap-x-6">
+        <div className="grid grid-cols-4 gap-y-12 pt-5 md:grid-cols-12 md:gap-x-6">
           <div className="col-span-4 md:col-span-7">
             <h2 id="enquiry-title" className="meta mb-7 text-graphite">
               Project enquiry
@@ -41,7 +41,7 @@ export default function ContactPage() {
           </div>
 
           <aside className="col-span-4 md:col-span-4 md:col-start-9">
-            <div className="border-t border-rule pt-4">
+            <div className="pt-4">
               <p className="meta text-graphite">Write directly</p>
               <a
                 href={`mailto:${site.email}`}
@@ -51,7 +51,7 @@ export default function ContactPage() {
               </a>
             </div>
 
-            <div className="mt-10 border-t border-rule pt-4">
+            <div className="mt-10 pt-4">
               <p className="meta text-graphite">Elsewhere</p>
               <ul className="mt-3 space-y-2 text-[14px]">
                 {site.socials.map((social) => (

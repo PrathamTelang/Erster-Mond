@@ -53,7 +53,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
     <>
       <article>
         <header className="wrap pt-[clamp(2rem,4vw,3.5rem)]">
-          <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-t border-rule pt-3 text-graphite">
+          <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 pt-3 text-graphite">
             <Link
               href="/work"
               className="link-underline inline-flex min-h-11 items-center gap-2 text-ink"
@@ -91,7 +91,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
           aria-labelledby="context-title"
           className="wrap py-[clamp(4rem,8vw,7rem)]"
         >
-          <div className="grid grid-cols-4 gap-y-10 border-t border-rule pt-4 md:grid-cols-12 md:gap-x-6">
+          <div className="grid grid-cols-4 gap-y-10 pt-4 md:grid-cols-12 md:gap-x-6">
             <div className="col-span-4 md:col-span-3">
               <h2 id="context-title" className="meta text-graphite">
                 Context
@@ -111,7 +111,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
           aria-labelledby="approach-title"
           className="wrap pb-[clamp(4rem,8vw,7rem)]"
         >
-          <div className="border-t border-rule pt-4">
+          <div className="pt-4">
             <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">
               <h2 id="approach-title">Approach</h2>
             </div>
@@ -156,7 +156,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
 
         <section
           aria-labelledby="artifact-title"
-          className="border-y border-rule bg-paper-deep/70 py-[clamp(3.5rem,7vw,6rem)]"
+          className="bg-paper-deep/70 py-[clamp(3.5rem,7vw,6rem)]"
         >
           <div className="wrap">
             <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">

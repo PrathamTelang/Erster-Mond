@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { Magnetic } from "@/components/motion/magnetic";
 
 type ActionLinkProps = {
   href: string;
@@ -17,11 +18,13 @@ export function ActionLink({
   external = false,
 }: ActionLinkProps) {
   const base =
-    "group inline-flex items-center justify-center gap-2.5 text-[13px] font-medium tracking-[-0.005em] transition-colors duration-300";
+    "group inline-flex items-center justify-center gap-2.5 text-[14px] font-medium tracking-[-0.005em] transition-colors duration-300";
 
   const styles = {
-    solid: "border border-ink bg-ink px-6 py-3.5 text-paper hover:bg-transparent hover:text-ink min-h-11",
-    light: "border border-ink bg-transparent px-6 py-3.5 text-ink hover:bg-ink hover:text-paper min-h-11",
+    solid:
+      "rounded-full border border-ink bg-ink px-6 py-3.5 text-paper hover:bg-transparent hover:text-ink min-h-11",
+    light:
+      "rounded-full border border-ink bg-transparent px-6 py-3.5 text-ink hover:bg-ink hover:text-paper min-h-11",
     text: "link-underline py-1 text-ink hover:text-graphite min-h-11",
   }[variant];
 
@@ -35,22 +38,20 @@ export function ActionLink({
     </>
   );
 
-  if (external) {
-    return (
-      <a
-        href={href}
-        target="_blank"
-        rel="noreferrer"
-        className={`${base} ${styles} ${className}`}
-      >
-        {content}
-      </a>
-    );
-  }
-
-  return (
+  const link = external ? (
+    <a
+      href={href}
+      target="_blank"
+      rel="noreferrer"
+      className={`${base} ${styles} ${className}`}
+    >
+      {content}
+    </a>
+  ) : (
     <Link href={href} className={`${base} ${styles} ${className}`}>
       {content}
     </Link>
   );
+
+  return <Magnetic>{link}</Magnetic>;
 }

@@ -20,7 +20,7 @@ export default function PrivacyPage() {
       />
 
       <div className="wrap pb-[clamp(4rem,8vw,7rem)]">
-        <div className="grid grid-cols-4 gap-y-10 border-t border-rule pt-5 md:grid-cols-12 md:gap-x-6">
+        <div className="grid grid-cols-4 gap-y-10 pt-5 md:grid-cols-12 md:gap-x-6">
           <p className="meta col-span-4 leading-[1.8] text-graphite md:col-span-3">
             Last updated
             <br />

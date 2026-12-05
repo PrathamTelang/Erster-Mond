@@ -4,9 +4,9 @@ import { site } from "@/lib/site";
 
 export function ContactCta() {
   return (
-    <section className="relative overflow-hidden border-t border-rule text-ink">
+    <section className="relative overflow-hidden text-ink">
       <div className="wrap py-[clamp(5rem,11vw,10rem)]">
-        <p className="meta border-t border-rule pt-3.5 text-graphite">
+        <p className="meta pt-3.5 text-graphite">
           Contact
         </p>
 
@@ -17,7 +17,7 @@ export function ContactCta() {
         </Reveal>
 
         <Reveal delay={0.08}>
-          <div className="mt-12 flex flex-col gap-8 border-t border-rule pt-8 md:flex-row md:items-end md:justify-between">
+          <div className="mt-12 flex flex-col gap-8 pt-8 md:flex-row md:items-end md:justify-between">
             <a
               href={`mailto:${site.email}`}
               className="link-underline inline-flex min-h-11 items-center text-[clamp(1.35rem,4.4vw,3.75rem)] font-medium tracking-[-0.03em]"

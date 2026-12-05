@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, Instrument_Serif, JetBrains_Mono } from "next/font/google";
+import { Archivo, Instrument_Serif } from "next/font/google";
+import localFont from "next/font/local";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { SmoothScroll } from "@/components/motion/smooth-scroll";
 import { MoonBackdrop } from "@/components/visuals/moon-backdrop";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -14,13 +16,6 @@ const archivo = Archivo({
   fallback: ["Helvetica Neue", "Helvetica", "Arial", "sans-serif"],
 });
 
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-jetbrains",
-  fallback: ["SFMono-Regular", "Consolas", "monospace"],
-});
-
 const instrument = Instrument_Serif({
   subsets: ["latin"],
   weight: "400",
@@ -28,6 +23,15 @@ const instrument = Instrument_Serif({
   display: "swap",
   variable: "--font-instrument",
   fallback: ["Georgia", "Times New Roman", "serif"],
+});
+
+const humane = localFont({
+  src: "./fonts/HumaneV2-SemiBold.ttf",
+  weight: "600",
+  style: "normal",
+  display: "swap",
+  variable: "--font-humane",
+  fallback: ["Arial Narrow", "Arial", "sans-serif"],
 });
 
 export const metadata: Metadata = {
@@ -76,9 +80,10 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${archivo.variable} ${jetbrains.variable} ${instrument.variable}`}
+      className={`${archivo.variable} ${instrument.variable} ${humane.variable}`}
     >
       <body>
+        <SmoothScroll />
         <MoonBackdrop />
         <a className="skip-link meta" href="#main">
           Skip to content

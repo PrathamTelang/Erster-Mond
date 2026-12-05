@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, X } from "lucide-react";
 import { Wordmark } from "@/components/layout/wordmark";
+import { Magnetic } from "@/components/motion/magnetic";
 import { site } from "@/lib/site";
 
 function isCurrent(pathname: string, href: string) {
@@ -67,7 +68,7 @@ export function SiteHeader() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-3 z-50 mx-auto w-[calc(100%_-_1.25rem)] max-w-[var(--max)] rounded-[1.75rem] border border-rule bg-transparent backdrop-blur-xl transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] sm:top-4 sm:w-[calc(100%_-_2rem)] ${
+        className={`fixed inset-x-0 top-3 z-50 mx-auto w-[calc(100%_-_1.25rem)] max-w-[var(--max)] rounded-[1.75rem] bg-transparent backdrop-blur-xl transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] sm:top-4 sm:w-[calc(100%_-_2rem)] lg:w-3/4 ${
           hidden ? "-translate-y-[200%]" : "translate-y-0"
         }`}
       >
@@ -80,11 +81,7 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 aria-current={isCurrent(pathname, item.href) ? "page" : undefined}
-                className={`link-underline text-[13.5px] tracking-[-0.01em] transition-colors ${
-                  isCurrent(pathname, item.href)
-                    ? "text-ink"
-                    : "text-graphite hover:text-ink"
-                }`}
+                className="link-underline text-[13.5px] tracking-[-0.01em] text-ink transition-colors"
               >
                 {item.label}
               </Link>
@@ -92,16 +89,20 @@ export function SiteHeader() {
           </nav>
 
           <div className="flex items-center gap-3 md:gap-5">
-            <Link
-              href="/contact"
-              className="group hidden items-center gap-2 bg-ink px-5 py-3 text-[12.5px] font-medium text-paper transition-colors duration-300 hover:bg-graphite sm:inline-flex"
-            >
-              Start a project
-              <ArrowUpRight
-                aria-hidden="true"
-                className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-              />
-            </Link>
+            <span className="hidden sm:inline-flex">
+              <Magnetic>
+                <Link
+                  href="/contact"
+                  className="group inline-flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-[13.5px] font-medium text-paper transition-colors duration-300 hover:bg-graphite"
+                >
+                  Start a project
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                  />
+                </Link>
+              </Magnetic>
+            </span>
 
             <button
               type="button"
@@ -131,7 +132,7 @@ export function SiteHeader() {
         className="menu-dialog m-0 h-[100dvh] max-h-none w-full max-w-none border-0 bg-paper p-0 text-ink"
       >
         <div className="flex h-full flex-col">
-          <div className="wrap flex h-[var(--header-h)] shrink-0 items-center justify-between border-b border-rule">
+          <div className="wrap flex h-[var(--header-h)] shrink-0 items-center justify-between">
             <Wordmark className="text-[17px] md:text-[18px]" markId="menu" />
             <button
               type="button"
@@ -165,7 +166,7 @@ export function SiteHeader() {
             </ul>
           </nav>
 
-          <div className="wrap flex shrink-0 flex-wrap items-center justify-between gap-6 border-t border-rule py-6 text-[13px]">
+          <div className="wrap flex shrink-0 flex-wrap items-center justify-between gap-6 py-6 text-[13px]">
             <div>
               <p className="meta mb-2 text-graphite">Enquiries</p>
               <a

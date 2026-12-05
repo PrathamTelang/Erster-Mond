@@ -46,7 +46,7 @@ export function ProjectCard({
         className="group block"
         aria-label={`${project.title} — ${project.kind.toLowerCase()} project`}
       >
-        <div className="meta flex items-baseline justify-between gap-4 border-t border-rule pt-3 text-graphite">
+        <div className="meta flex items-baseline justify-between gap-4 pt-3 text-graphite">
           <span>{project.kind}</span>
           <span>{project.year}</span>
         </div>

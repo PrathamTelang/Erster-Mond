@@ -134,8 +134,6 @@ export function MoonBackdrop() {
 
         {enabled ? <MoonCanvasLayer /> : null}
       </div>
-
-      <div className="moon-veil" />
     </div>
   );
 }
