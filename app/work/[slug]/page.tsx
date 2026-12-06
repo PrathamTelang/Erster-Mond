@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
@@ -30,11 +30,11 @@ export async function generateMetadata({
   if (!project) return {};
 
   return {
-    title: `${project.title} — Concept`,
+    title: `${project.title} â€” Concept`,
     description: project.summary,
     alternates: { canonical: `/work/${project.slug}` },
     openGraph: {
-      title: `${project.title} — Concept — Erster Mond`,
+      title: `${project.title} â€” Concept â€” Erster Mond`,
       description: project.summary,
       url: `/work/${project.slug}`,
     },
@@ -53,7 +53,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
     <>
       <article>
         <header className="wrap pt-[clamp(2rem,4vw,3.5rem)]">
-          <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 pt-3 text-graphite">
+          <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 pt-3 text-ink">
             <Link
               href="/work"
               className="link-underline inline-flex min-h-11 items-center gap-2 text-ink"
@@ -93,7 +93,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
         >
           <div className="grid grid-cols-4 gap-y-10 pt-4 md:grid-cols-12 md:gap-x-6">
             <div className="col-span-4 md:col-span-3">
-              <h2 id="context-title" className="meta text-graphite">
+              <h2 id="context-title" className="meta text-ink">
                 Context
               </h2>
             </div>
@@ -112,7 +112,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
           className="wrap pb-[clamp(4rem,8vw,7rem)]"
         >
           <div className="pt-4">
-            <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">
+            <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-ink">
               <h2 id="approach-title">Approach</h2>
             </div>
           </div>
@@ -143,7 +143,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
                       <h3 className="display-m mt-4 max-w-[16ch]">
                         {item.title}
                       </h3>
-                      <p className="mt-4 max-w-[40ch] text-[15px] leading-relaxed text-graphite">
+                      <p className="mt-4 max-w-[40ch] text-[20px] leading-relaxed text-ink">
                         {item.body}
                       </p>
                     </div>
@@ -159,7 +159,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
           className="bg-paper-deep/70 py-[clamp(3.5rem,7vw,6rem)]"
         >
           <div className="wrap">
-            <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">
+            <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-ink">
               <h2 id="artifact-title">Artifact</h2>
             </div>
 
@@ -174,10 +174,10 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
             href={`/work/${next.slug}`}
             className="group block pt-5"
           >
-            <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-graphite">
+            <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-ink">
               <span>Next project</span>
               <span>
-                {next.kind} · {next.year}
+                {next.kind} Â· {next.year}
               </span>
             </div>
             <div className="mt-6 flex items-baseline justify-between gap-6">
@@ -186,7 +186,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
               </span>
               <ArrowUpRight
                 aria-hidden="true"
-                className="h-8 w-8 shrink-0 text-graphite transition-all duration-500 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-ink sm:h-12 sm:w-12"
+                className="h-8 w-8 shrink-0 text-ink transition-all duration-500 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-ink sm:h-12 sm:w-12"
               />
             </div>
           </Link>
@@ -197,3 +197,5 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
     </>
   );
 }
+
+

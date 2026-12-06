@@ -35,14 +35,14 @@ export function StudioPlate() {
 
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,2.4vw,2rem)]">
         <div className="flex items-start justify-between gap-4">
-          <p className="meta text-graphite">Erster Mond</p>
-          <p className="meta text-graphite">Studio</p>
+          <p className="meta text-ink">Erster Mond</p>
+          <p className="meta text-ink">Studio</p>
         </div>
         <div>
           <p className="serif-italic text-[clamp(2.5rem,7vw,5rem)] leading-[0.9] tracking-[-0.03em]">
             first moon.
           </p>
-          <p className="meta mt-5 text-graphite">
+          <p className="meta mt-5 text-ink">
             Design and build, one team.
           </p>
         </div>
@@ -50,3 +50,4 @@ export function StudioPlate() {
     </div>
   );
 }
+

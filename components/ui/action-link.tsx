@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Magnetic } from "@/components/motion/magnetic";
 
@@ -24,8 +24,8 @@ export function ActionLink({
     solid:
       "rounded-full border border-ink bg-ink px-6 py-3.5 text-paper hover:bg-transparent hover:text-ink min-h-11",
     light:
-      "rounded-full border border-ink bg-transparent px-6 py-3.5 text-ink hover:bg-ink hover:text-paper min-h-11",
-    text: "link-underline py-1 text-ink hover:text-graphite min-h-11",
+      "rounded-full px-6 py-3.5 text-ink min-h-11",
+    text: "link-underline py-1 text-ink hover:text-ink min-h-11",
   }[variant];
 
   const content = (
@@ -55,3 +55,4 @@ export function ActionLink({
 
   return <Magnetic>{link}</Magnetic>;
 }
+

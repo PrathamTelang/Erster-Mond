@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { ActionLink } from "@/components/ui/action-link";
 import { PageHeader } from "@/components/ui/page-header";
 import { SectionHead } from "@/components/ui/section-head";
@@ -60,7 +60,7 @@ export default function StudioPage() {
                 <h3 className="display-m col-span-4 max-w-[18ch] md:col-span-4">
                   {principle.title}
                 </h3>
-                <p className="col-span-4 max-w-[48ch] text-[15px] leading-relaxed text-graphite md:col-span-5 md:col-start-8">
+                <p className="col-span-4 max-w-[48ch] text-[20px] leading-relaxed text-ink md:col-span-5 md:col-start-8">
                   {principle.body}
                 </p>
               </div>
@@ -79,7 +79,7 @@ export default function StudioPage() {
           </Reveal>
 
           <div className="col-span-4 md:col-span-6 md:col-start-7 md:self-end">
-            <p className="meta text-graphite">The name</p>
+            <p className="meta text-ink">The name</p>
             <h2 id="name-title" className="display-l mt-4 max-w-[12ch]">
               First moon.
             </h2>
@@ -102,3 +102,5 @@ export default function StudioPage() {
     </>
   );
 }
+
+

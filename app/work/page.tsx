@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Reveal } from "@/components/motion/reveal";
@@ -19,7 +19,7 @@ export default function WorkPage() {
     <>
       <PageHeader
         eyebrow="Work"
-        aside="2025—2026"
+        aside="2025â€”2026"
         lines={["Selected", "work."]}
         lede={
           <p>
@@ -37,9 +37,9 @@ export default function WorkPage() {
                   <Link
                     href={`/work/${project.slug}`}
                     className="group block"
-                    aria-label={`${project.title} — ${project.kind.toLowerCase()} project`}
+                    aria-label={`${project.title} â€” ${project.kind.toLowerCase()} project`}
                   >
-                    <div className="meta flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 pt-3 text-graphite">
+                    <div className="meta flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 pt-3 text-ink">
                       <span className="flex items-baseline gap-4">
                         <span>{project.kind}</span>
                         <span className="hidden sm:inline">
@@ -68,7 +68,7 @@ export default function WorkPage() {
                       <h2 className="display-l col-span-4 max-w-[12ch] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] motion-safe:group-hover:translate-x-1 md:col-span-6">
                         {project.title}
                       </h2>
-                      <p className="col-span-4 max-w-[38ch] text-[15px] leading-relaxed text-graphite md:col-span-5 md:col-start-8 md:pt-2">
+                      <p className="col-span-4 max-w-[38ch] text-[20px] leading-relaxed text-ink md:col-span-5 md:col-start-8 md:pt-2">
                         {project.premise}
                       </p>
                     </div>
@@ -84,3 +84,5 @@ export default function WorkPage() {
     </>
   );
 }
+
+

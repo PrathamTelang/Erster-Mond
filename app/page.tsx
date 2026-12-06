@@ -1,15 +1,14 @@
 ﻿import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { MaskLines } from "@/components/motion/mask-lines";
+import { Magnetic } from "@/components/motion/magnetic";
 import { Reveal } from "@/components/motion/reveal";
 import { ContactCta } from "@/components/sections/contact-cta";
-import { ProcessSection } from "@/components/sections/process";
 import { ActionLink } from "@/components/ui/action-link";
 import { SectionHead } from "@/components/ui/section-head";
 import { ProjectCard } from "@/components/work/project-card";
 import { StudioPlate } from "@/components/visuals/studio-plate";
 import { projects } from "@/lib/projects";
-import { services } from "@/lib/services";
 
 export default function HomePage() {
   const [relay, kiln, meridian] = projects;
@@ -20,15 +19,15 @@ export default function HomePage() {
         aria-labelledby="hero-title"
         className="hero relative isolate overflow-hidden"
       >
-        <div className="hero-shell wrap relative z-10 flex min-h-[calc(100svh-var(--header-h))] flex-col items-center pb-6 pt-[clamp(1.25rem,3vw,2.5rem)] text-center">
-          <div className="hero-copy my-auto flex w-full flex-col items-center pt-[clamp(2.5rem,7vh,5rem)]">
+        <div className="hero-shell wrap relative z-10 flex min-h-[calc(100svh-var(--header-h))] flex-col items-start pb-6 pt-[clamp(1.25rem,3vw,2.5rem)] text-left">
+          <div className="hero-copy my-auto flex w-full flex-col items-start pt-[clamp(2.5rem,7vh,5rem)]">
             <h1
               id="hero-title"
               aria-label="We make digital matter."
               className="display-hero"
             >
               <MaskLines
-                className="flex flex-col items-center"
+                className="flex flex-col items-start"
                 lineClassName="whitespace-nowrap"
                 onLoad
                 delay={0.1}
@@ -39,59 +38,37 @@ export default function HomePage() {
               />
             </h1>
 
-            <div className="mt-[clamp(2rem,4vw,3rem)] w-full max-w-[46rem] pt-6">
-              <p className="mx-auto max-w-[36ch] text-[15px] leading-[1.6] text-ink">
-                We build digital experiences and systems that move businesses
-                forward.
-              </p>
-              <div className="mt-6 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
-                <ActionLink href="/work">Selected work</ActionLink>
-              </div>
-            </div>
+
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="position-title" className="wrap py-[clamp(5rem,10vw,9rem)]">
-        <SectionHead title="Premise" aside="A point of view" />
-
-        <div className="mt-[clamp(2.25rem,5vw,4.5rem)] grid grid-cols-4 gap-y-10 md:grid-cols-8 lg:grid-cols-12">
-          <div className="col-span-4 md:col-span-7 lg:col-span-8">
-            <h2 id="position-title" className="display-l max-w-[18ch]">
-              <MaskLines
-                lines={[
-                  "Most digital work stops",
-                  <span key="surface">
-                    at the{" "}
-                    <span className="serif-italic pr-[0.03em] font-normal">surface.</span>
-                  </span>,
-                ]}
-              />
-            </h2>
-          </div>
-
-          <div className="prose-edit col-span-4 md:col-span-5 md:col-start-3 lg:col-span-4 lg:col-start-9">
-            <Reveal>
-              <p>
-                A website is the front door. The work continues behind it:
-                orders, records, decisions.
-              </p>
-              <p>
-                We design and build the whole thing, so those parts agree.
-              </p>
-            </Reveal>
-          </div>
-        </div>
+      <section aria-labelledby="statement-title" className="wrap py-[clamp(2rem,4vw,3.5rem)]">
+        <h2 id="statement-title" className="display-l w-full">
+          <MaskLines
+            lines={[
+              "Making the internet a little less boring, one brand at a time",
+            ]}
+          />
+        </h2>
+        <p className="mt-6 max-w-[62ch] text-[20px] leading-relaxed text-ink md:text-[20px]">
+          We work with ambitious people and brands who want to do things
+          differently. From building standout identities to crafting digital
+          experiences, we mix good ideas, thoughtful design and technology to
+          make things that actually matter.
+        </p>
       </section>
 
       <section id="work" aria-labelledby="work-title" className="wrap py-[clamp(5rem,10vw,9rem)]">
         <SectionHead
           title="Selected work"
           aside={
-            <Link href="/work" className="link-underline inline-flex min-h-11 items-center gap-1.5 text-ink">
-              All work
-              <ArrowUpRight aria-hidden="true" className="h-3 w-3" />
-            </Link>
+            <Magnetic>
+              <Link href="/work" className="link-underline inline-flex min-h-11 items-center gap-1.5 text-ink">
+                All work
+                <ArrowUpRight aria-hidden="true" className="h-3 w-3" />
+              </Link>
+            </Magnetic>
           }
         />
 
@@ -99,7 +76,7 @@ export default function HomePage() {
           <h2 id="work-title" className="display-l col-span-4 max-w-[10ch] md:col-span-6">
             Made to be used.
           </h2>
-          <p className="col-span-4 max-w-[40ch] text-[15px] leading-relaxed text-graphite md:col-span-4 md:col-start-9 md:self-end">
+          <p className="col-span-4 max-w-[40ch] text-[20px] leading-relaxed text-ink md:col-span-4 md:col-start-9 md:self-end">
             Self-initiated concept studies in websites, software and systems.
           </p>
         </div>
@@ -120,43 +97,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section aria-labelledby="services-title" className="wrap py-[clamp(5rem,10vw,9rem)]">
-        <SectionHead
-          title="Disciplines"
-          aside={
-            <Link href="/services" className="link-underline inline-flex min-h-11 items-center gap-1.5 text-ink">
-              All services
-              <ArrowUpRight aria-hidden="true" className="h-3 w-3" />
-            </Link>
-          }
-        />
 
-        <div className="mt-[clamp(2.5rem,5vw,4.5rem)] grid grid-cols-4 gap-y-12 md:grid-cols-8 lg:grid-cols-12 lg:gap-x-6">
-          <div className="col-span-4 md:col-span-8 lg:col-span-4">
-            <h2 id="services-title" className="display-l max-w-[10ch]">
-              Design. Engineering. Systems.
-            </h2>
-            <p className="mt-7 max-w-[34ch] text-[15px] leading-relaxed text-graphite">
-              One team from first question to launch.
-            </p>
-          </div>
-
-          <div className="col-span-4 md:col-span-8 lg:col-span-7 lg:col-start-6">
-            {services.map((service) => (
-              <article key={service.slug} className="grid gap-4 py-7 md:grid-cols-12 md:gap-x-6">
-                <div className="md:col-span-4">
-                  <h3 className="display-m">{service.title}</h3>
-                </div>
-                <div className="md:col-span-8">
-                  <p className="max-w-[42ch] text-[15px] leading-relaxed text-graphite">{service.summary}</p>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <ProcessSection />
 
       <section aria-labelledby="studio-title" className="wrap py-[clamp(5rem,10vw,9rem)]">
         <SectionHead title="Studio" aside="Independent by design" />
@@ -187,3 +128,6 @@ export default function HomePage() {
     </>
   );
 }
+
+
+

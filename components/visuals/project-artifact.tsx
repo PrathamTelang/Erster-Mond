@@ -22,8 +22,8 @@ function BrowserFrame({
       <div
         className={`flex h-9 items-center gap-3 border-b px-4 ${
           dark
-            ? "border-rule bg-paper-mid text-ink/45"
-            : "border-ink/10 bg-paper-mid text-ink/45"
+            ? "border-rule bg-paper-mid text-ink"
+            : "border-ink/30 bg-paper-mid text-ink"
         }`}
       >
         <span className="w-6" aria-hidden="true" />
@@ -48,11 +48,11 @@ function RelayArtifact() {
   return (
     <BrowserFrame url="relay.systems">
       <div className="bg-paper-deep text-ink">
-        <div className="flex items-center justify-between border-b border-ink/10 px-4 py-3 sm:px-5">
+        <div className="flex items-center justify-between border-b border-ink/30 px-4 py-3 sm:px-5">
           <span className="text-[13px] font-medium tracking-[-0.03em]">
             Relay
           </span>
-          <span className="meta hidden text-[8px] text-graphite sm:block">
+          <span className="meta hidden text-[8px] text-ink sm:block">
             Operations / Week 12
           </span>
           <span className="meta flex items-center gap-1.5 text-[8px] text-signal">
@@ -62,10 +62,10 @@ function RelayArtifact() {
         </div>
 
         <div className="grid grid-cols-[1.35fr_0.65fr]">
-          <div className="border-r border-ink/10 p-4 sm:p-5">
+          <div className="border-r border-ink/30 p-4 sm:p-5">
             <div className="flex items-baseline justify-between gap-4">
-              <p className="meta text-[8px] text-graphite">Open orders / 04</p>
-              <p className="meta text-[8px] text-graphite">This week</p>
+              <p className="meta text-[8px] text-ink">Open orders / 04</p>
+              <p className="meta text-[8px] text-ink">This week</p>
             </div>
             <ul className="mt-4">
               {orders.map(([id, customer, status, total]) => {
@@ -73,20 +73,20 @@ function RelayArtifact() {
                 return (
                   <li
                     key={id}
-                    className={`grid grid-cols-[auto_1fr_auto] items-baseline gap-3 border-t border-ink/10 py-2.5 ${
+                    className={`grid grid-cols-[auto_1fr_auto] items-baseline gap-3 border-t border-ink/30 py-2.5 ${
                       exception ? "bg-signal/[0.06]" : ""
                     }`}
                   >
-                    <span className="meta text-[7px] text-graphite">{id}</span>
+                    <span className="meta text-[7px] text-ink">{id}</span>
                     <span className="text-[9px] sm:text-[10px]">{customer}</span>
                     <span
                       className={`meta text-[7px] ${
-                        exception ? "text-signal" : "text-graphite"
+                        exception ? "text-signal" : "text-ink"
                       }`}
                     >
                       {status}
                     </span>
-                    <span className="meta col-start-3 text-[7px] text-graphite">
+                    <span className="meta col-start-3 text-[7px] text-ink">
                       {total}
                     </span>
                   </li>
@@ -96,7 +96,7 @@ function RelayArtifact() {
           </div>
 
           <div className="p-4 sm:p-5">
-            <p className="meta text-[8px] text-graphite">Order 1044</p>
+            <p className="meta text-[8px] text-ink">Order 1044</p>
             <p className="mt-2 text-[clamp(0.8rem,1.7vw,1.2rem)] leading-[1.05] tracking-[-0.03em]">
               Field
               <br />
@@ -115,10 +115,10 @@ function RelayArtifact() {
                       index === 2 ? "bg-signal" : "bg-ink/15"
                     }`}
                   />
-                  <span className="meta text-[7px] text-graphite">{label}</span>
+                  <span className="meta text-[7px] text-ink">{label}</span>
                   <span
                     className={`meta ml-auto text-[7px] ${
-                      index === 2 ? "text-signal" : "text-ink/60"
+                      index === 2 ? "text-signal" : "text-ink"
                     }`}
                   >
                     {status}
@@ -132,11 +132,11 @@ function RelayArtifact() {
           </div>
         </div>
 
-        <div className="flex items-center justify-between border-t border-ink/10 px-4 py-3 sm:px-5">
-          <span className="meta text-[7px] text-graphite">
+        <div className="flex items-center justify-between border-t border-ink/30 px-4 py-3 sm:px-5">
+          <span className="meta text-[7px] text-ink">
             One source of truth / Shop + Stock + Ledger
           </span>
-          <span className="meta text-[7px] text-graphite">Concept</span>
+          <span className="meta text-[7px] text-ink">Concept</span>
         </div>
       </div>
     </BrowserFrame>
@@ -210,16 +210,16 @@ function MeridianArtifact() {
           <span className="text-[12px] uppercase tracking-[0.14em]">
             Meridian
           </span>
-          <span className="meta hidden text-[8px] text-ink/45 sm:block">
+          <span className="meta hidden text-[8px] text-ink sm:block">
             Work / Practice / Contact
           </span>
-          <span className="meta text-[8px] text-ink/45">Index</span>
+          <span className="meta text-[8px] text-ink">Index</span>
         </div>
 
         <div className="grid grid-cols-[1.1fr_0.9fr] items-stretch">
           <div className="flex flex-col justify-between p-4 sm:p-6">
             <div>
-              <p className="meta text-[8px] text-ink/40">Practice / 01</p>
+              <p className="meta text-[8px] text-ink">Practice / 01</p>
               <p className="mt-3 text-[clamp(1rem,2.6vw,2.2rem)] leading-[0.98] tracking-[-0.03em]">
                 Rooms
                 <br />
@@ -227,10 +227,10 @@ function MeridianArtifact() {
               </p>
             </div>
             <div className="mt-6 flex items-end justify-between gap-4">
-              <p className="max-w-[22ch] text-[8px] leading-relaxed text-ink/55 sm:text-[9px]">
+              <p className="max-w-[22ch] text-[8px] leading-relaxed text-ink sm:text-[9px]">
                 A practice for buildings and the rooms between them.
               </p>
-              <span className="meta whitespace-nowrap border-b border-ink/25 pb-1 text-[8px] text-ink/75">
+              <span className="meta whitespace-nowrap border-b border-ink/25 pb-1 text-[8px] text-ink">
                 View work →
               </span>
             </div>
@@ -245,10 +245,10 @@ function MeridianArtifact() {
         </div>
 
         <div className="flex items-center justify-between border-t border-rule px-4 py-3 sm:px-5">
-          <span className="meta text-[7px] text-ink/40">
+          <span className="meta text-[7px] text-ink">
             Index of rooms / 01—06
           </span>
-          <span className="meta text-[7px] text-ink/40">
+          <span className="meta text-[7px] text-ink">
             Selected work
           </span>
         </div>
@@ -334,5 +334,8 @@ export function ProjectArtifact({ variant }: ProjectArtifactProps) {
     </div>
   );
 }
+
+
+
 
 

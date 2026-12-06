@@ -1,4 +1,4 @@
-import type { PlateVariant } from "@/lib/projects";
+﻿import type { PlateVariant } from "@/lib/projects";
 
 type ProjectVisualProps = {
   variant: PlateVariant;
@@ -108,7 +108,7 @@ function RelayCover() {
 
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,2.6vw,2.5rem)] text-ink">
         <div className="flex items-start justify-between gap-6">
-          <p className="meta">Concept — 2026</p>
+          <p className="meta">Concept â€” 2026</p>
           <p className="meta hidden text-right sm:block">
             Custom software / Integrations
           </p>
@@ -118,11 +118,11 @@ function RelayCover() {
             <p className="display-l text-ink">
               Relay
             </p>
-            <p className="meta mt-4 text-ink/65">
+            <p className="meta mt-4 text-ink">
               One source of truth for the work.
             </p>
           </div>
-          <p className="meta hidden max-w-[18ch] text-right leading-[1.8] text-ink/55 md:block">
+          <p className="meta hidden max-w-[18ch] text-right leading-[1.8] text-ink md:block">
             Orders / Stock / Invoices / Dispatch
           </p>
         </div>
@@ -221,11 +221,11 @@ function RelayFlow() {
 
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <div className="flex items-start justify-between gap-4">
-          <p className="meta text-graphite">Order flow / 04 stages</p>
-          <p className="meta text-graphite">Concept — Relay</p>
+          <p className="meta text-ink">Order flow / 04 stages</p>
+          <p className="meta text-ink">Concept â€” Relay</p>
         </div>
         <div className="flex items-end justify-between gap-6">
-          <p className="meta text-graphite">Exception handling / human review</p>
+          <p className="meta text-ink">Exception handling / human review</p>
           <p className="meta text-signal">03</p>
         </div>
       </div>
@@ -235,11 +235,11 @@ function RelayFlow() {
 
 function RelayLedger() {
   const rows = [
-    ["1042", "Kiln & Co.", "Paid", "€ 1,240"],
-    ["1043", "Atelier North", "Paid", "€ 860"],
-    ["1044", "Field Notes", "Review", "€ 2,100"],
-    ["1045", "Meridian", "Paid", "€ 3,480"],
-    ["1046", "Studio Nine", "Sent", "€ 740"],
+    ["1042", "Kiln & Co.", "Paid", "â‚¬ 1,240"],
+    ["1043", "Atelier North", "Paid", "â‚¬ 860"],
+    ["1044", "Field Notes", "Review", "â‚¬ 2,100"],
+    ["1045", "Meridian", "Paid", "â‚¬ 3,480"],
+    ["1046", "Studio Nine", "Sent", "â‚¬ 740"],
   ];
 
   return (
@@ -335,16 +335,16 @@ function RelayLedger() {
           textAnchor="end"
           letterSpacing="-1.5"
         >
-          € 8,420
+          â‚¬ 8,420
         </text>
       </svg>
 
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <div className="flex items-start justify-between gap-4">
-          <p className="meta text-graphite">Ledger / week 12</p>
-          <p className="meta text-graphite">Concept — Relay</p>
+          <p className="meta text-ink">Ledger / week 12</p>
+          <p className="meta text-ink">Concept â€” Relay</p>
         </div>
-        <p className="meta text-graphite">One exception / one owner</p>
+        <p className="meta text-ink">One exception / one owner</p>
       </div>
     </>
   );
@@ -412,11 +412,11 @@ function RelayMap() {
 
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <div className="flex items-start justify-between gap-4">
-          <p className="meta text-graphite">Integration map / 04 nodes</p>
-          <p className="meta text-graphite">Typed APIs / retries</p>
+          <p className="meta text-ink">Integration map / 04 nodes</p>
+          <p className="meta text-ink">Typed APIs / retries</p>
         </div>
         <div className="flex items-end justify-between gap-6">
-          <p className="meta text-graphite">Shop / Stock / Ledger / Courier</p>
+          <p className="meta text-ink">Shop / Stock / Ledger / Courier</p>
           <p className="meta text-signal">Live</p>
         </div>
       </div>
@@ -457,8 +457,8 @@ function KilnCover() {
       </svg>
 
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,2.6vw,2.5rem)]">
-        <div className="flex items-start justify-between gap-6 text-ink/70">
-          <p className="meta">Concept — 2026</p>
+        <div className="flex items-start justify-between gap-6 text-ink">
+          <p className="meta">Concept â€” 2026</p>
           <p className="meta hidden text-right sm:block">Commerce / Art direction</p>
         </div>
         <div className="max-w-[62%]">
@@ -467,7 +467,7 @@ function KilnCover() {
             <br />
             &amp; Co.
           </p>
-          <p className="meta mt-4 text-ink/70">
+          <p className="meta mt-4 text-ink">
             Objects for the table, made slowly.
           </p>
         </div>
@@ -508,12 +508,12 @@ function KilnRings() {
       </svg>
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <div className="flex items-start justify-between gap-4">
-          <p className="meta text-ink/70">Study 01</p>
-          <p className="meta text-ink/70">Tenmoku</p>
+          <p className="meta text-ink">Study 01</p>
+          <p className="meta text-ink">Tenmoku</p>
         </div>
         <div>
           <p className="display-l text-ink">Rim</p>
-          <p className="meta mt-3 text-ink/70">Stoneware / 14 cm</p>
+          <p className="meta mt-3 text-ink">Stoneware / 14 cm</p>
         </div>
       </div>
     </>
@@ -574,8 +574,8 @@ function KilnShelf() {
         </g>
       </svg>
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
-        <p className="meta text-ink/60">Shelf study / 06 objects</p>
-        <p className="meta text-ink/60">Concept — Kiln &amp; Co.</p>
+        <p className="meta text-ink">Shelf study / 06 objects</p>
+        <p className="meta text-ink">Concept â€” Kiln &amp; Co.</p>
       </div>
     </>
   );
@@ -614,13 +614,13 @@ function MeridianCover() {
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <div className="flex items-start justify-between gap-4">
           <p className="display-m tracking-[-0.02em]">Meridian</p>
-          <p className="meta text-ink/70">Architecture / 2025</p>
+          <p className="meta text-ink">Architecture / 2025</p>
         </div>
         <div className="flex items-end justify-between gap-6 bg-paper/90 px-3 py-2">
-          <p className="meta max-w-[18ch] leading-relaxed text-ink/80">
+          <p className="meta max-w-[18ch] leading-relaxed text-ink">
             A practice for buildings and the rooms between them.
           </p>
-          <p className="meta text-ink/70">01 — Practice</p>
+          <p className="meta text-ink">01 â€” Practice</p>
         </div>
       </div>
     </>
@@ -660,8 +660,8 @@ function MeridianStair() {
         <circle cx="1110" cy="280" r="8" fill={C.signal} />
         <line x1="1110" y1="280" x2="1110" y2="730" stroke={C.signal} strokeWidth="1" strokeDasharray="4 6" opacity="0.6" />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink/70">
-        <p className="meta">Section A—A</p>
+      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+        <p className="meta">Section Aâ€”A</p>
         <div className="flex items-end justify-between gap-6">
           <p className="meta">Concrete / 2400 mm</p>
           <p className="meta">02</p>
@@ -705,7 +705,7 @@ function MeridianFacade() {
         <line x1="120" y1="1160" x2="880" y2="1160" stroke={C.ink} strokeWidth="2" />
         <polygon points="0,1250 1000,240 1000,1250" fill={C.ink} opacity="0.05" />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink/70">
+      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <p className="meta">South elevation</p>
         <div className="flex items-end justify-between gap-6">
           <p className="meta">One window lit</p>
@@ -743,9 +743,9 @@ function FieldCover() {
             <br />
             Notes
           </p>
-          <p className="meta text-ink/60">Vol. 03 — 2025</p>
+          <p className="meta text-ink">Vol. 03 â€” 2025</p>
         </div>
-        <p className="meta text-ink/80">A journal of land &amp; place</p>
+        <p className="meta text-ink">A journal of land &amp; place</p>
       </div>
     </>
   );
@@ -792,10 +792,10 @@ function FieldContour() {
         </g>
       </svg>
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
-        <p className="meta text-ink/60">Contour study</p>
+        <p className="meta text-ink">Contour study</p>
         <div className="flex items-end justify-between gap-6">
           <p className="display-m text-ink">03</p>
-          <p className="meta text-ink/50">Elevation / 240 m</p>
+          <p className="meta text-ink">Elevation / 240 m</p>
         </div>
       </div>
     </>
@@ -823,8 +823,8 @@ function FieldHorizon() {
           The field is a record of time.
         </p>
         <div className="flex items-end justify-between gap-6">
-          <p className="meta text-ink/60">Essay / 06</p>
-          <p className="meta text-ink/60">Field Notes</p>
+          <p className="meta text-ink">Essay / 06</p>
+          <p className="meta text-ink">Field Notes</p>
         </div>
       </div>
     </>
@@ -871,10 +871,10 @@ function KilnCart() {
       </svg>
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <div className="flex items-start justify-between gap-6">
-          <p className="meta text-ink/60">Cart — step 02</p>
-          <p className="meta text-ink/60">Checkout</p>
+          <p className="meta text-ink">Cart â€” step 02</p>
+          <p className="meta text-ink">Checkout</p>
         </div>
-        <p className="meta text-ink/60">
+        <p className="meta text-ink">
           Two objects / One address / No account
         </p>
       </div>
@@ -918,7 +918,7 @@ function MeridianPlan() {
         </g>
         <circle cx="830" cy="760" r="5" fill={C.signal} />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink/60">
+      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <p className="meta">Plan / Level 01</p>
         <div className="flex items-end justify-between gap-6">
           <p className="meta">1:200</p>
@@ -955,8 +955,8 @@ function FieldContents() {
       </svg>
       <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <div className="flex items-start justify-between gap-6">
-          <p className="meta text-ink/60">Contents</p>
-          <p className="meta text-ink/60">Vol. 03</p>
+          <p className="meta text-ink">Contents</p>
+          <p className="meta text-ink">Vol. 03</p>
         </div>
         <div>
           <p className="display-l mb-6 text-ink">Contents</p>
@@ -966,11 +966,11 @@ function FieldContents() {
                 key={number}
                 className="flex items-baseline gap-5 border-t border-ink/20 py-3"
               >
-                <span className="meta w-6 text-ink/50">{number}</span>
+                <span className="meta w-6 text-ink">{number}</span>
                 <span className="text-[1.05rem] tracking-[-0.01em] text-ink">
                   {label}
                 </span>
-                <span className="meta ml-auto text-ink/40">
+                <span className="meta ml-auto text-ink">
                   {String(index + 1).padStart(2, "0")}
                 </span>
               </li>
@@ -1021,3 +1021,6 @@ export function ProjectVisual({
     </div>
   );
 }
+
+
+

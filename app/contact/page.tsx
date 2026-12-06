@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { ContactForm } from "@/components/contact/contact-form";
 import { PageHeader } from "@/components/ui/page-header";
 import { site } from "@/lib/site";
@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like — whether it is a website, software, automation or an integration.",
+    "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like â€” whether it is a website, software, automation or an integration.",
   alternates: { canonical: "/contact" },
 };
 
@@ -34,7 +34,7 @@ export default function ContactPage() {
       >
         <div className="grid grid-cols-4 gap-y-12 pt-5 md:grid-cols-12 md:gap-x-6">
           <div className="col-span-4 md:col-span-7">
-            <h2 id="enquiry-title" className="meta mb-7 text-graphite">
+            <h2 id="enquiry-title" className="meta mb-7 text-ink">
               Project enquiry
             </h2>
             <ContactForm configured={configured} />
@@ -42,7 +42,7 @@ export default function ContactPage() {
 
           <aside className="col-span-4 md:col-span-4 md:col-start-9">
             <div className="pt-4">
-              <p className="meta text-graphite">Write directly</p>
+              <p className="meta text-ink">Write directly</p>
               <a
                 href={`mailto:${site.email}`}
                 className="link-underline mt-3 inline-flex min-h-9 items-center text-[1.35rem] tracking-[-0.02em]"
@@ -52,7 +52,7 @@ export default function ContactPage() {
             </div>
 
             <div className="mt-10 pt-4">
-              <p className="meta text-graphite">Elsewhere</p>
+              <p className="meta text-ink">Elsewhere</p>
               <ul className="mt-3 space-y-2 text-[14px]">
                 {site.socials.map((social) => (
                   <li key={social.label}>
@@ -74,3 +74,4 @@ export default function ContactPage() {
     </>
   );
 }
+

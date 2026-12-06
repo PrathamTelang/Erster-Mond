@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
@@ -8,12 +8,12 @@ import { site } from "@/lib/site";
 type Status = "idle" | "submitting" | "sent" | "error" | "unconfigured";
 
 const fieldClass =
-  "w-full bg-transparent px-3 py-3 text-[16px] text-ink placeholder:text-graphite";
+  "w-full bg-transparent px-3 py-3 text-[20px] text-ink placeholder:text-ink";
 
 const fieldWrap =
   "border border-graphite/80 bg-paper-mid/20 transition-colors focus-within:border-signal";
 
-const labelClass = "meta mb-2 block text-graphite";
+const labelClass = "meta mb-2 block text-ink";
 
 export function ContactForm({ configured }: { configured: boolean }) {
   const [status, setStatus] = useState<Status>("idle");
@@ -80,7 +80,7 @@ export function ContactForm({ configured }: { configured: boolean }) {
         <p className="meta text-signal">Message sent</p>
         <div>
           <p className="display-m max-w-[16ch]">Thank you. It is with us.</p>
-          <p className="mt-5 max-w-[42ch] text-[15px] leading-relaxed text-graphite">
+          <p className="mt-5 max-w-[42ch] text-[20px] leading-relaxed text-ink">
             We will reply to{" "}
             <span className="text-ink">{sentTo || "your address"}</span>. Every
             enquiry is read by the studio.
@@ -109,7 +109,7 @@ export function ContactForm({ configured }: { configured: boolean }) {
       {blocked ? (
         <div className="border-l-2 border-signal bg-paper-mid/30 p-4">
           <p className="meta text-signal">Form not connected</p>
-          <p className="mt-2 text-[14px] leading-relaxed text-graphite">
+          <p className="mt-2 text-[14px] leading-relaxed text-ink">
             Message delivery is not configured in this build. Please write
             directly to{" "}
             <a href={`mailto:${site.email}`} className="link-underline text-ink">
@@ -188,16 +188,16 @@ export function ContactForm({ configured }: { configured: boolean }) {
               className={`${fieldClass} appearance-none pr-10`}
             >
               <option value="">Select a range</option>
-              <option value="Under €10k">Under €10k</option>
-              <option value="€10k–25k">€10k–25k</option>
-              <option value="€25k–50k">€25k–50k</option>
-              <option value="€50k+">€50k+</option>
+              <option value="Under â‚¬10k">Under â‚¬10k</option>
+              <option value="â‚¬10kâ€“25k">â‚¬10kâ€“25k</option>
+              <option value="â‚¬25kâ€“50k">â‚¬25kâ€“50k</option>
+              <option value="â‚¬50k+">â‚¬50k+</option>
               <option value="Not sure yet">Not sure yet</option>
             </select>
             <svg
               aria-hidden="true"
               viewBox="0 0 12 8"
-              className="pointer-events-none absolute right-3 top-1/2 h-2 w-3 -translate-y-1/2 text-graphite"
+              className="pointer-events-none absolute right-3 top-1/2 h-2 w-3 -translate-y-1/2 text-ink"
             >
               <path
                 d="M1 1.5 6 6.5l5-5"
@@ -233,7 +233,7 @@ export function ContactForm({ configured }: { configured: boolean }) {
           <svg
             aria-hidden="true"
             viewBox="0 0 12 8"
-            className="pointer-events-none absolute right-3 top-1/2 h-2 w-3 -translate-y-1/2 text-graphite"
+            className="pointer-events-none absolute right-3 top-1/2 h-2 w-3 -translate-y-1/2 text-ink"
           >
             <path
               d="M1 1.5 6 6.5l5-5"
@@ -273,16 +273,16 @@ export function ContactForm({ configured }: { configured: boolean }) {
           <button
             type="submit"
             disabled={busy || blocked}
-            className="group inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-ink px-7 py-3.5 text-[14px] font-medium text-paper transition-colors duration-300 hover:bg-graphite disabled:cursor-not-allowed disabled:border disabled:border-rule disabled:bg-transparent disabled:text-graphite"
+            className="group inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-ink px-7 py-3.5 text-[14px] font-medium text-paper transition-colors duration-300 hover:bg-graphite disabled:cursor-not-allowed disabled:border disabled:border-rule disabled:bg-transparent disabled:text-ink"
           >
-            {busy ? "Sending…" : "Send enquiry"}
+            {busy ? "Sendingâ€¦" : "Send enquiry"}
             <ArrowUpRight
               aria-hidden="true"
               className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
             />
           </button>
         </Magnetic>
-        <p className="meta max-w-[30ch] leading-[1.7] text-graphite">
+        <p className="meta max-w-[30ch] leading-[1.7] text-ink">
           Name, email and message are required. Nothing else is.
         </p>
       </div>
@@ -297,3 +297,6 @@ export function ContactForm({ configured }: { configured: boolean }) {
     </form>
   );
 }
+
+
+

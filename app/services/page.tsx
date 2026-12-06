@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { PageHeader } from "@/components/ui/page-header";
 import { Reveal } from "@/components/motion/reveal";
 import { ContactCta } from "@/components/sections/contact-cta";
@@ -42,7 +42,7 @@ export default function ServicesPage() {
               <li key={service.slug}>
                 <a
                   href={`#${service.slug}`}
-                  className="meta link-underline inline-flex min-h-11 items-center text-graphite hover:text-ink"
+                  className="meta link-underline inline-flex min-h-11 items-center text-ink hover:text-ink"
                 >
                   {service.title}
                 </a>
@@ -77,7 +77,7 @@ export default function ServicesPage() {
               </div>
 
               <div className="col-span-4 md:col-span-3 md:col-start-10">
-                <p className="meta mb-4 text-graphite">Includes</p>
+                <p className="meta mb-4 text-ink">Includes</p>
                 <ul className="space-y-2 text-[14px]">
                   {service.deliverables.map((item) => (
                     <li
@@ -99,7 +99,7 @@ export default function ServicesPage() {
         className="wrap pb-[clamp(4rem,8vw,7rem)] pt-[clamp(2rem,4vw,3rem)]"
       >
         <div className="pt-4">
-          <h2 id="engagement-title" className="meta text-graphite">
+          <h2 id="engagement-title" className="meta text-ink">
             Engagement
           </h2>
         </div>
@@ -107,7 +107,7 @@ export default function ServicesPage() {
         <div className="mt-[clamp(2rem,4vw,3rem)] grid grid-cols-4 gap-y-8 md:grid-cols-12 md:gap-x-6">
           <div className="col-span-4 md:col-span-4">
             <h3 className="display-l max-w-[10ch]">Clear from the start.</h3>
-            <p className="mt-6 max-w-[34ch] text-[15px] leading-relaxed text-graphite">
+            <p className="mt-6 max-w-[34ch] text-[20px] leading-relaxed text-ink">
               Scope, cost and assumptions named early, while they are still
               cheap to change.
             </p>
@@ -122,7 +122,7 @@ export default function ServicesPage() {
                 <h4 className="text-[1.05rem] font-medium tracking-[-0.01em]">
                   {step.title}
                 </h4>
-                <p className="mt-2 max-w-[46ch] text-[14.5px] leading-relaxed text-graphite">
+                <p className="mt-2 max-w-[46ch] text-[14.5px] leading-relaxed text-ink">
                   {step.body}
                 </p>
               </li>
@@ -135,3 +135,5 @@ export default function ServicesPage() {
     </>
   );
 }
+
+

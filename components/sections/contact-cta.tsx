@@ -1,4 +1,4 @@
-import { Reveal } from "@/components/motion/reveal";
+﻿import { Reveal } from "@/components/motion/reveal";
 import { ActionLink } from "@/components/ui/action-link";
 import { site } from "@/lib/site";
 
@@ -6,7 +6,7 @@ export function ContactCta() {
   return (
     <section className="relative overflow-hidden text-ink">
       <div className="wrap py-[clamp(5rem,11vw,10rem)]">
-        <p className="meta pt-3.5 text-graphite">
+        <p className="meta pt-3.5 text-ink">
           Contact
         </p>
 
@@ -33,3 +33,4 @@ export function ContactCta() {
     </section>
   );
 }
+

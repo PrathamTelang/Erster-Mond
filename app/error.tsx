@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect } from "react";
 import { Magnetic } from "@/components/motion/magnetic";
@@ -17,9 +17,9 @@ export default function Error({
 
   return (
     <div className="wrap flex min-h-[calc(100svh-var(--header-h))] flex-col justify-center py-[clamp(4rem,10vw,9rem)]">
-      <p className="meta pt-3 text-graphite">
+      <p className="meta pt-3 text-ink">
         <span className="text-ink">Error</span>
-        <span className="mx-2">—</span>
+        <span className="mx-2">â€”</span>
         Something went wrong
       </p>
 
@@ -27,7 +27,7 @@ export default function Error({
         This page could not be drawn.
       </h1>
 
-      <p className="body-lg mt-6 max-w-[42ch] text-graphite">
+      <p className="body-lg mt-6 max-w-[42ch] text-ink">
         An unexpected error interrupted the page. Try again, or write to us and
         we will help.
       </p>
@@ -49,3 +49,4 @@ export default function Error({
     </div>
   );
 }
+

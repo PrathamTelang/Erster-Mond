@@ -85,9 +85,6 @@ export default function RootLayout({
       <body>
         <SmoothScroll />
         <MoonBackdrop />
-        <a className="skip-link meta" href="#main">
-          Skip to content
-        </a>
         <SiteHeader />
         <div aria-hidden="true" className="h-[var(--header-h)]" />
         <main id="main" className="site-main">

@@ -36,7 +36,7 @@ export function ProcessSection() {
   return (
     <section className="wrap py-[clamp(5rem,10vw,9rem)]">
       <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 pt-3.5">
-        <p className="meta text-graphite">Process</p>
+        <p className="meta text-ink">Process</p>
       </div>
 
       <div
@@ -103,3 +103,4 @@ export function ProcessSection() {
     </section>
   );
 }
+

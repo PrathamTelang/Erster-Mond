@@ -26,12 +26,12 @@
   --paper-mid: #141414;
   --ink: #ffffff;
   --ink-soft: #e6e6e6;
-  --graphite: #a3a3a3;
+  --graphite: #ffffff;
   --rule: #2a2a2a;
   --signal: #ffffff;
   --signal-bright: #ffffff;
   --on-ink: #ffffff;
-  --on-ink-muted: #a3a3a3;
+  --on-ink-muted: #ffffff;
 
   --header-h: 62px;
   --pad: clamp(1.125rem, 4.4vw, 5.5rem);
@@ -153,13 +153,12 @@
     container-type: inline-size;
     width: 100%;
     max-width: 62rem;
-    margin-inline: auto;
   }
 
   .display-hero {
     font-family: var(--font-humane), var(--font-sans);
     font-weight: 600;
-    font-size: clamp(6rem, 30vw, 8rem);
+    font-size: clamp(7rem, 34vw, 10.5rem);
     line-height: 0.82;
     letter-spacing: 0;
     word-spacing: 0.1em;
@@ -168,7 +167,7 @@
 
   @media (min-width: 768px) {
     .display-hero {
-      font-size: clamp(8rem, 18vw, 24rem);
+      font-size: clamp(10rem, 20vw, 30rem);
     }
   }
 
@@ -238,55 +237,8 @@
     background-size: 180px 180px;
   }
 
-  .skip-link {
-    position: fixed;
-    top: 0.75rem;
-    left: 0.75rem;
-    z-index: 200;
-    transform: translateY(-200%);
-    background: var(--signal);
-    color: #000000;
-    padding: 0.75rem 1rem;
-    transition: transform 150ms var(--ease-out);
-  }
-
-  .skip-link:focus-visible {
-    transform: translateY(0);
-  }
-
-  .menu-dialog {
-    position: fixed;
-    inset: 0;
-    margin: 0;
-    height: 100dvh;
-    max-height: none;
-    width: 100%;
-    max-width: none;
-    border: 0;
-    padding: 0;
-    background: var(--paper);
-    color: var(--ink);
-  }
-
-  .menu-dialog::backdrop {
-    background: var(--paper);
-  }
-
-  .menu-dialog[open] {
-    animation: menu-fade 300ms var(--ease-out) both;
-  }
-
-  .menu-dialog[open] .menu-item {
-    animation: menu-rise 700ms var(--ease-out) both;
-  }
-
-  .menu-dialog[open] .menu-item:nth-child(1) { animation-delay: 40ms; }
-  .menu-dialog[open] .menu-item:nth-child(2) { animation-delay: 100ms; }
-  .menu-dialog[open] .menu-item:nth-child(3) { animation-delay: 160ms; }
-  .menu-dialog[open] .menu-item:nth-child(4) { animation-delay: 220ms; }
-
-  html:has(dialog[open]) {
-    overflow: hidden;
+  .nav-hairline {
+    position: relative;
   }
 
   .cursor-label {
@@ -345,15 +297,7 @@
   }
 }
 
-@keyframes menu-fade {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
 
-@keyframes menu-rise {
-  from { opacity: 0; transform: translateY(26px); }
-  to { opacity: 1; transform: translateY(0); }
-}
 
 @media (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .cursor-label {
@@ -383,6 +327,7 @@
     background-size: 100% 1px;
   }
 }
+
 
 
 

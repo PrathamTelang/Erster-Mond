@@ -46,7 +46,7 @@ export function ProjectCard({
         className="group block"
         aria-label={`${project.title} — ${project.kind.toLowerCase()} project`}
       >
-        <div className="meta flex items-baseline justify-between gap-4 pt-3 text-graphite">
+        <div className="meta flex items-baseline justify-between gap-4 pt-3 text-ink">
           <span>{project.kind}</span>
           <span>{project.year}</span>
         </div>
@@ -74,17 +74,19 @@ export function ProjectCard({
 
         <div className="mt-5 flex flex-col gap-2 md:flex-row md:items-baseline md:justify-between md:gap-6">
           <h3 className="display-m">{project.title}</h3>
-          <p className="meta text-graphite">
+          <p className="meta text-ink">
             {project.disciplines.join(" / ")}
           </p>
         </div>
-        <p className="mt-3 max-w-[48ch] text-[15px] leading-relaxed text-graphite">
+        <p className="mt-3 max-w-[48ch] text-[20px] leading-relaxed text-ink">
           {project.premise}
         </p>
       </Link>
     </article>
   );
 }
+
+
 
 
 
