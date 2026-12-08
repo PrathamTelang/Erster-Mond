@@ -347,10 +347,6 @@
     animation: menu-item-in 700ms var(--ease-out) both;
     animation-delay: calc(var(--menu-index, 0) * 55ms + 90ms);
   }
-
-  .sound-dot {
-    animation: sound-breathe 4.8s ease-in-out infinite;
-  }
 }
 
 @keyframes menu-item-in {
@@ -361,18 +357,6 @@
   to {
     opacity: 1;
     transform: translateY(0);
-  }
-}
-
-@keyframes sound-breathe {
-  0%,
-  100% {
-    transform: scale(1);
-    opacity: 1;
-  }
-  50% {
-    transform: scale(0.62);
-    opacity: 0.55;
   }
 }
 
@@ -405,9 +389,6 @@
   }
   .menu-dialog[open] .menu-item {
     animation-delay: 0ms !important;
-  }
-  .sound-dot {
-    animation: none;
   }
 }
 

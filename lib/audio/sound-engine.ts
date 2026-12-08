@@ -7,9 +7,15 @@
  * recording itself.
  *
  * Nothing here touches an AudioContext or downloads the track until `enable()`
- * is called from a user gesture. That keeps autoplay policies happy and keeps
- * the default silent.
+ * is called. The provider starts it on mount, and if the browser's autoplay
+ * policy blocks that, the provider retries on the first user gesture.
  */
+
+/**
+ * Why `enable()` ended the way it did. `blocked` means the browser wants a user
+ * gesture before audio may run; it is not a failure and should be retried.
+ */
+export type EnableResult = "running" | "blocked" | "failed" | "cancelled";
 
 export type SoundCue =
   | "menu-open"
@@ -35,6 +41,9 @@ const LOOP_CROSSFADE_SECONDS = 4;
 /** Crossfade used for every ambient fade in/out, in seconds. */
 const AMBIENT_FADE_IN = 3.2;
 const AMBIENT_FADE_OUT = 2.4;
+
+/** How long to wait for a blocked AudioContext to start before retrying later. */
+const RESUME_TIMEOUT_MS = 1200;
 
 const MIN_SFX_GAP = 0.07;
 const MIN_PAGE_GAP = 0.42;
@@ -143,6 +152,33 @@ function createImpulse(context: AudioContext): AudioBuffer {
   return impulse;
 }
 
+/**
+ * Resume a context, but do not wait forever: Safari can leave the promise
+ * pending when autoplay is blocked, which would stop later gestures from
+ * retrying.
+ */
+function resumeContext(context: AudioContext): Promise<boolean> {
+  if (context.state === "running") return Promise.resolve(true);
+
+  return new Promise((resolve) => {
+    let settled = false;
+
+    const finish = (ok: boolean) => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(timer);
+      resolve(ok && context.state === "running");
+    };
+
+    const timer = window.setTimeout(() => finish(false), RESUME_TIMEOUT_MS);
+
+    context.resume().then(
+      () => finish(true),
+      () => finish(false),
+    );
+  });
+}
+
 export class SoundEngine {
   private context: AudioContext | null = null;
   private master: GainNode | null = null;
@@ -161,6 +197,7 @@ export class SoundEngine {
 
   private enabled = false;
   private disposed = false;
+  private session = 0;
   private lastSfxAt = -1e9;
   private activeVoices = 0;
 
@@ -174,24 +211,22 @@ export class SoundEngine {
   }
 
   /**
-   * Create/resume the graph, load the track once, then fade it in. Must be
-   * called from a user gesture the first time.
+   * Create/resume the graph, load the track once, then fade it in. Called on
+   * mount and again on the first gesture if the browser blocked autoplay.
    */
-  async enable(): Promise<boolean> {
-    if (this.disposed) return false;
+  async enable(): Promise<EnableResult> {
+    if (this.disposed) return "cancelled";
 
     const context = this.ensureContext();
-    if (!context) return false;
+    if (!context) return "failed";
 
-    try {
-      if (context.state !== "running") {
-        await context.resume();
-      }
-    } catch {
-      return false;
+    const session = this.session;
+
+    if (!(await resumeContext(context))) {
+      return session === this.session && !this.disposed ? "blocked" : "cancelled";
     }
 
-    if (context.state !== "running") return false;
+    if (session !== this.session || this.disposed) return "cancelled";
 
     this.enabled = true;
 
@@ -203,25 +238,27 @@ export class SoundEngine {
 
     const buffer = await this.loadAmbient(context);
 
+    if (session !== this.session || this.disposed) return "cancelled";
+
     if (!buffer) {
       this.enabled = false;
       const failedContext = this.context;
       if (failedContext && failedContext.state === "running") {
         void failedContext.suspend().catch(() => undefined);
       }
-      return false;
+      return "failed";
     }
-
-    if (!this.enabled || this.disposed) return false;
 
     if (!this.ambientSource) this.startAmbient(context, buffer);
     this.fadeAmbientTo(AMBIENT_LEVEL, AMBIENT_FADE_IN);
 
-    return true;
+    return "running";
   }
 
   /** Fade the track out, then release its nodes. */
   disable(fadeSeconds = AMBIENT_FADE_OUT): void {
+    this.session += 1;
+
     if (!this.context || !this.enabled) return;
 
     this.enabled = false;
