@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import Lenis from "lenis";
+import { registerLenis } from "@/lib/smooth-scroll";
 
 /**
  * Smooth, weighted wheel scrolling. Touch devices keep their native momentum,
@@ -21,7 +22,12 @@ export function SmoothScroll() {
       respectReducedMotion: true,
     });
 
-    return () => lenis.destroy();
+    registerLenis(lenis);
+
+    return () => {
+      registerLenis(null);
+      lenis.destroy();
+    };
   }, []);
 
   return null;

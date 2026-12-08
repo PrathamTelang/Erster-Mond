@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, Instrument_Serif } from "next/font/google";
 import localFont from "next/font/local";
+import { SoundProvider } from "@/components/audio/sound-provider";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SmoothScroll } from "@/components/motion/smooth-scroll";
@@ -83,14 +84,16 @@ export default function RootLayout({
       className={`${archivo.variable} ${instrument.variable} ${humane.variable}`}
     >
       <body>
-        <SmoothScroll />
-        <MoonBackdrop />
-        <SiteHeader />
-        <div aria-hidden="true" className="h-[var(--header-h)]" />
-        <main id="main" className="site-main">
-          {children}
-        </main>
-        <SiteFooter />
+        <SoundProvider>
+          <SmoothScroll />
+          <MoonBackdrop />
+          <SiteHeader />
+          <div aria-hidden="true" className="h-[var(--header-h)]" />
+          <main id="main" className="site-main">
+            {children}
+          </main>
+          <SiteFooter />
+        </SoundProvider>
       </body>
     </html>
   );

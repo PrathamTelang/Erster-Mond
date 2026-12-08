@@ -295,9 +295,86 @@
   .moon-canvas.is-ready {
     opacity: 1;
   }
+
+  .menu-dialog {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition:
+      opacity 320ms var(--ease-out),
+      transform 320ms var(--ease-out),
+      overlay 320ms allow-discrete,
+      display 320ms allow-discrete;
+  }
+
+  .menu-dialog[open] {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .menu-dialog[data-closing] {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  .menu-dialog::backdrop {
+    background: rgb(0 0 0 / 0.55);
+    opacity: 0;
+    transition:
+      opacity 320ms var(--ease-out),
+      overlay 320ms allow-discrete,
+      display 320ms allow-discrete;
+  }
+
+  .menu-dialog[open]::backdrop {
+    opacity: 1;
+  }
+
+  @starting-style {
+    .menu-dialog[open] {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+
+    .menu-dialog[open]::backdrop {
+      opacity: 0;
+    }
+  }
+
+  .menu-dialog[open]:not([data-closing]) .menu-item {
+    animation: menu-item-in 700ms var(--ease-out) both;
+    animation-delay: calc(var(--menu-index, 0) * 55ms + 90ms);
+  }
+
+  .sound-dot {
+    animation: sound-breathe 4.8s ease-in-out infinite;
+  }
 }
 
+@keyframes menu-item-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
+@keyframes sound-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.62);
+    opacity: 0.55;
+  }
+}
 
 @media (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .cursor-label {
@@ -325,6 +402,12 @@
   }
   .link-underline {
     background-size: 100% 1px;
+  }
+  .menu-dialog[open] .menu-item {
+    animation-delay: 0ms !important;
+  }
+  .sound-dot {
+    animation: none;
   }
 }
 

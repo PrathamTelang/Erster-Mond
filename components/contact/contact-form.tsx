@@ -88,6 +88,7 @@ export function ContactForm({ configured }: { configured: boolean }) {
         </div>
         <button
           type="button"
+          data-sound="tap"
           onClick={() => setStatus("idle")}
           className="group inline-flex w-fit items-center gap-2 text-[13px] font-medium"
         >
@@ -272,6 +273,7 @@ export function ContactForm({ configured }: { configured: boolean }) {
         <Magnetic>
           <button
             type="submit"
+            data-sound="tap"
             disabled={busy || blocked}
             className="group inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-ink px-7 py-3.5 text-[14px] font-medium text-paper transition-colors duration-300 hover:bg-graphite disabled:cursor-not-allowed disabled:border disabled:border-rule disabled:bg-transparent disabled:text-ink"
           >
