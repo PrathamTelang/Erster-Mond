@@ -46,7 +46,7 @@ export function SiteHeader() {
               : "border-b border-transparent bg-transparent"
           }`}
         >
-          <div className="wrap flex min-h-[var(--header-h)] items-center justify-between gap-4 py-2 sm:gap-6 lg:gap-8">
+          <div className="wrap flex min-h-[var(--header-h)] items-center justify-between gap-4 py-1 sm:gap-6 lg:gap-8">
             <div className="flex shrink-0 items-center">
               <Wordmark className="text-[24px] md:text-[30px]" />
             </div>
@@ -63,14 +63,14 @@ export function SiteHeader() {
                       <Link
                         href={item.href}
                         aria-current={current ? "page" : undefined}
-                        className={`group relative inline-flex min-h-11 items-center text-[12px] uppercase tracking-[0.14em] transition-colors duration-300 sm:text-[13px] lg:text-[14px] lg:tracking-[0.16em] ${
+                        className={`group relative inline-flex min-h-10 items-center text-[12px] uppercase tracking-[0.14em] transition-colors duration-300 sm:text-[13px] lg:text-[14px] lg:tracking-[0.16em] ${
                           current ? "text-ink" : "text-ink hover:text-ink"
                         }`}
                       >
                         <span>{item.label}</span>
                         <span
                           aria-hidden="true"
-                          className={`absolute bottom-[10px] left-0 h-px bg-current transition-[width,opacity] duration-300 ease-out ${
+                          className={`absolute bottom-[8px] left-0 h-px bg-current transition-[width,opacity] duration-300 ease-out ${
                             current
                               ? "w-full opacity-100"
                               : "w-0 opacity-0 group-hover:w-full group-hover:opacity-100"
@@ -96,7 +96,7 @@ export function SiteHeader() {
                 aria-controls="site-menu"
                 aria-haspopup="dialog"
                 aria-label="Open menu"
-                className="group flex h-11 w-11 items-center justify-center sm:hidden"
+                className="group flex h-10 w-10 items-center justify-center sm:hidden"
               >
                 <span className="flex w-5 flex-col gap-[5px]">
                   <span className="h-px w-full bg-ink transition-transform duration-300 group-hover:translate-x-0.5" />

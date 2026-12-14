@@ -45,7 +45,7 @@ export function SoundToggle() {
       aria-describedby={waiting ? "sound-waiting-hint" : undefined}
       aria-busy={pending || undefined}
       onClick={toggle}
-      className="group flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center text-ink transition-opacity duration-300 hover:opacity-70"
+      className="group flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center text-ink transition-opacity duration-300 hover:opacity-70"
     >
       <span
         aria-hidden="true"

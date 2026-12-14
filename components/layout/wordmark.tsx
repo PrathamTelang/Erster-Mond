@@ -17,7 +17,7 @@ export function Wordmark({
       href="/"
       aria-label="Erster Mond — home"
       onClick={onNavigate}
-      className={`group inline-flex min-h-11 items-center gap-[0.34em] whitespace-nowrap ${className}`}
+      className={`group inline-flex min-h-10 items-center gap-[0.34em] whitespace-nowrap ${className}`}
     >
       <span className="inline-flex items-start font-medium tracking-[-0.035em] text-current">
         Erster Mond

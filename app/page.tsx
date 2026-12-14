@@ -33,7 +33,12 @@ export default function HomePage() {
                 delay={0.1}
                 lines={[
                   "We make",
-                  "digital matter.",
+                  <span
+                    key="digital-matter"
+                    className="inline-block bg-ink pt-[0.1em] leading-[0.82] text-paper"
+                  >
+                    digital matter.
+                  </span>,
                 ]}
               />
             </h1>

@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import { SoundProvider } from "@/components/audio/sound-provider";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { SiteCursor } from "@/components/motion/site-cursor";
 import { SmoothScroll } from "@/components/motion/smooth-scroll";
 import { MoonBackdrop } from "@/components/visuals/moon-backdrop";
 import { site } from "@/lib/site";
@@ -86,6 +87,7 @@ export default function RootLayout({
       <body>
         <SoundProvider>
           <SmoothScroll />
+          <SiteCursor />
           <MoonBackdrop />
           <SiteHeader />
           <div aria-hidden="true" className="h-[var(--header-h)]" />

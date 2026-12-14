@@ -33,14 +33,14 @@
   --on-ink: #ffffff;
   --on-ink-muted: #ffffff;
 
-  --header-h: 62px;
+  --header-h: 52px;
   --pad: clamp(1.125rem, 4.4vw, 5.5rem);
   --max: 1680px;
 }
 
 @media (max-width: 1023px) {
   :root {
-    --header-h: 54px;
+    --header-h: 48px;
   }
 }
 
@@ -241,10 +241,81 @@
     position: relative;
   }
 
+  /* The tag hangs off the pointer: clear of the glyph and its ring, centred on
+     the point so the pointer and the label read as one object. */
   .cursor-label {
     display: none;
     opacity: 0;
+    translate: 22px -50%;
     transition: opacity 220ms var(--ease-out);
+  }
+
+  /* The brand glyph as the pointer. Difference blending inverts it over the
+     moon and the white hero band instead of covering them. */
+  .site-cursor {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: none;
+    pointer-events: none;
+    mix-blend-mode: difference;
+    opacity: 0;
+    transition: opacity 220ms var(--ease-out);
+  }
+
+  .site-cursor[data-visible="true"] {
+    opacity: 1;
+  }
+
+  .site-cursor[data-mode="text"] {
+    opacity: 0;
+  }
+
+  .site-cursor__dot,
+  .site-cursor__ring {
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 999px;
+    will-change: transform;
+  }
+
+  .site-cursor__dot {
+    width: 18px;
+    height: 18px;
+    margin: -9px 0 0 -9px;
+    color: #ffffff;
+    scale: 1;
+    transition: scale 240ms var(--ease-out);
+  }
+
+  .site-cursor__ring {
+    width: 34px;
+    height: 34px;
+    margin: -17px 0 0 -17px;
+    border: 1px solid rgb(255 255 255 / 0.8);
+    opacity: 0;
+    scale: 0.55;
+    transition:
+      opacity 180ms var(--ease-out),
+      scale 320ms var(--ease-out);
+  }
+
+  .site-cursor[data-mode="link"] .site-cursor__dot {
+    scale: 1.12;
+  }
+
+  .site-cursor[data-mode="link"] .site-cursor__ring {
+    opacity: 1;
+    scale: 1;
+  }
+
+  .site-cursor[data-pressed="true"] .site-cursor__dot {
+    scale: 0.86;
+  }
+
+  .site-cursor[data-pressed="true"] .site-cursor__ring {
+    scale: 0.82;
   }
 
   .moon-backdrop {
@@ -366,6 +437,31 @@
   }
   .project-media:hover .cursor-label {
     opacity: 1;
+  }
+}
+
+/* The custom pointer only replaces the native one while no modal is open: the
+   site menu lives in the top layer, above the cursor, so it takes the native
+   cursor back for as long as it is up. */
+@media (pointer: fine) and (hover: hover) {
+  html[data-cursor-active] .site-cursor {
+    display: block;
+  }
+  html[data-cursor-active],
+  html[data-cursor-active] * {
+    cursor: none;
+  }
+  html[data-cursor-active] input,
+  html[data-cursor-active] textarea,
+  html[data-cursor-active] [contenteditable="true"] {
+    cursor: auto;
+  }
+  html[data-cursor-active]:has(dialog[open]) .site-cursor {
+    display: none;
+  }
+  html[data-cursor-active]:has(dialog[open]),
+  html[data-cursor-active]:has(dialog[open]) * {
+    cursor: revert;
   }
 }
 
