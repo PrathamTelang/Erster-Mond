@@ -38,9 +38,14 @@ SEO: metadata per page, canonical URLs, Open Graph and Twitter images,
 
 - `lib/site.ts` — name, description, domain, email, availability, navigation,
   social links. Values marked `PLACEHOLDER` must be replaced before launch.
-- `lib/projects.ts` — the four concept projects (Relay, Kiln & Co., Meridian,
+- `lib/projects.ts` — the four concept projects (Relay, Aurel, Meridian,
   Field Notes), all clearly labelled **Concept**. Facts, credits, galleries and
   next project links live here.
+- `lib/aurel.ts` — copy and media slots for the Aurel case study. Project
+  photographs are supplied separately; `components/aurel/aurel-media.tsx` is the
+  single place to swap the coded stand-ins for those files. The project film at
+  `public/assets/aurel/aurel.mp4` plays in the Aurel cover across the home page,
+  work index and case study, over a coded fallback plate.
 - `lib/services.ts` — the six service disciplines:
   website design, website development, custom software, business automation,
   integrations and digital products.

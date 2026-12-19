@@ -11,7 +11,7 @@ import { StudioPlate } from "@/components/visuals/studio-plate";
 import { projects } from "@/lib/projects";
 
 export default function HomePage() {
-  const [relay, kiln, meridian] = projects;
+  const [relay, aurel, meridian] = projects;
 
   return (
     <>
@@ -93,7 +93,7 @@ export default function HomePage() {
 
           <div className="mt-[clamp(4rem,8vw,7rem)] grid grid-cols-4 gap-y-14 md:grid-cols-8 md:gap-x-6 lg:grid-cols-12">
             <Reveal className="col-span-4 md:col-span-5 lg:col-span-6">
-              <ProjectCard project={kiln} aspect="portrait" />
+              <ProjectCard project={aurel} aspect="portrait" />
             </Reveal>
             <Reveal className="col-span-4 md:col-span-3 md:col-start-6 lg:col-span-5 lg:col-start-8 lg:mt-[18vw]" delay={0.08}>
               <ProjectCard project={meridian} aspect="landscape" />

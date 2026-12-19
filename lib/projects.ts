@@ -5,10 +5,11 @@ export type PlateVariant =
   | "relay-flow"
   | "relay-ledger"
   | "relay-map"
-  | "kiln-cover"
-  | "kiln-rings"
-  | "kiln-shelf"
-  | "kiln-cart"
+  | "aurel-cover"
+  | "aurel-home"
+  | "aurel-details"
+  | "aurel-in-use"
+  | "aurel-materials"
   | "meridian-cover"
   | "meridian-stair"
   | "meridian-facade"
@@ -34,7 +35,7 @@ export type Project = {
     variant: PlateVariant;
     alt: string;
   }[];
-  artifact: "relay" | "kiln" | "meridian" | "field";
+  artifact?: "relay" | "meridian" | "field";
 };
 
 /**
@@ -84,44 +85,43 @@ export const projects: Project[] = [
     artifact: "relay",
   },
   {
-    slug: "kiln-and-co",
-    title: "Kiln & Co.",
+    slug: "aurel",
+    title: "Aurel",
     kind: "Concept",
     year: "2026",
-    disciplines: ["Art direction", "Commerce", "Development"],
+    disciplines: ["Product design", "Art direction", "Development"],
     premise:
-      "A ceramics studio's shop, arranged like a room rather than a catalogue.",
+      "A steel and walnut espresso machine for the kitchen counter. Built for the cups you make every day.",
     summary:
-      "A storefront concept where objects are given space, light and a little silence.",
+      "A concept for an espresso machine at home: two group heads, brushed steel, walnut and chrome.",
     cover: {
-      variant: "kiln-cover",
-      alt: "Concept cover for Kiln & Co. showing three ceramic vessels on a pale grey field with a dark clay panel.",
+      variant: "aurel-cover",
+      alt: "Concept cover for Aurel: a two-group espresso machine in brushed steel and walnut on a dark field.",
     },
     context: [
-      "Craft commerce usually behaves like inventory: a grid of thumbnails, a price, a button.",
-      "This concept treats a ceramics studio's shop as a quiet room, one object at a time.",
+      "Brushed steel, walnut, chrome. Built for daily use.",
+      "At the counter, group heads, gauges and controls stay within reach. At home, the same machine becomes part of the morning routine.",
     ],
     approach: [
       {
-        title: "Object before grid",
-        body: "Product pages open on a full-height composition; specifications appear only when asked for.",
-        variant: "kiln-rings",
-        alt: "Concentric thrown rings in white on a graphite field.",
+        title: "The parts that matter",
+        body: "Select a part to see it up close.",
+        variant: "aurel-details",
+        alt: "A close study of the chrome group heads on the working face of the Aurel espresso machine.",
       },
       {
-        title: "An uneven rhythm",
-        body: "A two-column index with deliberate offsets and 3:4 crops.",
-        variant: "kiln-shelf",
-        alt: "A shelf study of six small vessels in two rows on a pale grey field.",
+        title: "From beans to cup",
+        body: "Grind, pull, steam, pour. Built for the routine you come back to.",
+        variant: "aurel-in-use",
+        alt: "A sequence of coffee beans, preparation, the pour and a finished cup.",
       },
       {
-        title: "Checkout without theatre",
-        body: "A two-step cart, no account, and a confirmation that reads like a receipt rather than a celebration.",
-        variant: "kiln-cart",
-        alt: "A receipt-like checkout composition with an object thumbnail, item rows and a dark payment button.",
+        title: "Materials, up close",
+        body: "Brushed steel, walnut, and chrome, chosen for how they wear and feel in use.",
+        variant: "aurel-materials",
+        alt: "Material studies of brushed steel, walnut and polished chrome.",
       },
     ],
-    artifact: "kiln",
   },
   {
     slug: "meridian",

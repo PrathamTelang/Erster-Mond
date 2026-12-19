@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:06:57.275Z",
+  "generatedAt": "2026-12-19T12:11:02.991Z",
   "base": "http://localhost:3000",
   "results": [
     {
@@ -10,34 +10,34 @@
       "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
       "h1Count": 1,
       "h1": [
-        "Websites. Software. Systems."
+        "WE MAKE DIGITAL MATTER."
       ],
       "scrollWidth": 1425,
       "clientWidth": 1440,
       "bodyScrollWidth": 1425,
       "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "180px",
+      "h1Font": "humane, \"humane Fallback\", \"Arial Narrow\", Arial, sans-serif, Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "h1Size": "288px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
-        "#work",
         "/work/relay",
-        "/work/kiln-and-co",
+        "/work/aurel",
         "/work/meridian",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -46,7 +46,7 @@
       "width": 1440,
       "height": 900,
       "title": "Work — Erster Mond",
-      "description": "Self-initiated concept work by Erster Mond: an operations system, a ceramics storefront, an architecture practice site and a landscape journal. Each labelled as a concept.",
+      "description": "Self-initiated concept work by Erster Mond: an operations system, a domestic espresso machine, an architecture practice site and a landscape journal. Each labelled as a concept.",
       "h1Count": 1,
       "h1": [
         "Selected work."
@@ -59,32 +59,35 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/work/relay",
-        "/work/kiln-and-co",
+        "/work/aurel",
         "/work/meridian",
         "/work/field-notes",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
-      "failedRequests": []
+      "failedRequests": [
+        "net::ERR_CACHE_OPERATION_NOT_SUPPORTED"
+      ]
     },
     {
       "route": "/work/relay",
       "width": 1440,
       "height": 900,
-      "title": "Relay — Concept — Erster Mond",
+      "title": "Relay â€” Concept — Erster Mond",
       "description": "Orders, stock, invoicing and delivery connected in one calm system.",
       "h1Count": 1,
       "h1": [
@@ -98,33 +101,34 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
-        "/work/kiln-and-co",
+        "/work/aurel",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 4,
+      "imagesWithoutAlt": 4,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
     {
-      "route": "/work/kiln-and-co",
+      "route": "/work/aurel",
       "width": 1440,
       "height": 900,
-      "title": "Kiln & Co. — Concept — Erster Mond",
-      "description": "A storefront concept where objects are given space, light and a little silence.",
+      "title": "Aurel â€” Concept — Erster Mond",
+      "description": "A concept for an espresso machine at home: two group heads, brushed steel, walnut and chrome.",
       "h1Count": 1,
       "h1": [
-        "Kiln & Co."
+        "Aurel"
       ],
       "scrollWidth": 1425,
       "clientWidth": 1440,
@@ -134,21 +138,27 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
+        "#machine",
+        "#details",
+        "#use",
+        "#materials",
+        "#contact",
         "/work/meridian",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -156,7 +166,7 @@
       "route": "/work/meridian",
       "width": 1440,
       "height": 900,
-      "title": "Meridian — Concept — Erster Mond",
+      "title": "Meridian â€” Concept — Erster Mond",
       "description": "One project, one view, one idea at a time.",
       "h1Count": 1,
       "h1": [
@@ -170,21 +180,22 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/work/field-notes",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -192,7 +203,7 @@
       "route": "/work/field-notes",
       "width": 1440,
       "height": 900,
-      "title": "Field Notes — Concept — Erster Mond",
+      "title": "Field Notes â€” Concept — Erster Mond",
       "description": "Long-form writing on land and place, with room to breathe.",
       "h1Count": 1,
       "h1": [
@@ -206,21 +217,22 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/work/relay",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -242,20 +254,21 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -277,11 +290,10 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "#design",
         "#engineering",
@@ -290,10 +302,12 @@
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -302,7 +316,7 @@
       "width": 1440,
       "height": 900,
       "title": "Contact — Erster Mond",
-      "description": "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like — whether it is a website, software, automation or an integration.",
+      "description": "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like â€” whether it is a website, software, automation or an integration.",
       "h1Count": 1,
       "h1": [
         "Tell us what you're making."
@@ -315,20 +329,21 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -350,20 +365,21 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -385,20 +401,21 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -420,892 +437,21 @@
       "h1Size": "103.68px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": [],
-      "status": "expected 404"
-    },
-    {
-      "route": "/",
-      "width": 1024,
-      "height": 768,
-      "title": "Erster Mond — Creative technology & digital solutions",
-      "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
-      "h1Count": 1,
-      "h1": [
-        "Websites. Software. Systems."
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
       ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "153.6px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "#work",
-        "/work/relay",
-        "/work/kiln-and-co",
-        "/work/meridian",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work",
-      "width": 1024,
-      "height": 768,
-      "title": "Work — Erster Mond",
-      "description": "Self-initiated concept work by Erster Mond: an operations system, a ceramics storefront, an architecture practice site and a landscape journal. Each labelled as a concept.",
-      "h1Count": 1,
-      "h1": [
-        "Selected work."
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/relay",
-        "/work/kiln-and-co",
-        "/work/meridian",
-        "/work/field-notes",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work/relay",
-      "width": 1024,
-      "height": 768,
-      "title": "Relay — Concept — Erster Mond",
-      "description": "Orders, stock, invoicing and delivery connected in one calm system.",
-      "h1Count": 1,
-      "h1": [
-        "Relay"
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/kiln-and-co",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work/kiln-and-co",
-      "width": 1024,
-      "height": 768,
-      "title": "Kiln & Co. — Concept — Erster Mond",
-      "description": "A storefront concept where objects are given space, light and a little silence.",
-      "h1Count": 1,
-      "h1": [
-        "Kiln & Co."
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/meridian",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work/meridian",
-      "width": 1024,
-      "height": 768,
-      "title": "Meridian — Concept — Erster Mond",
-      "description": "One project, one view, one idea at a time.",
-      "h1Count": 1,
-      "h1": [
-        "Meridian"
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/field-notes",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work/field-notes",
-      "width": 1024,
-      "height": 768,
-      "title": "Field Notes — Concept — Erster Mond",
-      "description": "Long-form writing on land and place, with room to breathe.",
-      "h1Count": 1,
-      "h1": [
-        "Field Notes"
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/relay",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/studio",
-      "width": 1024,
-      "height": 768,
-      "title": "Studio — Erster Mond",
-      "description": "Erster Mond is an independent creative technology company. Small by choice: fewer projects, closer attention, one team from first question to launch.",
-      "h1Count": 1,
-      "h1": [
-        "A small studio, deliberately."
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/services",
-      "width": 1024,
-      "height": 768,
-      "title": "Services — Erster Mond",
-      "description": "Design, engineering and systems. How Erster Mond shapes digital strategy, builds websites and software, and connects the infrastructure behind them.",
-      "h1Count": 1,
-      "h1": [
-        "Design, engineering, systems."
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "#design",
-        "#engineering",
-        "#systems",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/contact",
-      "width": 1024,
-      "height": 768,
-      "title": "Contact — Erster Mond",
-      "description": "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like — whether it is a website, software, automation or an integration.",
-      "h1Count": 1,
-      "h1": [
-        "Tell us what you're making."
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/imprint",
-      "width": 1024,
-      "height": 768,
-      "title": "Imprint — Erster Mond",
-      "description": "Imprint and provider information for Erster Mond, an independent creative technology company.",
-      "h1Count": 1,
-      "h1": [
-        "Imprint."
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/privacy",
-      "width": 1024,
-      "height": 768,
-      "title": "Privacy — Erster Mond",
-      "description": "How Erster Mond handles personal data: what the contact form collects, why, who processes it and how to exercise your rights.",
-      "h1Count": 1,
-      "h1": [
-        "Privacy."
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/this-page-does-not-exist",
-      "width": 1024,
-      "height": 768,
-      "title": "Page not found — Erster Mond",
-      "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
-      "h1Count": 1,
-      "h1": [
-        "This page has set."
-      ],
-      "scrollWidth": 1009,
-      "clientWidth": 1024,
-      "bodyScrollWidth": 1009,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "73.728px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": [],
-      "status": "expected 404"
-    },
-    {
-      "route": "/",
-      "width": 768,
-      "height": 1024,
-      "title": "Erster Mond — Creative technology & digital solutions",
-      "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
-      "h1Count": 1,
-      "h1": [
-        "Websites. Software. Systems."
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "154.223px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "#work",
-        "/work/relay",
-        "/work/kiln-and-co",
-        "/work/meridian",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work",
-      "width": 768,
-      "height": 1024,
-      "title": "Work — Erster Mond",
-      "description": "Self-initiated concept work by Erster Mond: an operations system, a ceramics storefront, an architecture practice site and a landscape journal. Each labelled as a concept.",
-      "h1Count": 1,
-      "h1": [
-        "Selected work."
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/relay",
-        "/work/kiln-and-co",
-        "/work/meridian",
-        "/work/field-notes",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work/relay",
-      "width": 768,
-      "height": 1024,
-      "title": "Relay — Concept — Erster Mond",
-      "description": "Orders, stock, invoicing and delivery connected in one calm system.",
-      "h1Count": 1,
-      "h1": [
-        "Relay"
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/kiln-and-co",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work/kiln-and-co",
-      "width": 768,
-      "height": 1024,
-      "title": "Kiln & Co. — Concept — Erster Mond",
-      "description": "A storefront concept where objects are given space, light and a little silence.",
-      "h1Count": 1,
-      "h1": [
-        "Kiln & Co."
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/meridian",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work/meridian",
-      "width": 768,
-      "height": 1024,
-      "title": "Meridian — Concept — Erster Mond",
-      "description": "One project, one view, one idea at a time.",
-      "h1Count": 1,
-      "h1": [
-        "Meridian"
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/field-notes",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/work/field-notes",
-      "width": 768,
-      "height": 1024,
-      "title": "Field Notes — Concept — Erster Mond",
-      "description": "Long-form writing on land and place, with room to breathe.",
-      "h1Count": 1,
-      "h1": [
-        "Field Notes"
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/work/relay",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/studio",
-      "width": 768,
-      "height": 1024,
-      "title": "Studio — Erster Mond",
-      "description": "Erster Mond is an independent creative technology company. Small by choice: fewer projects, closer attention, one team from first question to launch.",
-      "h1Count": 1,
-      "h1": [
-        "A small studio, deliberately."
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/services",
-      "width": 768,
-      "height": 1024,
-      "title": "Services — Erster Mond",
-      "description": "Design, engineering and systems. How Erster Mond shapes digital strategy, builds websites and software, and connects the infrastructure behind them.",
-      "h1Count": 1,
-      "h1": [
-        "Design, engineering, systems."
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "#design",
-        "#engineering",
-        "#systems",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/contact",
-      "width": 768,
-      "height": 1024,
-      "title": "Contact — Erster Mond",
-      "description": "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like — whether it is a website, software, automation or an integration.",
-      "h1Count": 1,
-      "h1": [
-        "Tell us what you're making."
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/imprint",
-      "width": 768,
-      "height": 1024,
-      "title": "Imprint — Erster Mond",
-      "description": "Imprint and provider information for Erster Mond, an independent creative technology company.",
-      "h1Count": 1,
-      "h1": [
-        "Imprint."
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/privacy",
-      "width": 768,
-      "height": 1024,
-      "title": "Privacy — Erster Mond",
-      "description": "How Erster Mond handles personal data: what the contact form collects, why, who processes it and how to exercise your rights.",
-      "h1Count": 1,
-      "h1": [
-        "Privacy."
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
-      "pageErrors": [],
-      "failedRequests": []
-    },
-    {
-      "route": "/this-page-does-not-exist",
-      "width": 768,
-      "height": 1024,
-      "title": "Page not found — Erster Mond",
-      "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
-      "h1Count": 1,
-      "h1": [
-        "This page has set."
-      ],
-      "scrollWidth": 753,
-      "clientWidth": 768,
-      "bodyScrollWidth": 753,
-      "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "62.208px",
-      "overflow": [],
-      "internalLinks": [
-        "#main",
-        "/",
-        "/work",
-        "/studio",
-        "/services",
-        "/contact",
-        "/imprint",
-        "/privacy"
-      ],
-      "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
-      "dialogOpen": false,
-      "consoleErrors": [],
       "pageErrors": [],
       "failedRequests": [],
       "status": "expected 404"
@@ -1318,34 +464,65 @@
       "description": "Erster Mond is an independent creative technology company. We design and build websites, custom software, automation and the integrations that connect them.",
       "h1Count": 1,
       "h1": [
-        "Websites. Software. Systems."
+        "WE MAKE DIGITAL MATTER."
       ],
       "scrollWidth": 390,
       "clientWidth": 390,
       "bodyScrollWidth": 390,
       "fonts": "loaded",
-      "h1Font": "Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
-      "h1Size": "79.65px",
-      "overflow": [],
+      "h1Font": "humane, \"humane Fallback\", \"Arial Narrow\", Arial, sans-serif, Archivo, \"Archivo Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "h1Size": "132.6px",
+      "overflow": [
+        {
+          "el": "h1.display-hero",
+          "left": 18,
+          "right": 410,
+          "width": 392
+        },
+        {
+          "el": "span.flex.flex-col.items-start",
+          "left": 18,
+          "right": 410,
+          "width": 392
+        },
+        {
+          "el": "span.block.overflow-hidden.pt-[0.2em].-mt-[0.2em]",
+          "left": 18,
+          "right": 410,
+          "width": 392
+        },
+        {
+          "el": "span.block.whitespace-nowrap",
+          "left": 18,
+          "right": 410,
+          "width": 392
+        },
+        {
+          "el": "span.inline-block.bg-ink.pt-[0.1em].leading-[0.82]",
+          "left": 18,
+          "right": 410,
+          "width": 392
+        }
+      ],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
-        "#work",
         "/work/relay",
-        "/work/kiln-and-co",
+        "/work/aurel",
         "/work/meridian",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1354,7 +531,7 @@
       "width": 390,
       "height": 844,
       "title": "Work — Erster Mond",
-      "description": "Self-initiated concept work by Erster Mond: an operations system, a ceramics storefront, an architecture practice site and a landscape journal. Each labelled as a concept.",
+      "description": "Self-initiated concept work by Erster Mond: an operations system, a domestic espresso machine, an architecture practice site and a landscape journal. Each labelled as a concept.",
       "h1Count": 1,
       "h1": [
         "Selected work."
@@ -1367,24 +544,25 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/work/relay",
-        "/work/kiln-and-co",
+        "/work/aurel",
         "/work/meridian",
         "/work/field-notes",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1392,7 +570,7 @@
       "route": "/work/relay",
       "width": 390,
       "height": 844,
-      "title": "Relay — Concept — Erster Mond",
+      "title": "Relay â€” Concept — Erster Mond",
       "description": "Orders, stock, invoicing and delivery connected in one calm system.",
       "h1Count": 1,
       "h1": [
@@ -1406,33 +584,34 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
-        "/work/kiln-and-co",
+        "/work/aurel",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 4,
+      "imagesWithoutAlt": 4,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
     {
-      "route": "/work/kiln-and-co",
+      "route": "/work/aurel",
       "width": 390,
       "height": 844,
-      "title": "Kiln & Co. — Concept — Erster Mond",
-      "description": "A storefront concept where objects are given space, light and a little silence.",
+      "title": "Aurel â€” Concept — Erster Mond",
+      "description": "A concept for an espresso machine at home: two group heads, brushed steel, walnut and chrome.",
       "h1Count": 1,
       "h1": [
-        "Kiln & Co."
+        "Aurel"
       ],
       "scrollWidth": 390,
       "clientWidth": 390,
@@ -1442,21 +621,27 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
+        "#machine",
+        "#details",
+        "#use",
+        "#materials",
+        "#contact",
         "/work/meridian",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1464,7 +649,7 @@
       "route": "/work/meridian",
       "width": 390,
       "height": 844,
-      "title": "Meridian — Concept — Erster Mond",
+      "title": "Meridian â€” Concept — Erster Mond",
       "description": "One project, one view, one idea at a time.",
       "h1Count": 1,
       "h1": [
@@ -1478,21 +663,22 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/work/field-notes",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1500,7 +686,7 @@
       "route": "/work/field-notes",
       "width": 390,
       "height": 844,
-      "title": "Field Notes — Concept — Erster Mond",
+      "title": "Field Notes â€” Concept — Erster Mond",
       "description": "Long-form writing on land and place, with room to breathe.",
       "h1Count": 1,
       "h1": [
@@ -1514,21 +700,22 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/work/relay",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1550,20 +737,21 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1585,11 +773,10 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "#design",
         "#engineering",
@@ -1598,10 +785,12 @@
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1610,7 +799,7 @@
       "width": 390,
       "height": 844,
       "title": "Contact — Erster Mond",
-      "description": "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like — whether it is a website, software, automation or an integration.",
+      "description": "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like â€” whether it is a website, software, automation or an integration.",
       "h1Count": 1,
       "h1": [
         "Tell us what you're making."
@@ -1623,11 +812,10 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
@@ -1635,10 +823,12 @@
       "smallTargets": [
         "a hello@erstermond.studio 159x15"
       ],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1660,11 +850,10 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
@@ -1672,10 +861,12 @@
       "smallTargets": [
         "a hello@erstermond.studio 181x17"
       ],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1697,11 +888,10 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
@@ -1711,10 +901,12 @@
         "a imprint 50x17",
         "a hello@erstermond.studio 181x17"
       ],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": []
     },
@@ -1736,20 +928,21 @@
       "h1Size": "41.6px",
       "overflow": [],
       "internalLinks": [
-        "#main",
         "/",
         "/work",
-        "/studio",
         "/services",
+        "/studio",
         "/contact",
         "/imprint",
         "/privacy"
       ],
       "smallTargets": [],
-      "imageCount": 0,
-      "imagesWithoutAlt": 0,
+      "imageCount": 1,
+      "imagesWithoutAlt": 1,
       "dialogOpen": false,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+      ],
       "pageErrors": [],
       "failedRequests": [],
       "status": "expected 404"
@@ -1768,8 +961,8 @@
     "menuClosed": {
       "open": false,
       "expanded": "false",
-      "bodyOverflow": "clip visible",
-      "htmlOverflow": "visible"
+      "bodyOverflow": "hidden",
+      "htmlOverflow": "hidden"
     },
     "reduced": {
       "h1Opacity": "1",
@@ -1793,10 +986,9 @@
         }
       },
       "honeypot": {
-        "status": 429,
+        "status": 200,
         "body": {
-          "ok": false,
-          "error": "Too many messages from this connection. Please try again later or email hello@erstermond.studio."
+          "ok": true
         }
       }
     },
@@ -1804,7 +996,7 @@
       "/": 200,
       "/work": 200,
       "/work/relay": 200,
-      "/work/kiln-and-co": 200,
+      "/work/aurel": 200,
       "/work/meridian": 200,
       "/work/field-notes": 200,
       "/studio": 200,

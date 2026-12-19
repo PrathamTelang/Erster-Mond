@@ -12,7 +12,7 @@ const routes = [
   "/",
   "/work",
   "/work/relay",
-  "/work/kiln-and-co",
+  "/work/aurel",
   "/work/meridian",
   "/work/field-notes",
   "/studio",

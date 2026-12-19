@@ -1,4 +1,5 @@
-﻿import type { PlateVariant } from "@/lib/projects";
+﻿import { AurelVideo } from "@/components/aurel/aurel-video";
+import type { PlateVariant } from "@/lib/projects";
 
 type ProjectVisualProps = {
   variant: PlateVariant;
@@ -126,51 +127,103 @@ function RelayMap() {
   );
 }
 
-function KilnCover() {
+const A = {
+  steel: "#8d8d8d",
+  steelDark: "#4c4c4c",
+  chrome: "#e8e8e8",
+  walnut: "#6d4c35",
+  walnutLight: "#9a7355",
+  line: "#242424",
+};
+
+/** Front elevation of the Aurel machine, drawn once and reused across plates. */
+function AurelMachine() {
+  return (
+    <g>
+      <ellipse cx="500" cy="542" rx="430" ry="18" fill="#000000" opacity="0.55" />
+      <rect x="65" y="70" width="870" height="40" fill={A.steel} />
+      <rect x="65" y="70" width="870" height="8" fill={A.chrome} opacity="0.8" />
+      <rect x="35" y="110" width="930" height="410" fill={A.steelDark} />
+      <rect x="35" y="110" width="92" height="410" fill={A.walnut} />
+      <rect x="873" y="110" width="92" height="410" fill={A.walnut} />
+      <path d="M52 130v370M68 130v370M910 130v370M926 130v370" stroke={A.walnutLight} strokeWidth="1.5" opacity="0.5" />
+      <rect x="127" y="110" width="746" height="410" fill={A.steel} />
+      <path d="M127 150h746M127 470h746" stroke={A.chrome} strokeWidth="1" opacity="0.3" />
+
+      <g>
+        <circle cx="300" cy="186" r="30" fill="#111111" stroke={A.chrome} strokeWidth="4" />
+        <circle cx="300" cy="186" r="22" fill={A.chrome} />
+        <path d="M300 186l14-10" stroke="#111111" strokeWidth="2.5" />
+        <circle cx="700" cy="186" r="30" fill="#111111" stroke={A.chrome} strokeWidth="4" />
+        <circle cx="700" cy="186" r="22" fill={A.chrome} />
+        <path d="M700 186l-12-12" stroke="#111111" strokeWidth="2.5" />
+      </g>
+
+      <g>
+        <rect x="250" y="252" width="100" height="116" rx="4" fill="#3a3a3a" />
+        <circle cx="300" cy="300" r="48" fill={A.chrome} />
+        <circle cx="300" cy="300" r="36" fill="#5c5c5c" />
+        <circle cx="300" cy="300" r="26" fill={A.chrome} opacity="0.65" />
+        <path d="M300 320v44" stroke={A.chrome} strokeWidth="9" strokeLinecap="round" />
+        <path d="M300 364l-30 26" stroke={A.walnut} strokeWidth="14" strokeLinecap="round" />
+
+        <rect x="650" y="252" width="100" height="116" rx="4" fill="#3a3a3a" />
+        <circle cx="700" cy="300" r="48" fill={A.chrome} />
+        <circle cx="700" cy="300" r="36" fill="#5c5c5c" />
+        <circle cx="700" cy="300" r="26" fill={A.chrome} opacity="0.65" />
+        <path d="M700 320v44" stroke={A.chrome} strokeWidth="9" strokeLinecap="round" />
+        <path d="M700 364l30 26" stroke={A.walnut} strokeWidth="14" strokeLinecap="round" />
+      </g>
+
+      <g>
+        <circle cx="178" cy="230" r="20" fill={A.chrome} />
+        <path d="M178 248v212" stroke={A.chrome} strokeWidth="9" />
+        <path d="M178 460l26 16" stroke={A.chrome} strokeWidth="7" />
+        <circle cx="822" cy="230" r="20" fill={A.chrome} />
+        <path d="M822 248v212" stroke={A.chrome} strokeWidth="9" />
+        <path d="M822 460l-26 16" stroke={A.chrome} strokeWidth="7" />
+      </g>
+
+      <rect x="248" y="462" width="504" height="22" fill="#232323" />
+      <path d="M268 473h464" stroke={A.chrome} strokeWidth="2" opacity="0.5" />
+      <rect x="88" y="520" width="46" height="20" fill="#1a1a1a" />
+      <rect x="866" y="520" width="46" height="20" fill="#1a1a1a" />
+    </g>
+  );
+}
+
+function AurelCover() {
   return (
     <>
-      <svg
-        viewBox="0 0 1600 900"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1600" height="900" fill={C.sand} />
-        <rect x="742" width="858" height="900" fill={C.clay} />
-        <line x1="742" y1="0" x2="742" y2="900" stroke={C.paper} strokeWidth="2" opacity="0.55" />
-        <g className="hidden sm:block">
-          <line x1="820" y1="762" x2="1500" y2="762" stroke={C.paper} strokeWidth="2" opacity="0.8" />
-          <ellipse cx="860" cy="760" rx="120" ry="16" fill={C.ink} opacity="0.2" />
-          <ellipse cx="1000" cy="760" rx="80" ry="12" fill={C.ink} opacity="0.16" />
-          <ellipse cx="1150" cy="760" rx="62" ry="10" fill={C.ink} opacity="0.16" />
-
-          <path d="M952 760V566c0-42 8-66 20-88V372h56v106c12 22 20 46 20 88v194Z" fill={C.clayDark} />
-          <path d="M966 738V570c0-38 7-60 18-82v-96" fill="none" stroke={C.paper} strokeWidth="4" opacity="0.45" />
-
-          <ellipse cx="860" cy="644" rx="92" ry="18" fill={C.clayDark} />
-          <path d="M768 644c10 72 44 116 92 116s82-44 92-116Z" fill={C.clayDark} />
-          <path d="M782 660c10 56 38 90 74 92" fill="none" stroke={C.paper} strokeWidth="4" opacity="0.35" />
-
-          <ellipse cx="1150" cy="540" rx="42" ry="11" fill={C.clayDark} />
-          <path d="M1108 540v220h84V540Z" fill={C.clayDark} />
-          <path d="M1112 592h76M1112 700h76" stroke={C.paper} strokeWidth="3" opacity="0.35" />
-        </g>
-        <path d="M742 780h858" stroke={C.paper} strokeWidth="1" opacity="0.28" />
-      </svg>
-
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,2.6vw,2.5rem)]">
-        <div className="flex items-start justify-between gap-6 text-ink">
+      <AurelVideo>
+        <svg
+          viewBox="0 0 1600 900"
+          preserveAspectRatio="xMidYMid slice"
+          className="absolute inset-0 h-full w-full"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="aurel-hero-ground" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stopColor="#141414" />
+              <stop offset="1" stopColor="#050505" />
+            </linearGradient>
+          </defs>
+          <rect width="1600" height="900" fill="url(#aurel-hero-ground)" />
+          <line x1="90" y1="740" x2="1510" y2="740" stroke={A.steel} strokeWidth="1" opacity="0.35" />
+          <g transform="translate(320 120) scale(0.96)">
+            <AurelMachine />
+          </g>
+        </svg>
+      </AurelVideo>
+      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,2.6vw,2.5rem)] text-ink">
+        <div className="flex items-start justify-between gap-6">
           <p className="meta">Concept â€” 2026</p>
-          <p className="meta hidden text-right sm:block">Commerce / Art direction</p>
+          <p className="meta hidden text-right sm:block">Product design / Art direction</p>
         </div>
-        <div className="max-w-[62%]">
-          <p className="display-l text-ink">
-            Kiln
-            <br />
-            &amp; Co.
-          </p>
-          <p className="meta mt-4 text-ink">
-            Objects for the table, made slowly.
+        <div className="flex items-end justify-between gap-6">
+          <p className="display-l">AUREL</p>
+          <p className="meta max-w-[18ch] text-right leading-relaxed">
+            Espresso machine. Two group heads. 75 cm wide.
           </p>
         </div>
       </div>
@@ -178,51 +231,7 @@ function KilnCover() {
   );
 }
 
-function KilnRings() {
-  const rings = Array.from({ length: 11 }, (_, index) => {
-    const rx = 430 - index * 31;
-    return (
-      <ellipse
-        key={rx}
-        cx="500"
-        cy="640"
-        rx={rx}
-        ry={rx * 0.72}
-        fill="none"
-        stroke={C.paper}
-        strokeWidth={index === 0 ? 3 : 1.4}
-        opacity={0.9 - index * 0.055}
-      />
-    );
-  });
-
-  return (
-    <>
-      <svg
-        viewBox="0 0 1000 1250"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1000" height="1250" fill={C.clayDark} />
-        <g>{rings}</g>
-        <line x1="70" y1="640" x2="930" y2="640" stroke={C.paper} strokeWidth="1" opacity="0.25" />
-      </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
-        <div className="flex items-start justify-between gap-4">
-          <p className="meta text-ink">Study 01</p>
-          <p className="meta text-ink">Tenmoku</p>
-        </div>
-        <div>
-          <p className="display-l text-ink">Rim</p>
-          <p className="meta mt-3 text-ink">Stoneware / 14 cm</p>
-        </div>
-      </div>
-    </>
-  );
-}
-
-function KilnShelf() {
+function AurelHome() {
   return (
     <>
       <svg
@@ -231,53 +240,170 @@ function KilnShelf() {
         className="absolute inset-0 h-full w-full"
         aria-hidden="true"
       >
-        <rect width="1200" height="800" fill={C.sand} />
-        <line x1="70" y1="402" x2="1130" y2="402" stroke={C.ink} strokeWidth="1.5" opacity="0.55" />
-        <line x1="70" y1="690" x2="1130" y2="690" stroke={C.ink} strokeWidth="1.5" opacity="0.55" />
-
-        <g fill={C.clayDark}>
-          <ellipse cx="210" cy="400" rx="44" ry="6" opacity="0.2" />
-          <path d="M188 400v-96c0-14 10-22 22-22s22 8 22 22v96Z" />
-          <ellipse cx="210" cy="304" rx="22" ry="5" fill={C.ink} />
-
-          <ellipse cx="420" cy="400" rx="54" ry="7" opacity="0.2" />
-          <ellipse cx="420" cy="352" rx="50" ry="10" fill={C.ink} />
-          <path d="M370 352c6 34 24 48 50 48s44-14 50-48Z" />
-
-          <ellipse cx="650" cy="400" rx="38" ry="5" opacity="0.2" />
-          <path d="M632 400V318h36v82Z" />
-          <path d="M632 400c0-10 8-16 18-16s18 6 18 16" fill="none" stroke={C.sand} strokeWidth="2" opacity="0.5" />
-
-          <ellipse cx="860" cy="400" rx="30" ry="4" opacity="0.2" />
-          <path d="M840 400c0-46 8-72 20-72s20 26 20 72Z" />
-
-          <ellipse cx="1050" cy="400" rx="34" ry="5" opacity="0.2" />
-          <path d="M1030 400v-58c0-8 8-14 20-14s20 6 20 14v58Z" />
+        <rect width="1200" height="800" fill="#0c0c0c" />
+        <rect width="1200" height="560" fill="#151515" />
+        <rect x="90" y="70" width="340" height="350" fill="#1e1e1e" />
+        <line x1="260" y1="70" x2="260" y2="420" stroke="#0c0c0c" strokeWidth="8" />
+        <line x1="90" y1="245" x2="430" y2="245" stroke="#0c0c0c" strokeWidth="8" />
+        <rect y="560" width="1200" height="240" fill="#1a1a1a" />
+        <line x1="0" y1="560" x2="1200" y2="560" stroke={A.steel} strokeWidth="2" opacity="0.6" />
+        <g transform="translate(300 45) scale(0.58)">
+          <AurelMachine />
         </g>
-
-        <g fill={C.graphite}>
-          <ellipse cx="200" cy="688" rx="66" ry="8" opacity="0.2" />
-          <path d="M140 688c0-58 26-96 60-96s60 38 60 96Z" />
-          <ellipse cx="200" cy="592" rx="60" ry="11" fill={C.clayDark} />
-
-          <ellipse cx="440" cy="688" rx="72" ry="8" opacity="0.2" />
-          <path d="M394 688V510c0-18 20-30 46-30s46 12 46 30v178Z" />
-          <path d="M404 550h72M404 600h72M404 650h72" stroke={C.sand} strokeWidth="2" opacity="0.4" />
-
-          <ellipse cx="700" cy="688" rx="56" ry="7" opacity="0.2" />
-          <path d="M660 688c0-70 14-110 40-110s40 40 40 110Z" />
-
-          <ellipse cx="940" cy="688" rx="48" ry="6" opacity="0.2" />
-          <path d="M908 688V560c0-12 14-20 32-20s32 8 32 20v128Z" />
-
-          <ellipse cx="1090" cy="688" rx="40" ry="5" opacity="0.2" />
-          <ellipse cx="1090" cy="656" rx="38" ry="8" fill={C.clayDark} />
-          <path d="M1052 656c4 22 18 32 38 32s34-10 38-32Z" />
+        <g transform="translate(940 430)">
+          <ellipse cx="80" cy="112" rx="72" ry="10" fill="#000000" opacity="0.5" />
+          <circle cx="80" cy="72" r="52" fill={A.chrome} />
+          <circle cx="80" cy="72" r="38" fill="#2b1a10" />
+          <path d="M132 62c34 0 34 30 0 30" fill="none" stroke={A.chrome} strokeWidth="8" />
         </g>
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
-        <p className="meta text-ink">Shelf study / 06 objects</p>
-        <p className="meta text-ink">Concept â€” Kiln &amp; Co.</p>
+      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+        <p className="meta">Aurel / At home</p>
+        <p className="display-m max-w-[12ch]">Made for daily use.</p>
+      </div>
+    </>
+  );
+}
+
+function AurelDetails() {
+  return (
+    <>
+      <svg
+        viewBox="0 0 1000 1250"
+        preserveAspectRatio="xMidYMid slice"
+        className="absolute inset-0 h-full w-full"
+        aria-hidden="true"
+      >
+        <rect width="1000" height="1250" fill="#0d0d0d" />
+        <Grid width={1000} height={1250} step={125} opacity={0.06} color={A.chrome} />
+        <g transform="translate(-170 180) scale(1.34)">
+          <rect x="127" y="110" width="746" height="410" fill={A.steel} />
+          <circle cx="300" cy="300" r="112" fill={A.chrome} />
+          <circle cx="300" cy="300" r="86" fill="#5c5c5c" />
+          <circle cx="300" cy="300" r="58" fill={A.chrome} opacity="0.7" />
+          <circle cx="700" cy="300" r="112" fill={A.chrome} />
+          <circle cx="700" cy="300" r="86" fill="#5c5c5c" />
+          <circle cx="700" cy="300" r="58" fill={A.chrome} opacity="0.7" />
+          <path d="M300 300v96M700 300v96" stroke={A.chrome} strokeWidth="18" strokeLinecap="round" />
+          <path d="M300 396l-82 70M700 396l82 70" stroke={A.walnut} strokeWidth="30" strokeLinecap="round" />
+          <line x1="127" y1="470" x2="873" y2="470" stroke={A.chrome} strokeWidth="2" opacity="0.5" />
+        </g>
+        <line x1="70" y1="1100" x2="930" y2="1100" stroke={A.chrome} strokeWidth="1" opacity="0.25" />
+      </svg>
+      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+        <p className="meta">Aurel / Detail</p>
+        <div className="flex items-end justify-between gap-6">
+          <p className="display-m">Group heads</p>
+          <p className="meta">01 / 05</p>
+        </div>
+      </div>
+    </>
+  );
+}
+
+function AurelInUse() {
+  const panels = [
+    { x: 0, y: 0, fill: "#1a1a1a", content: "beans" },
+    { x: 500, y: 0, fill: "#101010", content: "preparation" },
+    { x: 0, y: 500, fill: "#0d0d0d", content: "pour" },
+    { x: 500, y: 500, fill: "#181818", content: "cup" },
+  ] as const;
+
+  return (
+    <>
+      <svg
+        viewBox="0 0 1000 1000"
+        preserveAspectRatio="xMidYMid slice"
+        className="absolute inset-0 h-full w-full"
+        aria-hidden="true"
+      >
+        <rect width="1000" height="1000" fill="#050505" />
+        {panels.map((panel) => (
+          <g key={panel.content} transform={`translate(${panel.x} ${panel.y})`}>
+            <rect x="10" y="10" width="480" height="480" fill={panel.fill} />
+            {panel.content === "beans" ? (
+              <g fill={A.walnut} stroke={A.walnutLight} strokeWidth="2">
+                <ellipse cx="190" cy="250" rx="66" ry="42" transform="rotate(-24 190 250)" />
+                <ellipse cx="310" cy="310" rx="62" ry="40" transform="rotate(32 310 310)" />
+                <ellipse cx="240" cy="370" rx="58" ry="38" transform="rotate(-8 240 370)" />
+                <path d="M190 250l-8-36M310 310l22-32M240 370l-30-20" stroke={A.walnutLight} strokeWidth="3" fill="none" />
+              </g>
+            ) : null}
+            {panel.content === "preparation" ? (
+              <g>
+                <circle cx="250" cy="210" r="74" fill="none" stroke={A.chrome} strokeWidth="3" opacity="0.6" />
+                <rect x="140" y="300" width="220" height="130" rx="10" fill={A.steel} />
+                <circle cx="250" cy="330" r="34" fill={A.chrome} />
+                <path d="M250 364v42" stroke={A.chrome} strokeWidth="10" />
+              </g>
+            ) : null}
+            {panel.content === "pour" ? (
+              <g>
+                <rect x="205" y="120" width="90" height="120" fill={A.steel} />
+                <path d="M250 240v90" stroke="#c89a5c" strokeWidth="8" />
+                <path d="M176 330h148l-20 100H196Z" fill={A.chrome} opacity="0.8" />
+                <path d="M176 330h148" stroke="#ffffff" strokeWidth="3" />
+              </g>
+            ) : null}
+            {panel.content === "cup" ? (
+              <g>
+                <circle cx="250" cy="290" r="92" fill={A.chrome} opacity="0.9" />
+                <circle cx="250" cy="290" r="68" fill="#2b1a10" />
+                <path d="M342 270c52 0 52 46 0 46" fill="none" stroke={A.chrome} strokeWidth="12" />
+                <line x1="110" y1="410" x2="390" y2="410" stroke={A.steel} strokeWidth="2" opacity="0.6" />
+              </g>
+            ) : null}
+          </g>
+        ))}
+      </svg>
+      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+        <p className="meta">Aurel / In use</p>
+        <p className="display-m max-w-[14ch]">From beans to cup.</p>
+      </div>
+    </>
+  );
+}
+
+function AurelMaterials() {
+  const bands = [
+    { fill: A.steel, label: "Brushed steel", lines: 22 },
+    { fill: A.walnut, label: "Walnut", lines: 14 },
+    { fill: A.chrome, label: "Chrome", lines: 8 },
+  ];
+
+  return (
+    <>
+      <svg
+        viewBox="0 0 1200 800"
+        preserveAspectRatio="xMidYMid slice"
+        className="absolute inset-0 h-full w-full"
+        aria-hidden="true"
+      >
+        <rect width="1200" height="800" fill="#0a0a0a" />
+        {bands.map((band, index) => (
+          <g key={band.label} transform={`translate(${index * 400} 0)`}>
+            <rect width="400" height="800" fill={band.fill} />
+            {Array.from({ length: band.lines }, (_, line) => (
+              <line
+                key={line}
+                x1={20 + (line % 4) * 8}
+                y1={(line * 800) / band.lines}
+                x2={380 - (line % 3) * 10}
+                y2={(line * 800) / band.lines + 6}
+                stroke="#000000"
+                strokeWidth="1"
+                opacity="0.16"
+              />
+            ))}
+            <line x1="0" y1="0" x2="0" y2="800" stroke="#000000" strokeWidth="2" opacity="0.5" />
+          </g>
+        ))}
+      </svg>
+      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+        <p className="meta">Aurel / Materials</p>
+        <p className="display-m max-w-[12ch] mix-blend-difference">
+          Steel. Walnut. Chrome.
+        </p>
       </div>
     </>
   );
@@ -533,57 +659,6 @@ function FieldHorizon() {
   );
 }
 
-function KilnCart() {
-  return (
-    <>
-      <svg
-        viewBox="0 0 1000 1250"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1000" height="1250" fill={C.paperDeep} />
-        <rect x="210" y="180" width="580" height="890" fill={C.paper} />
-        <line x1="210" y1="180" x2="790" y2="180" stroke={C.ink} strokeWidth="2" />
-        <rect x="270" y="250" width="92" height="92" fill={C.clay} />
-        <ellipse cx="316" cy="296" rx="26" ry="30" fill={C.clayDark} opacity="0.85" />
-        <g stroke={C.ink} strokeWidth="6" opacity="0.75">
-          <line x1="396" y1="276" x2="700" y2="276" />
-          <line x1="396" y1="306" x2="600" y2="306" />
-        </g>
-        <g stroke={C.ink} strokeWidth="1" opacity="0.25">
-          <line x1="270" y1="400" x2="730" y2="400" />
-          <line x1="270" y1="470" x2="730" y2="470" />
-          <line x1="270" y1="540" x2="730" y2="540" />
-        </g>
-        <g stroke={C.ink} strokeWidth="5" opacity="0.55">
-          <line x1="270" y1="424" x2="560" y2="424" />
-          <line x1="660" y1="424" x2="700" y2="424" />
-          <line x1="270" y1="494" x2="520" y2="494" />
-          <line x1="680" y1="494" x2="700" y2="494" />
-        </g>
-        <line x1="270" y1="620" x2="730" y2="620" stroke={C.ink} strokeWidth="2" />
-        <g stroke={C.ink} strokeWidth="8" opacity="0.85">
-          <line x1="270" y1="680" x2="430" y2="680" />
-          <line x1="650" y1="680" x2="730" y2="680" />
-        </g>
-        <rect x="270" y="860" width="460" height="92" fill={C.ink} />
-        <line x1="330" y1="906" x2="520" y2="906" stroke={C.paper} strokeWidth="8" />
-        <line x1="270" y1="1010" x2="730" y2="1010" stroke={C.ink} strokeWidth="1" opacity="0.2" />
-      </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
-        <div className="flex items-start justify-between gap-6">
-          <p className="meta text-ink">Cart â€” step 02</p>
-          <p className="meta text-ink">Checkout</p>
-        </div>
-        <p className="meta text-ink">
-          Two objects / One address / No account
-        </p>
-      </div>
-    </>
-  );
-}
-
 function MeridianPlan() {
   return (
     <>
@@ -689,10 +764,11 @@ const art: Record<PlateVariant, () => React.JSX.Element> = {
   "relay-flow": RelayFlow,
   "relay-ledger": RelayLedger,
   "relay-map": RelayMap,
-  "kiln-cover": KilnCover,
-  "kiln-rings": KilnRings,
-  "kiln-shelf": KilnShelf,
-  "kiln-cart": KilnCart,
+  "aurel-cover": AurelCover,
+  "aurel-home": AurelHome,
+  "aurel-details": AurelDetails,
+  "aurel-in-use": AurelInUse,
+  "aurel-materials": AurelMaterials,
   "meridian-cover": MeridianCover,
   "meridian-stair": MeridianStair,
   "meridian-facade": MeridianFacade,

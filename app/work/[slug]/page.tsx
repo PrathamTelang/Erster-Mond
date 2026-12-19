@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { AurelCaseStudy } from "@/components/aurel/aurel-case-study";
 import { MaskLines } from "@/components/motion/mask-lines";
 import { Reveal } from "@/components/motion/reveal";
 import { ContactCta } from "@/components/sections/contact-cta";
@@ -48,6 +49,10 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
   if (!project) notFound();
 
   const next = getNextProject(project.slug);
+
+  if (project.slug === "aurel") {
+    return <AurelCaseStudy next={next} />;
+  }
 
   return (
     <>
@@ -154,20 +159,22 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
           </div>
         </section>
 
-        <section
-          aria-labelledby="artifact-title"
-          className="bg-paper-deep/70 py-[clamp(3.5rem,7vw,6rem)]"
-        >
-          <div className="wrap">
-            <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-ink">
-              <h2 id="artifact-title">Artifact</h2>
-            </div>
+        {project.artifact ? (
+          <section
+            aria-labelledby="artifact-title"
+            className="bg-paper-deep/70 py-[clamp(3.5rem,7vw,6rem)]"
+          >
+            <div className="wrap">
+              <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-ink">
+                <h2 id="artifact-title">Artifact</h2>
+              </div>
 
-            <Reveal className="mx-auto mt-10 max-w-[1020px]">
-              <ProjectArtifact variant={project.artifact} />
-            </Reveal>
-          </div>
-        </section>
+              <Reveal className="mx-auto mt-10 max-w-[1020px]">
+                <ProjectArtifact variant={project.artifact} />
+              </Reveal>
+            </div>
+          </section>
+        ) : null}
 
         <section className="wrap pb-[clamp(4rem,8vw,7rem)]">
           <Link

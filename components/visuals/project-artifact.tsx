@@ -1,7 +1,7 @@
 ﻿import { ProjectVisual } from "@/components/visuals/project-visual";
 
 type ProjectArtifactProps = {
-  variant: "relay" | "kiln" | "meridian" | "field";
+  variant: "relay" | "meridian" | "field";
 };
 
 function BrowserFrame({
@@ -52,65 +52,6 @@ function RelayArtifact() {
         >
           <source src="/assets/relay/relay.mp4" type="video/mp4" />
         </video>
-      </div>
-    </BrowserFrame>
-  );
-}
-
-function KilnArtifact() {
-  return (
-    <BrowserFrame url="kilnandco.studio">
-      <div className="bg-paper-deep text-ink">
-        <div className="flex items-center justify-between border-b border-black/10 px-4 py-3 sm:px-5">
-          <span className="text-[13px] font-medium tracking-[-0.03em]">
-            Kiln &amp; Co.
-          </span>
-          <span className="meta hidden text-[8px] opacity-60 sm:block">
-            Shop / Journal / About
-          </span>
-          <span className="meta text-[8px] opacity-60">Cart (2)</span>
-        </div>
-
-        <div className="grid grid-cols-2 gap-4 p-4 sm:gap-6 sm:p-5">
-          <div className="relative aspect-[4/5] overflow-hidden">
-            <ProjectVisual
-              variant="kiln-rings"
-              alt="Tenmoku bowl plate"
-              showLabels={false}
-            />
-          </div>
-          <div className="flex flex-col justify-center">
-            <p className="meta text-[8px] opacity-50">
-              Stoneware / Tenmoku
-            </p>
-            <p className="mt-2 text-[clamp(0.95rem,2.2vw,1.9rem)] leading-[1.05] tracking-[-0.03em]">
-              Tenmoku
-              <br />
-              bowl
-            </p>
-            <p className="mt-2 max-w-[26ch] text-[9px] leading-relaxed opacity-65 sm:text-[10px]">
-              Thrown by hand in small batches. Glaze and weight vary slightly
-              from piece to piece.
-            </p>
-            <p className="mt-3 text-[10px] sm:text-[11px]">€ 84</p>
-            <span className="mt-3 inline-block w-fit bg-ink px-3 py-1.5 text-[8px] uppercase tracking-[0.12em] text-paper">
-              Add to cart
-            </span>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-3 border-t border-black/10 px-4 py-3 sm:px-5">
-          {[
-            ["Object", "Tenmoku bowl"],
-            ["Maker", "Studio batch 04"],
-            ["Care", "Hand wash"],
-          ].map(([label, value]) => (
-            <div key={label}>
-              <p className="meta text-[7px] opacity-40">{label}</p>
-              <p className="mt-1 text-[8px] opacity-70 sm:text-[9px]">{value}</p>
-            </div>
-          ))}
-        </div>
       </div>
     </BrowserFrame>
   );
@@ -233,16 +174,13 @@ export function ProjectArtifact({ variant }: ProjectArtifactProps) {
       aria-label={
         variant === "relay"
           ? "Preview of the Relay operations system concept"
-          : variant === "kiln"
-            ? "Preview of the Kiln & Co. storefront concept"
-            : variant === "meridian"
-              ? "Preview of the Meridian architecture concept"
-              : "Preview of the Field Notes journal concept"
+          : variant === "meridian"
+            ? "Preview of the Meridian architecture concept"
+            : "Preview of the Field Notes journal concept"
       }
       className="w-full"
     >
       {variant === "relay" ? <RelayArtifact /> : null}
-      {variant === "kiln" ? <KilnArtifact /> : null}
       {variant === "meridian" ? <MeridianArtifact /> : null}
       {variant === "field" ? <FieldArtifact /> : null}
     </div>

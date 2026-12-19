@@ -10,7 +10,7 @@ import { projects } from "@/lib/projects";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Self-initiated concept work by Erster Mond: an operations system, a ceramics storefront, an architecture practice site and a landscape journal. Each labelled as a concept.",
+    "Self-initiated concept work by Erster Mond: an operations system, a domestic espresso machine, an architecture practice site and a landscape journal. Each labelled as a concept.",
   alternates: { canonical: "/work" },
 };
 
