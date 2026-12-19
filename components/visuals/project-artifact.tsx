@@ -38,106 +38,20 @@ function BrowserFrame({
 }
 
 function RelayArtifact() {
-  const orders = [
-    ["1042", "Kiln & Co.", "Paid", "€ 1,240"],
-    ["1043", "Atelier North", "Paid", "€ 860"],
-    ["1044", "Field Notes", "Review", "€ 2,100"],
-    ["1045", "Meridian", "Paid", "€ 3,480"],
-  ];
-
   return (
     <BrowserFrame url="relay.systems">
-      <div className="bg-paper-deep text-ink">
-        <div className="flex items-center justify-between border-b border-ink/30 px-4 py-3 sm:px-5">
-          <span className="text-[13px] font-medium tracking-[-0.03em]">
-            Relay
-          </span>
-          <span className="meta hidden text-[8px] text-ink sm:block">
-            Operations / Week 12
-          </span>
-          <span className="meta flex items-center gap-1.5 text-[8px] text-signal">
-            <span className="h-1.5 w-1.5 rounded-full bg-signal" />
-            Live
-          </span>
-        </div>
-
-        <div className="grid grid-cols-[1.35fr_0.65fr]">
-          <div className="border-r border-ink/30 p-4 sm:p-5">
-            <div className="flex items-baseline justify-between gap-4">
-              <p className="meta text-[8px] text-ink">Open orders / 04</p>
-              <p className="meta text-[8px] text-ink">This week</p>
-            </div>
-            <ul className="mt-4">
-              {orders.map(([id, customer, status, total]) => {
-                const exception = status === "Review";
-                return (
-                  <li
-                    key={id}
-                    className={`grid grid-cols-[auto_1fr_auto] items-baseline gap-3 border-t border-ink/30 py-2.5 ${
-                      exception ? "bg-signal/[0.06]" : ""
-                    }`}
-                  >
-                    <span className="meta text-[7px] text-ink">{id}</span>
-                    <span className="text-[9px] sm:text-[10px]">{customer}</span>
-                    <span
-                      className={`meta text-[7px] ${
-                        exception ? "text-signal" : "text-ink"
-                      }`}
-                    >
-                      {status}
-                    </span>
-                    <span className="meta col-start-3 text-[7px] text-ink">
-                      {total}
-                    </span>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-
-          <div className="p-4 sm:p-5">
-            <p className="meta text-[8px] text-ink">Order 1044</p>
-            <p className="mt-2 text-[clamp(0.8rem,1.7vw,1.2rem)] leading-[1.05] tracking-[-0.03em]">
-              Field
-              <br />
-              Notes
-            </p>
-            <div className="mt-4 space-y-3">
-              {[
-                ["Order", "Received"],
-                ["Stock", "Reserved"],
-                ["Invoice", "Review"],
-                ["Dispatch", "Pending"],
-              ].map(([label, status], index) => (
-                <div key={label} className="flex items-center gap-2">
-                  <span
-                    className={`h-1.5 w-1.5 shrink-0 rounded-full ${
-                      index === 2 ? "bg-signal" : "bg-ink/15"
-                    }`}
-                  />
-                  <span className="meta text-[7px] text-ink">{label}</span>
-                  <span
-                    className={`meta ml-auto text-[7px] ${
-                      index === 2 ? "text-signal" : "text-ink"
-                    }`}
-                  >
-                    {status}
-                  </span>
-                </div>
-              ))}
-            </div>
-            <span className="mt-4 inline-block bg-ink px-3 py-1.5 text-[8px] uppercase tracking-[0.12em] text-paper">
-              Review invoice
-            </span>
-          </div>
-        </div>
-
-        <div className="flex items-center justify-between border-t border-ink/30 px-4 py-3 sm:px-5">
-          <span className="meta text-[7px] text-ink">
-            One source of truth / Shop + Stock + Ledger
-          </span>
-          <span className="meta text-[7px] text-ink">Concept</span>
-        </div>
+      <div className="bg-paper-deep">
+        <video
+          className="block w-full"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          aria-label="Relay operations system demo"
+        >
+          <source src="/assets/relay/relay.mp4" type="video/mp4" />
+        </video>
       </div>
     </BrowserFrame>
   );

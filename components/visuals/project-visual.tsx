@@ -73,354 +73,56 @@ function Grid({
 
 function RelayCover() {
   return (
-    <>
-      <svg
-        viewBox="0 0 1600 900"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1600" height="900" fill={C.ink} />
-        <Grid width={1600} height={900} step={100} opacity={0.09} />
-        <rect x="1080" y="0" width="520" height="900" fill={C.concreteDark} />
-        <circle cx="1240" cy="510" r="300" fill="none" stroke={C.paper} strokeWidth="1" opacity="0.2" />
-        <circle cx="1240" cy="510" r="190" fill="none" stroke={C.paper} strokeWidth="1" opacity="0.3" />
-        <circle cx="1240" cy="510" r="70" fill={C.paper} />
-        <circle cx="1275" cy="510" r="62" fill={C.ink} />
-
-        <g stroke={C.steel} strokeWidth="1.5" opacity="0.55" fill="none">
-          <path d="M70 680h250v-120h180" />
-          <path d="M70 760h360v-120h140" />
-          <path d="M500 620h260v150h170" />
-          <path d="M760 540h180v-140h160" />
-        </g>
-        <g fill={C.paper}>
-          <circle cx="70" cy="680" r="6" />
-          <circle cx="70" cy="760" r="6" />
-          <circle cx="500" cy="620" r="6" />
-          <circle cx="760" cy="540" r="6" />
-          <circle cx="1100" cy="400" r="6" />
-        </g>
-        <circle cx="1100" cy="400" r="14" fill="none" stroke={C.signalLight} strokeWidth="2" />
-        <circle cx="1100" cy="400" r="4" fill={C.signalLight} />
-        <line x1="1080" y1="0" x2="1080" y2="900" stroke={C.paper} strokeWidth="1" opacity="0.22" />
-      </svg>
-
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,2.6vw,2.5rem)] text-ink">
-        <div className="flex items-start justify-between gap-6">
-          <p className="meta">Concept â€” 2026</p>
-          <p className="meta hidden text-right sm:block">
-            Custom software / Integrations
-          </p>
-        </div>
-        <div className="flex items-end justify-between gap-6">
-          <div className="max-w-[60%]">
-            <p className="display-l text-ink">
-              Relay
-            </p>
-            <p className="meta mt-4 text-ink">
-              One source of truth for the work.
-            </p>
-          </div>
-          <p className="meta hidden max-w-[18ch] text-right leading-[1.8] text-ink md:block">
-            Orders / Stock / Invoices / Dispatch
-          </p>
-        </div>
-      </div>
-    </>
+    <video
+      className="absolute inset-0 h-full w-full object-cover"
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="metadata"
+      aria-hidden="true"
+    >
+      <source src="/assets/relay/relay.mp4" type="video/mp4" />
+    </video>
   );
 }
 
 function RelayFlow() {
-  const stages = [
-    { index: "01", title: "Order", detail: "Shop / Manual", y: 300 },
-    { index: "02", title: "Stock", detail: "Reserve / Release", y: 520 },
-    { index: "03", title: "Invoice", detail: "Review required", y: 740 },
-    { index: "04", title: "Dispatch", detail: "Courier / Tracking", y: 960 },
-  ];
-
   return (
-    <>
-      <svg
-        viewBox="0 0 1000 1250"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1000" height="1250" fill={C.paperDeep} />
-        <Grid width={1000} height={1250} step={100} opacity={0.12} color={C.ink} />
-        <line x1="210" y1="230" x2="210" y2="1030" stroke={C.ink} strokeWidth="1.2" opacity="0.35" />
-        {stages.map((stage, index) => {
-          const isException = stage.index === "03";
-          return (
-            <g key={stage.index}>
-              <circle
-                cx="210"
-                cy={stage.y}
-                r="18"
-                fill={isException ? C.signal : C.ink}
-              />
-              <circle cx="210" cy={stage.y} r="6" fill={C.paper} />
-              <text
-                x="270"
-                y={stage.y - 14}
-                fill={C.ink}
-                fontSize="58"
-                fontFamily="var(--font-sans), sans-serif"
-                fontWeight="500"
-                letterSpacing="-2"
-              >
-                {stage.index}
-              </text>
-              <text
-                x="370"
-                y={stage.y - 18}
-                fill={C.ink}
-                fontSize="34"
-                fontFamily="var(--font-sans), sans-serif"
-                fontWeight="500"
-                letterSpacing="-1"
-              >
-                {stage.title}
-              </text>
-              <text
-                x="370"
-                y={stage.y + 16}
-                fill={C.graphite}
-                fontSize="15"
-                fontFamily="var(--font-archivo), Arial, sans-serif"
-                letterSpacing="2"
-              >
-                {stage.detail.toUpperCase()}
-              </text>
-              {index < stages.length - 1 ? (
-                <line
-                  x1="210"
-                  y1={stage.y + 18}
-                  x2="210"
-                  y2={stages[index + 1].y - 18}
-                  stroke={isException ? C.signal : C.ink}
-                  strokeWidth="1.2"
-                  strokeDasharray={isException ? "5 6" : undefined}
-                  opacity={isException ? 0.8 : 0.3}
-                />
-              ) : null}
-            </g>
-          );
-        })}
-        <path
-          d="M770 740h90v-210h40"
-          fill="none"
-          stroke={C.signal}
-          strokeWidth="1.4"
-          strokeDasharray="5 6"
-        />
-        <circle cx="900" cy="530" r="5" fill={C.signal} />
-        <line x1="70" y1="1100" x2="930" y2="1100" stroke={C.ink} strokeWidth="1" opacity="0.2" />
-      </svg>
-
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
-        <div className="flex items-start justify-between gap-4">
-          <p className="meta text-ink">Order flow / 04 stages</p>
-          <p className="meta text-ink">Concept â€” Relay</p>
-        </div>
-        <div className="flex items-end justify-between gap-6">
-          <p className="meta text-ink">Exception handling / human review</p>
-          <p className="meta text-signal">03</p>
-        </div>
-      </div>
-    </>
+    <img
+      src="/assets/relay/ExceptionHandling.png"
+      alt=""
+      aria-hidden="true"
+      className="absolute inset-0 h-full w-full object-cover"
+      loading="lazy"
+      decoding="async"
+    />
   );
 }
 
 function RelayLedger() {
-  const rows = [
-    ["1042", "Kiln & Co.", "Paid", "â‚¬ 1,240"],
-    ["1043", "Atelier North", "Paid", "â‚¬ 860"],
-    ["1044", "Field Notes", "Review", "â‚¬ 2,100"],
-    ["1045", "Meridian", "Paid", "â‚¬ 3,480"],
-    ["1046", "Studio Nine", "Sent", "â‚¬ 740"],
-  ];
-
   return (
-    <>
-      <svg
-        viewBox="0 0 1000 1250"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1000" height="1250" fill={C.paper} />
-        <line x1="90" y1="220" x2="910" y2="220" stroke={C.ink} strokeWidth="1.5" />
-        <line x1="90" y1="1030" x2="910" y2="1030" stroke={C.ink} strokeWidth="1.5" />
-        <rect x="90" y="640" width="820" height="88" fill={C.signal} opacity="0.08" />
-        <rect x="90" y="640" width="5" height="88" fill={C.signal} />
-        {rows.map((row, index) => {
-          const y = 280 + index * 88;
-          const isException = row[2] === "Review";
-          return (
-            <g key={row[0]}>
-              <text
-                x="90"
-                y={y}
-                fill={C.graphite}
-                fontSize="14"
-                fontFamily="var(--font-archivo), Arial, sans-serif"
-                letterSpacing="1.5"
-              >
-                {row[0]}
-              </text>
-              <text
-                x="220"
-                y={y + 2}
-                fill={C.ink}
-                fontSize="24"
-                fontFamily="var(--font-sans), sans-serif"
-                fontWeight="500"
-                letterSpacing="-0.8"
-              >
-                {row[1]}
-              </text>
-              <text
-                x="650"
-                y={y}
-                fill={isException ? C.signal : C.graphite}
-                fontSize="13"
-                fontFamily="var(--font-archivo), Arial, sans-serif"
-                letterSpacing="1.5"
-              >
-                {row[2].toUpperCase()}
-              </text>
-              <text
-                x="910"
-                y={y + 2}
-                fill={C.ink}
-                fontSize="21"
-                fontFamily="var(--font-archivo), Arial, sans-serif"
-                textAnchor="end"
-              >
-                {row[3]}
-              </text>
-              {index < rows.length - 1 ? (
-                <line
-                  x1="90"
-                  y1={y + 30}
-                  x2="910"
-                  y2={y + 30}
-                  stroke={C.ink}
-                  strokeWidth="1"
-                  opacity="0.16"
-                />
-              ) : null}
-            </g>
-          );
-        })}
-        <text
-          x="90"
-          y="1130"
-          fill={C.graphite}
-          fontSize="14"
-          fontFamily="var(--font-archivo), Arial, sans-serif"
-          letterSpacing="2"
-        >
-          TOTAL / 05 ORDERS
-        </text>
-        <text
-          x="910"
-          y="1130"
-          fill={C.ink}
-          fontSize="42"
-          fontFamily="var(--font-sans), sans-serif"
-          fontWeight="500"
-          textAnchor="end"
-          letterSpacing="-1.5"
-        >
-          â‚¬ 8,420
-        </text>
-      </svg>
-
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
-        <div className="flex items-start justify-between gap-4">
-          <p className="meta text-ink">Ledger / week 12</p>
-          <p className="meta text-ink">Concept â€” Relay</p>
-        </div>
-        <p className="meta text-ink">One exception / one owner</p>
-      </div>
-    </>
+    <img
+      src="/assets/relay/One%20exception.png"
+      alt=""
+      aria-hidden="true"
+      className="absolute inset-0 h-full w-full object-cover"
+      loading="lazy"
+      decoding="async"
+    />
   );
 }
 
 function RelayMap() {
-  const nodes = [
-    { x: 190, y: 230, label: "Shop", detail: "Orders" },
-    { x: 1010, y: 220, label: "Stock", detail: "Movements" },
-    { x: 210, y: 610, label: "Ledger", detail: "Invoices" },
-    { x: 1010, y: 610, label: "Courier", detail: "Tracking" },
-  ];
-
   return (
-    <>
-      <svg
-        viewBox="0 0 1200 800"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1200" height="800" fill={C.paperDeep} />
-        <Grid width={1200} height={800} step={100} opacity={0.12} color={C.ink} />
-        <g fill="none" stroke={C.ink} strokeWidth="1.4" opacity="0.45">
-          <path d="M190 230h240v170h160" />
-          <path d="M1010 220h-250v180h-170" />
-          <path d="M210 610h260v-190h120" />
-          <path d="M1010 610h-260v-190h-120" />
-        </g>
-        <g fill="none" stroke={C.signal} strokeWidth="1.6" strokeDasharray="5 6">
-          <path d="M490 400h220" />
-        </g>
-        <circle cx="600" cy="400" r="58" fill={C.ink} />
-        <circle cx="600" cy="400" r="18" fill={C.paper} />
-        <circle cx="600" cy="400" r="5" fill={C.signal} />
-        {nodes.map((node) => (
-          <g key={node.label}>
-            <circle cx={node.x} cy={node.y} r="9" fill={C.paper} stroke={C.ink} strokeWidth="1.4" />
-            <circle cx={node.x} cy={node.y} r="3" fill={C.ink} />
-            <text
-              x={node.x}
-              y={node.y - 30}
-              fill={C.ink}
-              fontSize="15"
-              fontFamily="var(--font-archivo), Arial, sans-serif"
-              letterSpacing="2"
-              textAnchor="middle"
-            >
-              {node.label.toUpperCase()}
-            </text>
-            <text
-              x={node.x}
-              y={node.y + 34}
-              fill={C.graphite}
-              fontSize="12"
-              fontFamily="var(--font-archivo), Arial, sans-serif"
-              letterSpacing="1.2"
-              textAnchor="middle"
-            >
-              {node.detail.toUpperCase()}
-            </text>
-          </g>
-        ))}
-      </svg>
-
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
-        <div className="flex items-start justify-between gap-4">
-          <p className="meta text-ink">Integration map / 04 nodes</p>
-          <p className="meta text-ink">Typed APIs / retries</p>
-        </div>
-        <div className="flex items-end justify-between gap-6">
-          <p className="meta text-ink">Shop / Stock / Ledger / Courier</p>
-          <p className="meta text-signal">Live</p>
-        </div>
-      </div>
-    </>
+    <img
+      src="/assets/relay/Integrations%20as%20plumbing.png"
+      alt=""
+      aria-hidden="true"
+      className="absolute inset-0 h-full w-full object-cover"
+      loading="lazy"
+      decoding="async"
+    />
   );
 }
 
