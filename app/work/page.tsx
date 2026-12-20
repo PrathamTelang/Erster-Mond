@@ -19,7 +19,7 @@ export default function WorkPage() {
     <>
       <PageHeader
         eyebrow="Work"
-        aside="2025â€”2026"
+        aside="2025—2026"
         lines={["Selected", "work."]}
         lede={
           <p>
@@ -37,7 +37,7 @@ export default function WorkPage() {
                   <Link
                     href={`/work/${project.slug}`}
                     className="group block"
-                    aria-label={`${project.title} â€” ${project.kind.toLowerCase()} project`}
+                    aria-label={`${project.title} — ${project.kind.toLowerCase()} project`}
                   >
                     <div className="meta flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 pt-3 text-ink">
                       <span className="flex items-baseline gap-4">

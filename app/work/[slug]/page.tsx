@@ -31,11 +31,11 @@ export async function generateMetadata({
   if (!project) return {};
 
   return {
-    title: `${project.title} â€” Concept`,
+    title: `${project.title} — Concept`,
     description: project.summary,
     alternates: { canonical: `/work/${project.slug}` },
     openGraph: {
-      title: `${project.title} â€” Concept â€” Erster Mond`,
+      title: `${project.title} — Concept — Erster Mond`,
       description: project.summary,
       url: `/work/${project.slug}`,
     },
@@ -184,7 +184,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
             <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-ink">
               <span>Next project</span>
               <span>
-                {next.kind} Â· {next.year}
+                {next.kind} · {next.year}
               </span>
             </div>
             <div className="mt-6 flex items-baseline justify-between gap-6">

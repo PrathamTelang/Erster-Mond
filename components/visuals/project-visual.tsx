@@ -215,9 +215,9 @@ function AurelCover() {
           </g>
         </svg>
       </AurelVideo>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,2.6vw,2.5rem)] text-ink">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,2.6vw,2.5rem)] text-ink">
         <div className="flex items-start justify-between gap-6">
-          <p className="meta">Concept â€” 2026</p>
+          <p className="meta">Concept — 2026</p>
           <p className="meta hidden text-right sm:block">Product design / Art direction</p>
         </div>
         <div className="flex items-end justify-between gap-6">
@@ -257,7 +257,7 @@ function AurelHome() {
           <path d="M132 62c34 0 34 30 0 30" fill="none" stroke={A.chrome} strokeWidth="8" />
         </g>
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <p className="meta">Aurel / At home</p>
         <p className="display-m max-w-[12ch]">Made for daily use.</p>
       </div>
@@ -290,7 +290,7 @@ function AurelDetails() {
         </g>
         <line x1="70" y1="1100" x2="930" y2="1100" stroke={A.chrome} strokeWidth="1" opacity="0.25" />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <p className="meta">Aurel / Detail</p>
         <div className="flex items-end justify-between gap-6">
           <p className="display-m">Group heads</p>
@@ -356,7 +356,7 @@ function AurelInUse() {
           </g>
         ))}
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <p className="meta">Aurel / In use</p>
         <p className="display-m max-w-[14ch]">From beans to cup.</p>
       </div>
@@ -399,7 +399,7 @@ function AurelMaterials() {
           </g>
         ))}
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <p className="meta">Aurel / Materials</p>
         <p className="display-m max-w-[12ch] mix-blend-difference">
           Steel. Walnut. Chrome.
@@ -439,7 +439,7 @@ function MeridianCover() {
         </g>
         <line x1="80" y1="1150" x2="920" y2="1150" stroke={C.paper} strokeWidth="1" opacity="0.2" />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <div className="flex items-start justify-between gap-4">
           <p className="display-m tracking-[-0.02em]">Meridian</p>
           <p className="meta text-ink">Architecture / 2025</p>
@@ -448,7 +448,7 @@ function MeridianCover() {
           <p className="meta max-w-[18ch] leading-relaxed text-ink">
             A practice for buildings and the rooms between them.
           </p>
-          <p className="meta text-ink">01 â€” Practice</p>
+          <p className="meta text-ink">01 — Practice</p>
         </div>
       </div>
     </>
@@ -488,8 +488,8 @@ function MeridianStair() {
         <circle cx="1110" cy="280" r="8" fill={C.signal} />
         <line x1="1110" y1="280" x2="1110" y2="730" stroke={C.signal} strokeWidth="1" strokeDasharray="4 6" opacity="0.6" />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
-        <p className="meta">Section Aâ€”A</p>
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+        <p className="meta">Section A—A</p>
         <div className="flex items-end justify-between gap-6">
           <p className="meta">Concrete / 2400 mm</p>
           <p className="meta">02</p>
@@ -533,7 +533,7 @@ function MeridianFacade() {
         <line x1="120" y1="1160" x2="880" y2="1160" stroke={C.ink} strokeWidth="2" />
         <polygon points="0,1250 1000,240 1000,1250" fill={C.ink} opacity="0.05" />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <p className="meta">South elevation</p>
         <div className="flex items-end justify-between gap-6">
           <p className="meta">One window lit</p>
@@ -564,14 +564,14 @@ function FieldCover() {
         </g>
         <line x1="1058" y1="70" x2="1058" y2="430" stroke={C.signal} strokeWidth="2" />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <div className="flex items-start justify-between gap-6">
           <p className="display-l text-ink">
             Field
             <br />
             Notes
           </p>
-          <p className="meta text-ink">Vol. 03 â€” 2025</p>
+          <p className="meta text-ink">Vol. 03 — 2025</p>
         </div>
         <p className="meta text-ink">A journal of land &amp; place</p>
       </div>
@@ -619,7 +619,7 @@ function FieldContour() {
           ))}
         </g>
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <p className="meta text-ink">Contour study</p>
         <div className="flex items-end justify-between gap-6">
           <p className="display-m text-ink">03</p>
@@ -646,7 +646,7 @@ function FieldHorizon() {
         <line x1="900" y1="80" x2="900" y2="540" stroke={C.ink} strokeWidth="1" opacity="0.25" />
         <circle cx="900" cy="540" r="4" fill={C.ink} opacity="0.4" />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <p className="display-m max-w-[13ch] text-ink">
           The field is a record of time.
         </p>
@@ -695,7 +695,7 @@ function MeridianPlan() {
         </g>
         <circle cx="830" cy="760" r="5" fill={C.signal} />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
         <p className="meta">Plan / Level 01</p>
         <div className="flex items-end justify-between gap-6">
           <p className="meta">1:200</p>
@@ -730,7 +730,7 @@ function FieldContents() {
         </g>
         <line x1="110" y1="150" x2="890" y2="150" stroke={C.ink} strokeWidth="1.2" opacity="0.4" />
       </svg>
-      <div className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
+      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)]">
         <div className="flex items-start justify-between gap-6">
           <p className="meta text-ink">Contents</p>
           <p className="meta text-ink">Vol. 03</p>
@@ -792,7 +792,7 @@ export function ProjectVisual({
       role="img"
       aria-label={alt}
       className={`grain relative isolate h-full w-full overflow-hidden ${
-        showLabels ? "" : "[&>div.absolute]:hidden"
+        showLabels ? "" : "[&_[data-visual-label]]:hidden"
       } ${className}`}
     >
       <Art />

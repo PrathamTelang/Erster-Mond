@@ -13,7 +13,7 @@ export default function NotFound() {
       <div className="meta flex items-baseline justify-between gap-4 pt-3 text-ink">
         <span>
           <span className="text-ink">404</span>
-          <span className="mx-2">â€”</span>
+          <span className="mx-2">—</span>
           Page not found
         </span>
       </div>

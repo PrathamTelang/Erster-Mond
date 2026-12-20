@@ -68,8 +68,8 @@ export default function PrivacyPage() {
 
             <h2 className="meta mt-10 text-ink">Server logs</h2>
             <p className="mt-3">
-              The hosting provider records technical request data â€” such as IP
-              address, timestamp, requested path and user agent â€” in standard
+              The hosting provider records technical request data — such as IP
+              address, timestamp, requested path and user agent — in standard
               server logs for security and reliability. These logs are not used
               to identify individuals or build profiles.
             </p>

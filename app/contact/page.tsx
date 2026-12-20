@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like â€” whether it is a website, software, automation or an integration.",
+    "Start a project with Erster Mond. Tell us what you are making, what is not working, and what a good outcome would look like — whether it is a website, software, automation or an integration.",
   alternates: { canonical: "/contact" },
 };
 

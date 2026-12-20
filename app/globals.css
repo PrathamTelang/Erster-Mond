@@ -277,6 +277,15 @@
     will-change: transform;
   }
 
+  .work-scrim {
+    background: radial-gradient(
+      circle at 50% 38%,
+      rgb(0 0 0 / 0.62) 0%,
+      rgb(0 0 0 / 0.74) 45%,
+      rgb(0 0 0 / 0.84) 100%
+    );
+  }
+
   .moon-backdrop {
     --moon-media: max(176svh, 105vw);
     --moon-fade: 1100ms;

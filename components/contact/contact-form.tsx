@@ -189,10 +189,10 @@ export function ContactForm({ configured }: { configured: boolean }) {
               className={`${fieldClass} appearance-none pr-10`}
             >
               <option value="">Select a range</option>
-              <option value="Under â‚¬10k">Under â‚¬10k</option>
-              <option value="â‚¬10kâ€“25k">â‚¬10kâ€“25k</option>
-              <option value="â‚¬25kâ€“50k">â‚¬25kâ€“50k</option>
-              <option value="â‚¬50k+">â‚¬50k+</option>
+              <option value="Under €10k">Under €10k</option>
+              <option value="€10k–25k">€10k–25k</option>
+              <option value="€25k–50k">€25k–50k</option>
+              <option value="€50k+">€50k+</option>
               <option value="Not sure yet">Not sure yet</option>
             </select>
             <svg
@@ -277,7 +277,7 @@ export function ContactForm({ configured }: { configured: boolean }) {
             disabled={busy || blocked}
             className="group inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-ink px-7 py-3.5 text-[14px] font-medium text-paper transition-colors duration-300 hover:bg-graphite disabled:cursor-not-allowed disabled:border disabled:border-rule disabled:bg-transparent disabled:text-ink"
           >
-            {busy ? "Sendingâ€¦" : "Send enquiry"}
+            {busy ? "Sending…" : "Send enquiry"}
             <ArrowUpRight
               aria-hidden="true"
               className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"

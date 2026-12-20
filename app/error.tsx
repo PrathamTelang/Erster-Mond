@@ -19,7 +19,7 @@ export default function Error({
     <div className="wrap flex min-h-[calc(100svh-var(--header-h))] flex-col justify-center py-[clamp(4rem,10vw,9rem)]">
       <p className="meta pt-3 text-ink">
         <span className="text-ink">Error</span>
-        <span className="mx-2">â€”</span>
+        <span className="mx-2">—</span>
         Something went wrong
       </p>
 

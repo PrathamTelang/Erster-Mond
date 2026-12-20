@@ -11,6 +11,10 @@ export function registerLenis(next: Lenis | null): void {
   instance = next;
 }
 
+export function getLenis(): Lenis | null {
+  return instance;
+}
+
 export function stopPageScroll(): void {
   instance?.stop();
 }

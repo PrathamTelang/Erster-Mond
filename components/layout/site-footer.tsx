@@ -80,7 +80,7 @@ export function SiteFooter() {
         </div>
 
         <p className="meta pt-6 text-ink">
-          Â© {year} Erster Mond
+          © {year} Erster Mond
         </p>
       </div>
     </footer>
