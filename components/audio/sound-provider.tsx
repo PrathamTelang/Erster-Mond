@@ -93,6 +93,13 @@ export function SoundProvider({ children }: { children: ReactNode }) {
           enabledRef.current = false;
           setEnabled(false);
         }
+      } catch {
+        /* Autoplay/startup errors must never bubble into rendering. A blocked
+           context will be retried on the next user gesture. */
+        if (attempt === attemptRef.current) {
+          activeRef.current = false;
+          setActive(false);
+        }
       } finally {
         if (attempt === attemptRef.current) {
           pendingRef.current = false;

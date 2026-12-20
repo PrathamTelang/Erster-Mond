@@ -172,10 +172,14 @@ function resumeContext(context: AudioContext): Promise<boolean> {
 
     const timer = window.setTimeout(() => finish(false), RESUME_TIMEOUT_MS);
 
-    context.resume().then(
-      () => finish(true),
-      () => finish(false),
-    );
+    try {
+      void context.resume().then(
+        () => finish(true),
+        () => finish(false),
+      );
+    } catch {
+      finish(false);
+    }
   });
 }
 

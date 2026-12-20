@@ -252,14 +252,12 @@ type MoonCanvasProps = {
 };
 
 export default function MoonCanvas({ onReady }: MoonCanvasProps) {
-  const [paused, setPaused] = useState(
-    () =>
-      typeof document !== "undefined" && document.visibilityState === "hidden",
-  );
+  const [paused, setPaused] = useState(false);
 
   useEffect(() => {
     const update = () => setPaused(document.visibilityState === "hidden");
 
+    update();
     document.addEventListener("visibilitychange", update);
     return () => document.removeEventListener("visibilitychange", update);
   }, []);
