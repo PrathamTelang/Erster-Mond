@@ -3,12 +3,15 @@
 import {
   Component,
   useCallback,
+  useEffect,
   useState,
   useSyncExternalStore,
   type ReactNode,
 } from "react";
 import Image from "next/image";
 import dynamic from "next/dynamic";
+
+const MODEL_URL = "/models/moon_small.glb";
 
 const MoonCanvas = dynamic(() => import("@/components/visuals/moon-scene"), {
   ssr: false,
@@ -105,6 +108,33 @@ function subscribeToSceneChange(onStoreChange: () => void) {
   return () => query.removeEventListener("change", onStoreChange);
 }
 
+let modelPrefetch: Promise<void> | null = null;
+
+/**
+ * Warm the GLB only when the 3D scene is actually allowed. This runs before
+ * the dynamic scene chunk has finished loading, so download can overlap startup.
+ */
+function prefetchMoonModel() {
+  if (typeof window === "undefined" || modelPrefetch) return;
+
+  modelPrefetch = fetch(MODEL_URL, {
+    priority: "low",
+    credentials: "same-origin",
+    cache: "force-cache",
+  })
+    .then(async (response) => {
+      if (!response.ok) {
+        throw new Error(`Moon model prefetch failed: ${response.status}`);
+      }
+      // Drain the body so the browser commits the response to cache.
+      await response.arrayBuffer();
+    })
+    .catch(() => {
+      // Allow a later retry if the warmup request fails.
+      modelPrefetch = null;
+    });
+}
+
 /**
  * One moon for the whole site. It is mounted in the root layout, so route
  * changes never rebuild the WebGL scene and the object stays suspended at the
@@ -116,6 +146,11 @@ export function MoonBackdrop() {
     getSceneSnapshot,
     () => false,
   );
+
+  useEffect(() => {
+    if (!enabled) return;
+    prefetchMoonModel();
+  }, [enabled]);
 
   return (
     <div className="moon-backdrop" aria-hidden="true">
