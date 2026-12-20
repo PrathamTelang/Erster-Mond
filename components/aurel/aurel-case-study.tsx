@@ -1,10 +1,15 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { AurelMedia } from "@/components/aurel/aurel-media";
 import { PartsSelector } from "@/components/aurel/parts-selector";
 import { MaskLines } from "@/components/motion/mask-lines";
 import { Reveal } from "@/components/motion/reveal";
 import { ActionLink } from "@/components/ui/action-link";
+import {
+  CaseMedia,
+  CaseStudyShell,
+  NextProject,
+} from "@/components/work/case-study-shell";
 import {
   aurelCards,
   aurelInUse,
@@ -16,9 +21,9 @@ import type { Project } from "@/lib/projects";
 
 export function AurelCaseStudy({ next }: { next: Project }) {
   return (
-    <article>
-      <nav aria-label="On this page" className="wrap">
-        <div className="meta flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-rule py-3 text-ink">
+    <CaseStudyShell>
+      <nav aria-label="On this page" className="case-wrap">
+        <div className="meta flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-white/10 py-3 text-ink">
           <span className="mr-auto tracking-[0.16em]">AUREL</span>
           {aurelNav.map((item) => (
             <a
@@ -32,7 +37,7 @@ export function AurelCaseStudy({ next }: { next: Project }) {
         </div>
       </nav>
 
-      <header id="machine" className="wrap pt-[clamp(1.5rem,3vw,2.5rem)]">
+      <header id="machine" className="case-wrap pt-[clamp(1.5rem,3vw,2.5rem)]">
         <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 pt-3 text-ink">
           <Link
             href="/work"
@@ -48,8 +53,8 @@ export function AurelCaseStudy({ next }: { next: Project }) {
           </span>
         </div>
 
-        <div className="mt-[clamp(2.5rem,5vw,4rem)] grid grid-cols-4 gap-y-10 md:grid-cols-12 md:gap-x-6">
-          <div className="col-span-4 md:col-span-5">
+        <div className="mt-[clamp(2.5rem,5vw,4rem)] grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-16">
+          <div className="order-1 lg:col-span-5">
             <p className="meta text-ink">Brushed steel, walnut, chrome</p>
             <p className="meta mt-1 text-ink">Built for daily use</p>
             <h1 className="display-xl mt-6">
@@ -67,16 +72,16 @@ export function AurelCaseStudy({ next }: { next: Project }) {
             </div>
           </div>
 
-          <div className="col-span-4 md:col-span-7 md:col-start-6">
+          <div className="order-2 lg:col-span-7">
             <Reveal>
-              <div className="aspect-[4/3] overflow-hidden bg-paper-deep">
+              <CaseMedia>
                 <AurelMedia id="hero" />
-              </div>
+              </CaseMedia>
             </Reveal>
           </div>
         </div>
 
-        <dl className="mt-[clamp(2rem,4vw,3rem)] grid grid-cols-1 gap-x-6 gap-y-4 border-t border-rule pt-4 sm:grid-cols-3">
+        <dl className="mt-[clamp(2rem,4vw,3rem)] grid grid-cols-1 gap-x-6 gap-y-4 border-t border-white/10 pt-4 sm:grid-cols-3">
           {aurelSpecs.map((spec) => (
             <div key={spec.label}>
               <dt className="meta text-ink/60">{spec.label}</dt>
@@ -88,11 +93,11 @@ export function AurelCaseStudy({ next }: { next: Project }) {
 
       <section
         aria-labelledby="aurel-machine-title"
-        className="wrap py-[clamp(4rem,8vw,7rem)]"
+        className="case-wrap py-[clamp(4rem,8vw,7rem)]"
       >
         <h2
           id="aurel-machine-title"
-          className="meta border-b border-rule pb-3 text-ink"
+          className="meta border-b border-white/10 pb-3 text-ink"
         >
           The machine
         </h2>
@@ -102,8 +107,10 @@ export function AurelCaseStudy({ next }: { next: Project }) {
             <article key={card.label}>
               <h3 className="meta text-ink">{card.label}</h3>
               <p className="body-lg mt-3 max-w-[30ch]">{card.copy}</p>
-              <div className="mt-5 aspect-[4/3] overflow-hidden bg-paper-deep">
-                <AurelMedia id={card.media} />
+              <div className="mt-5">
+                <CaseMedia>
+                  <AurelMedia id={card.media} />
+                </CaseMedia>
               </div>
             </article>
           ))}
@@ -113,10 +120,13 @@ export function AurelCaseStudy({ next }: { next: Project }) {
       <section
         id="details"
         aria-labelledby="aurel-details-title"
-        className="wrap py-[clamp(4rem,8vw,7rem)]"
+        className="case-wrap border-t border-white/10 py-[clamp(4rem,8vw,7rem)]"
       >
         <div className="grid grid-cols-4 gap-y-6 md:grid-cols-12 md:gap-x-6">
-          <h2 id="aurel-details-title" className="display-l col-span-4 md:col-span-7">
+          <h2
+            id="aurel-details-title"
+            className="display-l col-span-4 md:col-span-7"
+          >
             The parts that
             <br />
             matter.
@@ -132,7 +142,7 @@ export function AurelCaseStudy({ next }: { next: Project }) {
       <section
         id="use"
         aria-labelledby="aurel-use-title"
-        className="wrap border-t border-rule py-[clamp(4rem,8vw,7rem)]"
+        className="case-wrap border-t border-white/10 py-[clamp(4rem,8vw,7rem)]"
       >
         <h2 id="aurel-use-title" className="display-l">
           From beans
@@ -143,15 +153,17 @@ export function AurelCaseStudy({ next }: { next: Project }) {
           Grind, pull, steam, pour. Built for the routine you come back to.
         </p>
 
-        <div className="mt-[clamp(2.5rem,5vw,4rem)] grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4">
+        <div className="mt-[clamp(2.5rem,5vw,4rem)] grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
           {aurelInUse.map((item) => (
             <article key={item.label}>
               <h3 className="meta text-ink">{item.label}</h3>
               <p className="mt-2 text-[15px] leading-relaxed text-ink/70">
                 {item.copy}
               </p>
-              <div className="mt-4 aspect-[4/5] overflow-hidden bg-paper-deep">
-                <AurelMedia id={item.media} />
+              <div className="mt-4">
+                <CaseMedia>
+                  <AurelMedia id={item.media} />
+                </CaseMedia>
               </div>
             </article>
           ))}
@@ -165,7 +177,7 @@ export function AurelCaseStudy({ next }: { next: Project }) {
       <section
         id="materials"
         aria-labelledby="aurel-materials-title"
-        className="wrap border-t border-rule py-[clamp(4rem,8vw,7rem)]"
+        className="case-wrap border-t border-white/10 py-[clamp(4rem,8vw,7rem)]"
       >
         <h2 id="aurel-materials-title" className="display-l">
           Materials,
@@ -177,33 +189,31 @@ export function AurelCaseStudy({ next }: { next: Project }) {
           use.
         </p>
 
-        <div className="mt-[clamp(2.5rem,5vw,4.5rem)] space-y-[clamp(3.5rem,7vw,6rem)]">
+        <div className="mt-[clamp(2.5rem,5vw,4.5rem)] space-y-24 lg:space-y-32">
           {aurelMaterials.map((item, index) => {
             const reversed = index % 2 === 1;
 
             return (
               <div
                 key={item.title}
-                className="grid grid-cols-4 items-center gap-y-6 md:grid-cols-12 md:gap-x-6"
+                className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-16"
               >
                 <div
-                  className={`col-span-4 md:col-span-5 ${
-                    reversed ? "md:order-2 md:col-start-8" : ""
+                  className={`order-1 lg:col-span-5 ${
+                    reversed ? "lg:order-1 lg:col-start-1" : "lg:order-2 lg:col-start-8"
                   }`}
                 >
                   <h3 className="display-m max-w-[14ch]">{item.title}</h3>
                   <p className="body-lg mt-4 max-w-[34ch]">{item.copy}</p>
                 </div>
                 <div
-                  className={`col-span-4 md:col-span-6 ${
-                    reversed
-                      ? "md:order-1 md:col-start-1"
-                      : "md:col-start-7"
+                  className={`order-2 lg:col-span-7 ${
+                    reversed ? "lg:order-2 lg:col-start-6" : "lg:order-1"
                   }`}
                 >
-                  <div className="aspect-[16/10] overflow-hidden bg-paper-deep">
+                  <CaseMedia>
                     <AurelMedia id={item.media} />
-                  </div>
+                  </CaseMedia>
                 </div>
               </div>
             );
@@ -214,7 +224,7 @@ export function AurelCaseStudy({ next }: { next: Project }) {
       <section
         id="contact"
         aria-labelledby="aurel-contact-title"
-        className="wrap border-t border-rule py-[clamp(5rem,10vw,9rem)]"
+        className="case-wrap border-t border-white/10 py-[clamp(5rem,10vw,9rem)]"
       >
         <p className="meta pt-3 text-ink">Espresso at home</p>
         <h2
@@ -226,7 +236,7 @@ export function AurelCaseStudy({ next }: { next: Project }) {
           you are.
         </h2>
 
-        <div className="mt-10 flex flex-col gap-8 border-t border-rule pt-8 md:flex-row md:items-end md:justify-between">
+        <div className="mt-10 flex flex-col gap-8 border-t border-white/10 pt-8 md:flex-row md:items-end md:justify-between">
           <ActionLink href="/contact" variant="solid">
             Contact us
           </ActionLink>
@@ -236,25 +246,7 @@ export function AurelCaseStudy({ next }: { next: Project }) {
         </div>
       </section>
 
-      <section className="wrap pb-[clamp(4rem,8vw,7rem)]">
-        <Link href={`/work/${next.slug}`} className="group block pt-5">
-          <div className="meta flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 text-ink">
-            <span>Next project</span>
-            <span>
-              {next.kind} · {next.year}
-            </span>
-          </div>
-          <div className="mt-6 flex items-baseline justify-between gap-6">
-            <span className="display-xl max-w-[12ch] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] motion-safe:group-hover:translate-x-2">
-              {next.title}
-            </span>
-            <ArrowUpRight
-              aria-hidden="true"
-              className="h-8 w-8 shrink-0 text-ink transition-all duration-500 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-ink sm:h-12 sm:w-12"
-            />
-          </div>
-        </Link>
-      </section>
-    </article>
+      <NextProject project={next} />
+    </CaseStudyShell>
   );
 }

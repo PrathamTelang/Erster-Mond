@@ -92,6 +92,24 @@
     z-index: 1;
   }
 
+  .case-scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: radial-gradient(
+      circle at 50% 34%,
+      rgb(0 0 0 / 0.7) 0%,
+      rgb(0 0 0 / 0.78) 55%,
+      rgb(0 0 0 / 0.88) 100%
+    );
+  }
+
+  .case-study-content {
+    position: relative;
+    z-index: 1;
+  }
+
   .site-footer {
     position: relative;
     z-index: 2;
@@ -129,6 +147,20 @@
     max-width: var(--max);
     margin-inline: auto;
     padding-inline: var(--pad);
+  }
+
+  /* Case studies use a narrower, single reading measure across every section. */
+  .case-wrap {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .case-wrap {
+      padding-inline: 3rem;
+    }
   }
 
   .meta {

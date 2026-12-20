@@ -88,43 +88,33 @@ function RelayCover() {
   );
 }
 
-function RelayFlow() {
+/** UI captures sit on a mat so no edge or label is ever sliced off. */
+function UiCapture({ src }: { src: string }) {
   return (
-    <img
-      src="/assets/relay/ExceptionHandling.png"
-      alt=""
-      aria-hidden="true"
-      className="absolute inset-0 h-full w-full object-cover"
-      loading="lazy"
-      decoding="async"
-    />
+    <div className="absolute inset-0 flex items-center justify-center bg-[#0d0d0f] p-4 md:p-6">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={src}
+        alt=""
+        aria-hidden="true"
+        className="h-full w-full object-contain"
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
   );
+}
+
+function RelayFlow() {
+  return <UiCapture src="/assets/relay/ExceptionHandling.png" />;
 }
 
 function RelayLedger() {
-  return (
-    <img
-      src="/assets/relay/One%20exception.png"
-      alt=""
-      aria-hidden="true"
-      className="absolute inset-0 h-full w-full object-cover"
-      loading="lazy"
-      decoding="async"
-    />
-  );
+  return <UiCapture src="/assets/relay/One%20exception.png" />;
 }
 
 function RelayMap() {
-  return (
-    <img
-      src="/assets/relay/Integrations%20as%20plumbing.png"
-      alt=""
-      aria-hidden="true"
-      className="absolute inset-0 h-full w-full object-cover"
-      loading="lazy"
-      decoding="async"
-    />
-  );
+  return <UiCapture src="/assets/relay/Integrations%20as%20plumbing.png" />;
 }
 
 const A = {

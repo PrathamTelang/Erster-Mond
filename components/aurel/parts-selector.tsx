@@ -1,22 +1,24 @@
 "use client";
 
 import { useState } from "react";
-import { ProjectVisual } from "@/components/visuals/project-visual";
-import { aurelMedia, aurelParts } from "@/lib/aurel";
+import { AurelMedia } from "@/components/aurel/aurel-media";
+import { CaseMedia } from "@/components/work/case-study-shell";
+import { aurelParts } from "@/lib/aurel";
 
 export function PartsSelector() {
   const [selected, setSelected] = useState(0);
   const part = aurelParts[selected];
-  const media = aurelMedia[part.media];
 
   return (
-    <div className="mt-[clamp(2.5rem,5vw,4rem)] grid grid-cols-4 gap-y-8 md:grid-cols-12 md:gap-x-6">
+    <div className="mt-[clamp(2.5rem,5vw,4rem)] grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
       <div
-        className="col-span-4 md:col-span-4"
+        className="lg:col-span-5"
         role="group"
         aria-label="Machine components"
       >
-        <p className="meta border-b border-rule pb-3 text-ink">Components</p>
+        <p className="meta border-b border-white/10 pb-3 text-ink">
+          Components
+        </p>
         <ul>
           {aurelParts.map((item, index) => (
             <li key={item.number}>
@@ -24,7 +26,7 @@ export function PartsSelector() {
                 type="button"
                 onClick={() => setSelected(index)}
                 aria-pressed={index === selected}
-                className={`group flex min-h-14 w-full items-baseline gap-5 border-b border-rule py-3 text-left transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] motion-safe:hover:translate-x-1 ${
+                className={`group flex min-h-14 w-full items-baseline gap-5 border-b border-white/10 py-3 text-left transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] motion-safe:hover:translate-x-1 ${
                   index === selected ? "text-ink" : "text-ink/55"
                 }`}
               >
@@ -38,26 +40,23 @@ export function PartsSelector() {
         </ul>
       </div>
 
-      <div className="col-span-4 md:col-span-7 md:col-start-6">
-        <div className="relative aspect-[4/3] overflow-hidden bg-paper-deep">
-          <ProjectVisual variant={media.variant} alt={media.alt} />
-          <div className="pointer-events-none absolute inset-x-0 top-0 z-[4] flex items-start justify-between p-4 text-ink sm:p-5">
-            <p className="meta">Selected component</p>
-            <p className="meta">
-              {part.number} / 0{aurelParts.length}
-            </p>
-          </div>
-        </div>
+      <div className="lg:col-span-7">
+        <CaseMedia>
+          <AurelMedia id={part.media} />
+        </CaseMedia>
 
-        <div className="mt-6 grid grid-cols-4 gap-y-3 md:gap-x-6">
-          <h3 className="display-m col-span-4 md:col-span-5">{part.title}</h3>
+        <div className="mt-6 grid grid-cols-1 gap-y-3 md:grid-cols-12 md:gap-x-6">
+          <h3 className="display-m md:col-span-5">{part.title}</h3>
           <p
             aria-live="polite"
-            className="col-span-4 max-w-[38ch] text-[18px] leading-relaxed text-ink md:col-span-6 md:col-start-7"
+            className="max-w-[38ch] text-[18px] leading-relaxed text-ink md:col-span-6 md:col-start-7"
           >
             {part.body}
           </p>
         </div>
+        <p className="meta mt-3 text-ink/60">
+          {part.number} / {String(aurelParts.length).padStart(2, "0")}
+        </p>
       </div>
     </div>
   );
