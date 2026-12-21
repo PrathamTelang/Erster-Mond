@@ -134,7 +134,7 @@ export const projects: Project[] = [
     summary: "One project, one view, one idea at a time.",
     cover: {
       variant: "meridian-cover",
-      alt: "Concept cover for Meridian: a stepped architectural form in pale concrete on a near-black field.",
+      alt: "Meridian concept website in motion, showing the architecture studio interface.",
     },
     context: [
       "Architecture portfolios tend to show everything at once, flattening the work into thumbnails.",
@@ -145,19 +145,19 @@ export const projects: Project[] = [
         title: "One room at a time",
         body: "Full-viewport chapters with one image, one drawing and a short text.",
         variant: "meridian-stair",
-        alt: "A stair section drawn as a black zigzag on a concrete-grey field.",
+        alt: "Meridian concept website screen showing a project room layout.",
       },
       {
         title: "Structure as ornament",
         body: "A visible grid, drawing conventions and hairlines: the layout is the identity.",
         variant: "meridian-facade",
-        alt: "A facade elevation: a grid of windows with one lit in signal red.",
+        alt: "Meridian concept website screen with a structured editorial layout.",
       },
       {
         title: "An index that behaves like a plan",
         body: "The index opens as a plan drawing, each project a room you can point to.",
         variant: "meridian-plan",
-        alt: "A floor plan drawing with thick ink walls, dimension lines and a signal-red door datum.",
+        alt: "Meridian concept website screen showing the project index.",
       },
     ],
     artifact: "meridian",

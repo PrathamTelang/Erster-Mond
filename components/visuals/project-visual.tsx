@@ -401,136 +401,29 @@ function AurelMaterials() {
 
 function MeridianCover() {
   return (
-    <>
-      <svg
-        viewBox="0 0 1000 1250"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1000" height="1250" fill={C.concreteDark} />
-        <Grid width={1000} height={1250} step={125} opacity={0.07} />
-        <polygon points="0,0 520,0 200,1250 0,1250" fill={C.paper} opacity="0.045" />
-        <g>
-          <rect x="110" y="830" width="780" height="320" fill={C.concrete} />
-          <rect x="110" y="830" width="780" height="18" fill={C.paper} />
-          <rect x="820" y="848" width="70" height="302" fill={C.steel} />
-          <rect x="240" y="700" width="520" height="130" fill={C.paperMid} />
-          <rect x="240" y="700" width="520" height="12" fill={C.paper} />
-          <rect x="690" y="712" width="70" height="118" fill={C.steel} />
-          <rect x="370" y="600" width="260" height="100" fill={C.concrete} />
-          <rect x="370" y="600" width="260" height="10" fill={C.paper} />
-          <rect x="560" y="610" width="70" height="90" fill={C.steel} />
-          <rect x="450" y="540" width="100" height="60" fill={C.concrete} />
-          <rect x="450" y="540" width="100" height="8" fill={C.paper} />
-          <rect x="540" y="360" width="14" height="180" fill={C.concrete} />
-          <rect x="554" y="360" width="6" height="180" fill={C.graphite} />
-          <rect x="500" y="348" width="18" height="18" fill={C.signalLight} />
-        </g>
-        <line x1="80" y1="1150" x2="920" y2="1150" stroke={C.paper} strokeWidth="1" opacity="0.2" />
-      </svg>
-      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
-        <div className="flex items-start justify-between gap-4">
-          <p className="display-m tracking-[-0.02em]">Meridian</p>
-          <p className="meta text-ink">Architecture / 2025</p>
-        </div>
-        <div className="flex items-end justify-between gap-6 bg-paper/90 px-3 py-2">
-          <p className="meta max-w-[18ch] leading-relaxed text-ink">
-            A practice for buildings and the rooms between them.
-          </p>
-          <p className="meta text-ink">01 — Practice</p>
-        </div>
-      </div>
-    </>
+    <video
+      className="absolute inset-0 h-full w-full object-cover"
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="metadata"
+      aria-hidden="true"
+    >
+      <source src="/assets/meridian/meridian.mp4" type="video/mp4" />
+    </video>
   );
 }
 
 function MeridianStair() {
   return (
-    <>
-      <svg
-        viewBox="0 0 1200 800"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1200" height="800" fill={C.concrete} />
-        <g opacity="0.22" stroke={C.ink} strokeWidth="1">
-          <line x1="0" y1="200" x2="1200" y2="200" />
-          <line x1="0" y1="400" x2="1200" y2="400" />
-          <line x1="0" y1="600" x2="1200" y2="600" />
-          <line x1="300" y1="0" x2="300" y2="800" />
-          <line x1="600" y1="0" x2="600" y2="800" />
-          <line x1="900" y1="0" x2="900" y2="800" />
-        </g>
-        <path
-          d="M120 690h160v-70h160v-80h160v-90h160v-90h160v-90h180"
-          fill="none"
-          stroke={C.ink}
-          strokeWidth="7"
-        />
-        <path
-          d="M120 690h160v-70h160v-80h160v-90h160v-90h160v-90h180v440H120Z"
-          fill={C.ink}
-          opacity="0.06"
-        />
-        <line x1="120" y1="730" x2="1180" y2="730" stroke={C.ink} strokeWidth="2" />
-        <circle cx="1110" cy="280" r="8" fill={C.signal} />
-        <line x1="1110" y1="280" x2="1110" y2="730" stroke={C.signal} strokeWidth="1" strokeDasharray="4 6" opacity="0.6" />
-      </svg>
-      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
-        <p className="meta">Section A—A</p>
-        <div className="flex items-end justify-between gap-6">
-          <p className="meta">Concrete / 2400 mm</p>
-          <p className="meta">02</p>
-        </div>
-      </div>
-    </>
+    <UiCapture src="/assets/meridian/Screenshot%202026-12-21%20145311.png" />
   );
 }
 
 function MeridianFacade() {
-  const cells = [];
-  for (let row = 0; row < 9; row += 1) {
-    for (let col = 0; col < 6; col += 1) {
-      const lit = row === 4 && col === 3;
-      cells.push(
-        <rect
-          key={`${row}-${col}`}
-          x={160 + col * 120}
-          y={170 + row * 110}
-          width="86"
-          height="76"
-          fill={lit ? C.signal : "none"}
-          stroke={C.ink}
-          strokeWidth="1.4"
-          opacity={lit ? 1 : 0.6}
-        />,
-      );
-    }
-  }
-
   return (
-    <>
-      <svg
-        viewBox="0 0 1000 1250"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1000" height="1250" fill={C.paperMid} />
-        <g>{cells}</g>
-        <line x1="120" y1="1160" x2="880" y2="1160" stroke={C.ink} strokeWidth="2" />
-        <polygon points="0,1250 1000,240 1000,1250" fill={C.ink} opacity="0.05" />
-      </svg>
-      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
-        <p className="meta">South elevation</p>
-        <div className="flex items-end justify-between gap-6">
-          <p className="meta">One window lit</p>
-          <p className="meta">03</p>
-        </div>
-      </div>
-    </>
+    <UiCapture src="/assets/meridian/Screenshot%202026-12-21%20145230.png" />
   );
 }
 
@@ -651,48 +544,7 @@ function FieldHorizon() {
 
 function MeridianPlan() {
   return (
-    <>
-      <svg
-        viewBox="0 0 1000 1250"
-        preserveAspectRatio="xMidYMid slice"
-        className="absolute inset-0 h-full w-full"
-        aria-hidden="true"
-      >
-        <rect width="1000" height="1250" fill={C.paperMid} />
-        <g stroke={C.ink} fill="none">
-          <rect x="170" y="200" width="660" height="850" strokeWidth="12" />
-          <line x1="500" y1="200" x2="500" y2="540" strokeWidth="8" />
-          <line x1="170" y1="540" x2="500" y2="540" strokeWidth="8" />
-          <line x1="500" y1="760" x2="830" y2="760" strokeWidth="8" />
-          <line x1="660" y1="540" x2="660" y2="760" strokeWidth="8" />
-          <path d="M500 540a74 74 0 0 1 74 74" strokeWidth="2" strokeDasharray="6 6" />
-          <path d="M574 614h-10M574 614v-10" strokeWidth="2" />
-        </g>
-        <g stroke={C.ink} strokeWidth="1" opacity="0.3">
-          <line x1="170" y1="120" x2="830" y2="120" />
-          <line x1="170" y1="110" x2="170" y2="130" />
-          <line x1="830" y1="110" x2="830" y2="130" />
-          <line x1="90" y1="200" x2="90" y2="1050" />
-          <line x1="80" y1="200" x2="100" y2="200" />
-          <line x1="80" y1="1050" x2="100" y2="1050" />
-        </g>
-        <g stroke={C.ink} strokeWidth="1.4" opacity="0.55">
-          <line x1="540" y1="800" x2="620" y2="800" />
-          <line x1="540" y1="820" x2="620" y2="820" />
-          <line x1="540" y1="840" x2="620" y2="840" />
-          <line x1="540" y1="860" x2="620" y2="860" />
-          <line x1="540" y1="880" x2="620" y2="880" />
-        </g>
-        <circle cx="830" cy="760" r="5" fill={C.signal} />
-      </svg>
-      <div data-visual-label className="absolute inset-0 z-[3] flex flex-col justify-between p-[clamp(1rem,3vw,2.25rem)] text-ink">
-        <p className="meta">Plan / Level 01</p>
-        <div className="flex items-end justify-between gap-6">
-          <p className="meta">1:200</p>
-          <p className="meta">04</p>
-        </div>
-      </div>
-    </>
+    <UiCapture src="/assets/meridian/Screenshot%202026-12-21%20145345.png" />
   );
 }
 

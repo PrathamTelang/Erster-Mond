@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { AurelMedia } from "@/components/aurel/aurel-media";
-import { PartsSelector } from "@/components/aurel/parts-selector";
 import { MaskLines } from "@/components/motion/mask-lines";
 import { Reveal } from "@/components/motion/reveal";
 import { ActionLink } from "@/components/ui/action-link";
@@ -66,8 +65,8 @@ export function AurelCaseStudy({ next }: { next: Project }) {
               for the cups you make every day.
             </p>
             <div className="mt-8">
-              <ActionLink href="#details" variant="text">
-                See the details
+              <ActionLink href="#use" variant="text">
+                See it in use
               </ActionLink>
             </div>
           </div>
@@ -102,42 +101,16 @@ export function AurelCaseStudy({ next }: { next: Project }) {
           The machine
         </h2>
 
-        <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-12 md:grid-cols-3">
+        <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-10 md:grid-cols-3">
           {aurelCards.map((card) => (
             <article key={card.label}>
               <h3 className="meta text-ink">{card.label}</h3>
               <p className="body-lg mt-3 max-w-[30ch]">{card.copy}</p>
-              <div className="mt-5">
-                <CaseMedia>
-                  <AurelMedia id={card.media} />
-                </CaseMedia>
-              </div>
             </article>
           ))}
         </div>
       </section>
 
-      <section
-        id="details"
-        aria-labelledby="aurel-details-title"
-        className="case-wrap border-t border-white/10 py-[clamp(4rem,8vw,7rem)]"
-      >
-        <div className="grid grid-cols-4 gap-y-6 md:grid-cols-12 md:gap-x-6">
-          <h2
-            id="aurel-details-title"
-            className="display-l col-span-4 md:col-span-7"
-          >
-            The parts that
-            <br />
-            matter.
-          </h2>
-          <p className="body-lg col-span-4 max-w-[30ch] md:col-span-4 md:col-start-9 md:self-end">
-            Select a part to see it up close.
-          </p>
-        </div>
-
-        <PartsSelector />
-      </section>
 
       <section
         id="use"
@@ -160,11 +133,6 @@ export function AurelCaseStudy({ next }: { next: Project }) {
               <p className="mt-2 text-[15px] leading-relaxed text-ink/70">
                 {item.copy}
               </p>
-              <div className="mt-4">
-                <CaseMedia>
-                  <AurelMedia id={item.media} />
-                </CaseMedia>
-              </div>
             </article>
           ))}
         </div>
@@ -189,35 +157,23 @@ export function AurelCaseStudy({ next }: { next: Project }) {
           use.
         </p>
 
-        <div className="mt-[clamp(2.5rem,5vw,4.5rem)] space-y-24 lg:space-y-32">
-          {aurelMaterials.map((item, index) => {
-            const reversed = index % 2 === 1;
-
+        <div className="mt-[clamp(2.5rem,5vw,4.5rem)]">
+          {(() => {
+            const item = aurelMaterials[0];
             return (
-              <div
-                key={item.title}
-                className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-16"
-              >
-                <div
-                  className={`order-1 lg:col-span-5 ${
-                    reversed ? "lg:order-1 lg:col-start-1" : "lg:order-2 lg:col-start-8"
-                  }`}
-                >
+              <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-16">
+                <div className="order-1 lg:col-span-5 lg:order-2 lg:col-start-8">
                   <h3 className="display-m max-w-[14ch]">{item.title}</h3>
                   <p className="body-lg mt-4 max-w-[34ch]">{item.copy}</p>
                 </div>
-                <div
-                  className={`order-2 lg:col-span-7 ${
-                    reversed ? "lg:order-2 lg:col-start-6" : "lg:order-1"
-                  }`}
-                >
+                <div className="order-2 lg:col-span-7 lg:order-1">
                   <CaseMedia>
                     <AurelMedia id={item.media} />
                   </CaseMedia>
                 </div>
               </div>
             );
-          })}
+          })()}
         </div>
       </section>
 

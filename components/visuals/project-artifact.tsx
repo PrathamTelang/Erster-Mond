@@ -50,51 +50,18 @@ function RelayArtifact() {
 function MeridianArtifact() {
   return (
     <BrowserFrame url="MERIDIAN.STUDIO">
-      <div className="flex h-full flex-col bg-[#0a0a0a] text-ink">
-        <div className="flex h-8 shrink-0 items-center justify-between border-b border-white/10 px-4 sm:h-10 sm:px-5">
-          <span className="text-[12px] uppercase tracking-[0.14em]">
-            Meridian
-          </span>
-          <span className="meta hidden text-[8px] text-ink sm:block">
-            Work / Practice / Contact
-          </span>
-          <span className="meta text-[8px] text-ink">Index</span>
-        </div>
-
-        <div className="grid min-h-0 flex-1 grid-cols-[1.1fr_0.9fr] items-stretch">
-          <div className="flex min-h-0 flex-col justify-between p-4 sm:p-6">
-            <div>
-              <p className="meta text-[8px] text-ink">Practice / 01</p>
-              <p className="mt-2 text-[clamp(0.9rem,2.6vw,2rem)] leading-[0.98] tracking-[-0.03em]">
-                Rooms
-                <br />
-                for living
-              </p>
-            </div>
-            <div className="mt-3 flex items-end justify-between gap-3">
-              <p className="max-w-[22ch] text-[8px] leading-relaxed text-ink sm:text-[9px]">
-                A practice for buildings and the rooms between them.
-              </p>
-              <span className="meta whitespace-nowrap border-b border-white/25 pb-1 text-[8px] text-ink">
-                View work →
-              </span>
-            </div>
-          </div>
-          <div className="relative min-h-0 border-l border-white/10">
-            <ProjectVisual
-              variant="meridian-cover"
-              alt="Meridian project plate"
-              showLabels={false}
-            />
-          </div>
-        </div>
-
-        <div className="flex h-8 shrink-0 items-center justify-between border-t border-white/10 px-4 sm:h-10 sm:px-5">
-          <span className="meta text-[7px] text-ink">
-            Index of rooms / 01—06
-          </span>
-          <span className="meta text-[7px] text-ink">Selected work</span>
-        </div>
+      <div className="h-full w-full bg-[#0a0a0a]">
+        <video
+          className="h-full w-full object-contain"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          aria-label="Meridian architecture concept demo"
+        >
+          <source src="/assets/meridian/meridian.mp4" type="video/mp4" />
+        </video>
       </div>
     </BrowserFrame>
   );

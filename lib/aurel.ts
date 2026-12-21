@@ -7,7 +7,6 @@ import type { PlateVariant } from "@/lib/projects";
  */
 export const aurelNav = [
   { label: "The machine", href: "#machine" },
-  { label: "Details", href: "#details" },
   { label: "In use", href: "#use" },
   { label: "Materials", href: "#materials" },
   { label: "Contact", href: "#contact" },
@@ -37,10 +36,17 @@ export type AurelMediaKey =
   | "walnut"
   | "chrome";
 
-type AurelMedia = {
-  variant: PlateVariant;
-  alt: string;
-};
+type AurelMedia =
+  | {
+      variant: PlateVariant;
+      alt: string;
+      src?: never;
+    }
+  | {
+      src: string;
+      alt: string;
+      variant?: never;
+    };
 
 export const aurelMedia: Record<AurelMediaKey, AurelMedia> = {
   hero: {
@@ -96,7 +102,7 @@ export const aurelMedia: Record<AurelMediaKey, AurelMedia> = {
     alt: "A cup of coffee on a table",
   },
   steel: {
-    variant: "aurel-materials",
+    src: "/assets/aurel/brushed-steel.jpg",
     alt: "Brushed steel finish on the machine body and work surfaces",
   },
   walnut: {
