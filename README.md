@@ -65,8 +65,8 @@ Copy `.env.example` to `.env.local` and set:
 
 ```bash
 RESEND_API_KEY=re_...
-CONTACT_TO_EMAIL=hello@erstermond.studio
-CONTACT_FROM_EMAIL=Erster Mond <enquiries@erstermond.studio>
+CONTACT_TO_EMAIL=hello.erstermond@gmail.com
+CONTACT_FROM_EMAIL=Erster Mond <hello.erstermond@gmail.com>
 ```
 
 Until the key and from-address exist, the contact page shows an upfront

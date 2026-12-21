@@ -821,7 +821,7 @@
         "/privacy"
       ],
       "smallTargets": [
-        "a hello@erstermond.studio 159x15"
+        "a hello.erstermond@gmail.com 159x15"
       ],
       "imageCount": 1,
       "imagesWithoutAlt": 1,
@@ -859,7 +859,7 @@
         "/privacy"
       ],
       "smallTargets": [
-        "a hello@erstermond.studio 181x17"
+        "a hello.erstermond@gmail.com 181x17"
       ],
       "imageCount": 1,
       "imagesWithoutAlt": 1,
@@ -897,9 +897,9 @@
         "/privacy"
       ],
       "smallTargets": [
-        "a hello@erstermond.studio 181x17",
+        "a hello.erstermond@gmail.com 181x17",
         "a imprint 50x17",
-        "a hello@erstermond.studio 181x17"
+        "a hello.erstermond@gmail.com 181x17"
       ],
       "imageCount": 1,
       "imagesWithoutAlt": 1,
@@ -982,7 +982,7 @@
         "body": {
           "ok": false,
           "code": "not_configured",
-          "error": "The contact form is not connected yet. Please write directly to hello@erstermond.studio."
+          "error": "The contact form is not connected yet. Please write directly to hello.erstermond@gmail.com."
         }
       },
       "honeypot": {

@@ -29,8 +29,8 @@ export default function ImprintPage() {
               <br />
               Independent creative technology company
               <br />
-              <a href="mailto:hello@erstermond.studio" className="link-underline">
-                hello@erstermond.studio
+              <a href="mailto:hello.erstermond@gmail.com" className="link-underline">
+                hello.erstermond@gmail.com
               </a>
             </p>
 

@@ -12,7 +12,7 @@ export const site = {
   // PLACEHOLDER: confirm the production domain.
   url: "https://erstermond.studio",
   // PLACEHOLDER: confirm the studio enquiry address.
-  email: "hello@erstermond.studio",
+  email: "hello.erstermond@gmail.com",
   // PLACEHOLDER: update availability whenever it changes.
   availability: "Available for select projects",
   nav: [
